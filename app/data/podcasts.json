@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:22:27Z",
+  "updated": "2026-11-30T14:00:29Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -28,7 +28,7 @@
       "title": "שוט",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "latest": "2026-11-22T18:06:00Z"
+      "latest": "2026-11-30T04:00:00Z"
     },
     {
       "id": "1698308776",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1675729649",
+      "show": "שוט",
+      "about": "league",
+      "title": "קרב הבעלות במכבי ת\"א, פרנצ'ייז של הפועל ת\"א ועוד המון כדורסל- עם ריצ'רד דיץ ועופר ינאי | שוט, פרק 208",
+      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
+      "published": "2026-11-30T04:00:00Z",
+      "duration": 7101
+    },
     {
       "showId": "1698308776",
       "show": "דאבל דריבל",
@@ -180,15 +189,6 @@
       "url": "https://podcasters.spotify.com/pod/show/walla-sport/episodes/ep-e3s53hb",
       "published": "2026-11-10T14:15:07Z",
       "duration": 4151
-    },
-    {
-      "showId": "1675729649",
-      "show": "שוט",
-      "about": "league",
-      "title": "מכבי ת\"א חוזרת מהקבר: הקאמבק הגדול בדרבי, הפועל י-ם ממשיכה בשלה | שוט, פרק 204",
-      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "published": "2026-11-10T11:08:00Z",
-      "duration": 5638
     },
     {
       "showId": "6820447951",
