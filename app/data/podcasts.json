@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:00:29Z",
+  "updated": "2026-12-01T05:54:29Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -14,7 +14,7 @@
       "title": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
       "about": "team",
       "url": "https://podcasts.apple.com/il/podcast/%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99-%D7%94%D7%A1%D7%9C%D7%99%D7%9D-%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%90%D7%95%D7%94%D7%93%D7%99-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C/id6820447951?uo=4",
-      "latest": "2026-11-23T02:30:00Z"
+      "latest": "2026-12-01T03:30:00Z"
     },
     {
       "id": "1623083958",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "6820447951",
+      "show": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
+      "about": "team",
+      "title": "סופרים את הדקות עם מריו אוסטין | מאחורי הסלים, פרק 12",
+      "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/12-e3tab93",
+      "published": "2026-12-01T03:30:00Z",
+      "duration": 3860
+    },
     {
       "showId": "1675729649",
       "show": "שוט",
@@ -234,15 +243,6 @@
       "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/104-e3ricpg",
       "published": "2026-11-02T04:00:00Z",
       "duration": 2940
-    },
-    {
-      "showId": "6820447951",
-      "show": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
-      "about": "team",
-      "title": "תפתחו לפטופים: דן שמיר מגיע לאולפן | מאחורי הסלים, פרק 8",
-      "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/8-e3ridtm",
-      "published": "2026-11-01T21:03:52Z",
-      "duration": 4735
     },
     {
       "showId": "1648115499",
