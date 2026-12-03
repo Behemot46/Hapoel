@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:43:23Z",
+  "updated": "2026-12-03T05:17:57Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -21,7 +21,7 @@
       "title": "ספיק נ׳ רול",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A1%D7%A4%D7%99%D7%A7-%D7%A0-%D7%A8%D7%95%D7%9C-%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99/id1623083958?uo=4",
-      "latest": "2026-11-25T23:37:42Z"
+      "latest": "2026-12-02T11:26:26Z"
     },
     {
       "id": "1675729649",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1623083958",
+      "show": "ספיק נ׳ רול",
+      "about": "league",
+      "title": "הטוויסט של מכבי ת\"א ואיפה לונדברג",
+      "url": "https://omny.fm/shows/speaknrolisrael/ab82a825-7ac7-4612-b248-b51400b7ec77",
+      "published": "2026-12-02T11:26:26Z",
+      "duration": 4359
+    },
     {
       "showId": "1648115499",
       "show": "אנחנו במפה",
@@ -225,15 +234,6 @@
       "url": "https://rss.com/podcasts/we-are-on-the-map/3302918",
       "published": "2026-11-08T15:18:59Z",
       "duration": 5535
-    },
-    {
-      "showId": "1623083958",
-      "show": "ספיק נ׳ רול",
-      "about": "league",
-      "title": "אנחנו מכבי? מי אתם בכלל?",
-      "url": "https://omny.fm/shows/speaknrolisrael/0291ae01-2341-4a33-a87f-b4f6017612fc",
-      "published": "2026-11-02T22:48:50Z",
-      "duration": 4715
     },
     {
       "showId": "1698308776",
