@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:17:57Z",
+  "updated": "2026-12-04T06:07:23Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -35,7 +35,7 @@
       "title": "דאבל דריבל",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%93%D7%90%D7%91%D7%9C-%D7%93%D7%A8%D7%99%D7%91%D7%9C/id1698308776?uo=4",
-      "latest": "2026-11-26T11:32:31Z"
+      "latest": "2026-12-03T11:09:38Z"
     },
     {
       "id": "1648115499",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1698308776",
+      "show": "דאבל דריבל",
+      "about": "league",
+      "title": "החיים על הקווים | שרון אברהמי על הפרידה מהעמק, התחנה הבאה, 12 שנים בנבחרות והדור של דני אבדיה ובן שרף",
+      "url": "https://podcasters.spotify.com/pod/show/walla-sport/episodes/12-e3tfnhh",
+      "published": "2026-12-03T11:09:38Z",
+      "duration": 3946
+    },
     {
       "showId": "1623083958",
       "show": "ספיק נ׳ רול",
@@ -234,15 +243,6 @@
       "url": "https://rss.com/podcasts/we-are-on-the-map/3302918",
       "published": "2026-11-08T15:18:59Z",
       "duration": 5535
-    },
-    {
-      "showId": "1698308776",
-      "show": "דאבל דריבל",
-      "about": "league",
-      "title": "צהוב זה השחור החדש | הפועל דורסת בדרבי, מכבי שוקעת, ירושלים לא עוצרת ואריק שטילמן באולפן",
-      "url": "https://podcasters.spotify.com/pod/show/walla-sport/episodes/ep-e3rjk9v",
-      "published": "2026-11-02T14:12:06Z",
-      "duration": 5259
     },
     {
       "showId": "1573775015",
