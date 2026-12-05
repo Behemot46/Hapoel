@@ -1,18 +1,25 @@
 {
-  "updated": "2026-12-03T05:17:56Z",
+  "updated": "2026-12-05T12:16:19Z",
   "note": "כותרות מאתרי הספורט, נאספות דרך חדשות Google. לחיצה על כותרת פותחת את הכתבה באתר שפרסם אותה.",
   "sources": [
+    "ספורט 1",
     "103FM",
     "ספורט 5",
     "Sport5",
     "C14",
     "ישראל היום",
-    "וואלה ספורט",
     "ynet",
-    "ספורט 1",
+    "וואלה ספורט",
     "הארץ"
   ],
   "items": [
+    {
+      "title": "סשה אוברדוביץ' הטיל פצצה: \"הפועל ירושלים תהיה ביורוליג\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CTGMwUFVJT2ZXWm4xdzNOTkxTTlgxTEFrdi1RLWdydEhRYXQ4ZmdHcENWNlZlaGJpOEJKYUtmT0FIamREQTg4N29TVEpwZ09TSEp3MTZ3OXh4MjBPQVFBQ19WS1c5N3V3SDNIcjM0cmI?oc=5",
+      "source": "ספורט 1",
+      "sourceUrl": "https://sport1.maariv.co.il",
+      "published": "2026-12-03T14:31:28Z"
+    },
     {
       "title": "ספורט - הפועל ירושלים, לאן?",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdUNETEVFOFN3eHlBQWRJZFB3c2VFR1hOZGpsSlNkRGQtUlZuY0tYN0JBaTVjcXJUWnJ5LUExMEdPNUFrVXFoYjd2b3dNWWJ5MWVBZV93SDlzTldGY0czY05uSy10Qk9IbHdqdjRnQXBLOFdxRjVHbzRKb05xSUk?oc=5",
@@ -56,7 +63,7 @@
       "published": "2026-11-30T15:41:30Z"
     },
     {
-      "title": "לידיעת הפועל ירושלים: ראשי היורוליג קיבלו החלטה דרמטית | היום",
+      "title": "לידיעת הפועל ירושלים: ראשי היורוליג קיבלו החלטה דרמטית",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52a2JaejJNcjNSVzVpMXRldWR0WERXUDNoN3Z4RVVaWWJwN19RWkxVelZ1bzF1R1BqNlhieDBHUE9Ib3M3Y2lvUS1Del8wMGlSZVY5LXdQMnR4bUdFcTVQdFpjczZEdmxteTN6cmhZZl9peWxqcEJyMDR6RQ?oc=5",
       "source": "ישראל היום",
       "sourceUrl": "https://www.israelhayom.co.il",
@@ -75,6 +82,34 @@
       "source": "ספורט 5",
       "sourceUrl": "https://www.sport5.co.il",
       "published": "2026-11-24T17:26:00Z"
+    },
+    {
+      "title": "בשורה ענקית להפועל ירושלים: השינוי המסתמן ביורוליג כבר בעונה הבאה",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4QnlUd2x2QmFGLXhYLTRUSF8tS3VQWGZsaTJtX3ktcEhkZ1JGa0I5M04yaDA0VFVZeHVQbmlUb19LWlAwalYtazBlX3BSa3h2M2RxQlk3YldMVy02QThhcVhOQnp2ZXQwQ0Zic1RR?oc=5",
+      "source": "ספורט 1",
+      "sourceUrl": "https://sport1.maariv.co.il",
+      "published": "2026-11-21T18:00:22Z"
+    },
+    {
+      "title": "בלתי מנוצחת: הפועל י-ם הביסה 68:92 את אשדוד",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZM3dBUGlvRHhpQnpBTGNLUDJqNnZrdVB6TE43SXpCZXdzZXRUd3dHYjE4TXVOSWVjNFloRjM0ZGo0VDg1Q0xGbnR6WEdhbHBZM1RqOQ?oc=5",
+      "source": "Sport5",
+      "sourceUrl": "https://vod.sport5.co.il",
+      "published": "2026-11-21T05:06:22Z"
+    },
+    {
+      "title": "ללא רחמים: הפועל ירושלים מחצה את מכבי אשדוד",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MR3VNRlJtS1dwcy1hN1IzcDQ2Y2ttdXl0Tl9FQXNqOEdLdE9fOW9wTXA5ODhUQXZteXI2QnJOYjBycW5kcm1YU2RKVFltR1RBU1hrMU9wa3Z0Zw?oc=5",
+      "source": "ynet",
+      "sourceUrl": "https://www.ynet.co.il",
+      "published": "2026-11-20T12:46:50Z"
+    },
+    {
+      "title": "כבר הובילה ב-41 הפרש: הפועל ירושלים רשמה ניצחון 15 ברציפות",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUYmlOb3o2eVVTcGlnZlRYem96bXM5LThfeHhwVzRkZ1B6NjhiNDFXUy1HZ1NDQi1NM3ZhWVJ1a3VmMnZBN2swaVJUZDB6dmltRHRTbG5ORnpCSHZHZUNTQzhKR0xfVjVPVzdmR2lGN1ZCUjhSTDJkcGwzWQ?oc=5",
+      "source": "ישראל היום",
+      "sourceUrl": "https://www.israelhayom.co.il",
+      "published": "2026-11-20T12:43:36Z"
     },
     {
       "title": "\"הפועל ירושלים דיברה איתי בקיץ, עזבתי אותה כדי לשחק ביורוליג\" | היום",
@@ -140,13 +175,6 @@
       "published": "2026-11-16T08:12:52Z"
     },
     {
-      "title": "הפועל ירושלים הוכיחה שהיא הקבוצה הכי טובה בישראל",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpeUw4TE9Ic0RlZDRydW9PYmhFZThLbzVGOEFVdG5kWHhqNGJ6VG44QWhybnc1QjVyMWNlSHlIbEJ6UllES0FZeEdXZWRkU2pP?oc=5",
-      "source": "וואלה ספורט",
-      "sourceUrl": "https://sports.walla.co.il",
-      "published": "2026-11-15T15:50:00Z"
-    },
-    {
       "title": "זו פתיחת העונה הטובה ביותר בתולדות הפועל ירושלים, והציפיות ממנה בשמיים",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbFF0a1hZdnp2eFd1ZnZsTmkyU0JYaUYzUTJqVXBCSmdyTXVmTzhnQThiLXp0aDZKSDdodjNwV1JVZXV4SC1IRU95eTFlR1EtdVZ1TU96THlrLVF3dUt5NHpXRnB6MTBlZ204RXhtNmZ2TEJTQ1BMZUphSDZDQ3pERU9qNGVVQ2NpbkxYSk9vVC1NazgweTdvQk9FZm00NDNTOGpaNkxNYzk3ekZObXEzbDVMSkJQWmlBbWhj?oc=5",
       "source": "הארץ",
@@ -161,11 +189,11 @@
       "published": "2026-11-15T07:35:53Z"
     },
     {
-      "title": "מהלך של עונה שלמה: הפועל ירושלים עומדת בפני החלטה גורלית",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5UWpUSGN0eEE2WVFHSlR2Z0NnamxKTndmSF9BM0todTZGcEJTOVF5M1VETFBxV0dGZEgzVjQ4RkdKeXRwcWtLSjdjeGlSVXV2X3ZuQTUxeklvaG5kWmJyRFp0MVRkNWRNeVlrMzhYdDVFZUZqdnc?oc=5",
-      "source": "ישראל היום",
-      "sourceUrl": "https://www.israelhayom.co.il",
-      "published": "2026-11-15T06:13:57Z"
+      "title": "גוברת ההערכה: לורנזו בראון יסיים את העונה בהפועל ירושלים",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YWUxrUGlRYWg5aG5qRlhEZWlMaURhMFR0YW9oQ1A4T1VsNmtHNDFYQ0o5eVdTVHBfUXg4VzVFa3g4ZlVHOGhaWFZBSWpPX01uOF95NmJlOVhyMDJhNnUzTDRtdERCd29SNG5aN0Z1UVM1UQ?oc=5",
+      "source": "ספורט 5",
+      "sourceUrl": "https://www.sport5.co.il",
+      "published": "2026-11-15T04:19:00Z"
     },
     {
       "title": "הקלאסיקו אדום: הפועל ירושלים ניצחה 77:82 את מכבי תל אביב",
@@ -194,38 +222,17 @@
       "source": "ספורט 5",
       "sourceUrl": "https://www.sport5.co.il",
       "published": "2026-11-14T20:27:00Z"
-    },
-    {
-      "title": "אחרי שאוהד התיז מים על מאמן הפועל ירושלים: העונש שקיבלה הפועל תל אביב",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlNseFpsQ2dYa0tJZWN2RDhHRXd1UDVUa3ozeHFlcVlsSXNkTDVOeDBvMF9UZnptYUpfTXo0STdMNUl1Q3UyRkNNWk9uMVZ1d19qSzVaQnptX3JibHRMZnV3bmt3SVZOclQzSkpVb0hJbEZYZDZiRU9uVjJoR0luZ1J4WW0tRnJLZW1FdzlDNEYwZw?oc=5",
-      "source": "ספורט 1",
-      "sourceUrl": "https://sport1.maariv.co.il",
-      "published": "2026-11-12T15:39:34Z"
-    },
-    {
-      "title": "מכבי תל אביב כן, הפועל ירושלים ותל אביב לא: ההחלטה בנוגע לישראליות",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wS3VfMHRmeWdXLU5zS3BUQW1feWxyZ3Y0ZVUwRmFsXzZFOEJFTEhfUU0ya0pGeG9yNktzWEtWU1Y3MEZIaXdhSUNkbnJVN051aVZ4c09sSEFHT2V3aWtmRG5ZTW5ySVVha0M1V1lDeTR1cW9uNGxVa0xTMA?oc=5",
-      "source": "ישראל היום",
-      "sourceUrl": "https://www.israelhayom.co.il",
-      "published": "2026-11-12T08:36:35Z"
-    },
-    {
-      "title": "12 מ-12: הפועל ירושלים דורסת את אירופה ולא מתכוונת לעצור",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zeVhMVzFXMks2dzJUV1JoNFJvNjl6UmlrRnVUQXNxZ2Y4TDRhUVE5MXZ6SWtBWElGQlpZMVZWcGdFdkhtR2VTZFEyemtuQQ?oc=5",
-      "source": "C14",
-      "sourceUrl": "https://www.c14.co.il",
-      "published": "2026-11-12T07:49:44Z"
-    },
-    {
-      "title": "\"הפועל ירושלים מחלקת שיעורים, לא יודעת להפסיד\"",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2NGRzZE5Eeml1dEZScWRGeWE1VkJRcmlNa1czOUZYM3B4ZXVkQjh1Qnd6cXB1SlFLbXBvMU5vMHFfNFNScEk4OFZrZEhCT0pub2lDUVJlWm9XaHR0NXhMdDhXMWphcE5EektGdG9rTjM4Vzg?oc=5",
-      "source": "ספורט 5",
-      "sourceUrl": "https://www.sport5.co.il",
-      "published": "2026-11-12T04:19:21Z"
     }
   ],
   "seen": {
+    "ספורטהפועלירושליםלאן": "2026-12-02T17:36:11Z",
+    "עלסףדמעותאכזבהקשהבהפועלירושלים": "2026-12-02T05:24:44Z",
+    "חוזרתלקצבמכביתאהביסה7188אתהפועלים": "2026-11-30T20:08:24Z",
+    "עופרינאיחושףהפועלירושליםתישארמחוץליורוליג": "2026-11-30T18:13:22Z",
+    "מנקודתהתורפהשלהפועלירושליםהםהפכולחוזקה": "2026-11-30T16:56:31Z",
+    "הפועלתלאביברוצהלצרףאתכוכבהפועלירושליםפרסוםראשון": "2026-11-30T15:41:30Z",
     "לידיעתהפועלירושליםראשיהיורוליגקיבלוהחלטהדרמטית": "2026-11-29T14:26:05Z",
+    "לידיעתהפועלירושליםראשיהיורוליגקיבלוהחלטהדרמטיתהיום": "2026-11-29T14:26:05Z",
     "אוטובוסאוהדיהפועלירושליםנרגםבאבנים": "2026-11-28T20:44:00Z",
     "לידיעתאוהדיהפועלירושליםגארדהארפרקיבלהחלטהוהמריאלצרפת": "2026-11-26T13:58:58Z",
     "דיברתיעםהפועלתלאביבוהפועלירושליםהייתיקרובלחתוםשם": "2026-11-25T14:59:13Z",
@@ -245,6 +252,7 @@
     "כברהובילהב41הפרשהפועלירושליםרשמהניצחון15ברציפות": "2026-11-20T12:43:36Z",
     "הפועלירושליםדיברהאיתיבקיץעזבתיאותהכדילשחקביורוליג": "2026-11-19T13:54:28Z",
     "דווקאאשדודתקלקלהפועלירושליםרוצהלצאתלפגרהמושלמת": "2026-11-19T13:01:00Z",
+    "הפועלירושליםדיברהאיתיבקיץעזבתיאותהכדילשחקביורוליגהיום": "2026-11-19T08:00:00Z",
     "זההיתרוןהגדולשלהפועלירושליםעלמכביוהפועלתלאביב": "2026-11-18T13:35:52Z",
     "אירופהאדומההאםהפועלירושליםבדרךלעונההיסטורית": "2026-11-18T08:19:25Z",
     "מרגישטובנמרודלויהפךלאקספקטורשלהפועלירושלים": "2026-11-18T05:44:42Z",
@@ -371,10 +379,6 @@
     "מושלמתביורוקאפהפועלירושליםדרסה64100אתריגה": "2026-10-21T20:09:33Z",
     "צפוהפועלירושליםרמסה64100אתריגהונותרהמושלמתביורוקאפ": "2026-10-21T20:08:19Z",
     "בריגהיצהלוהפועלירושליםדרסהאתריגהזליביורוקאפצפו": "2026-10-21T19:55:00Z",
-    "עדייןמושלמתהפועליםהביסה64100אתריגה": "2026-10-21T18:00:19Z",
-    "ברוכההבאהניצחוןבכורהלהפועלים": "2026-10-20T20:31:56Z",
-    "אניאשםבהדחהמהיורוקאפהעונההפועלירושליםיכולהלזכות": "2026-10-19T19:11:00Z",
-    "הספסלשהצילאתהאלופהמהפךדרמטילהפועלבארשבעמולהפועלירושלים": "2026-10-19T09:55:05Z",
-    "הפתרוןשלהפועלירושליםוהפועלחולוןליוםהבחירות": "2026-10-19T06:24:00Z"
+    "עדייןמושלמתהפועליםהביסה64100אתריגה": "2026-10-21T18:00:19Z"
   }
 }
