@@ -12,6 +12,14 @@
     },
     {
       "pos": 2,
+      "team": "הפועל ת\"א",
+      "played": 7,
+      "wins": 6,
+      "losses": 1,
+      "points": 13
+    },
+    {
+      "pos": 3,
       "team": "ראשון לציון",
       "played": 7,
       "wins": 5,
@@ -19,15 +27,23 @@
       "points": 12
     },
     {
-      "pos": 3,
+      "pos": 4,
       "team": "נס ציונה",
-      "played": 7,
+      "played": 8,
       "wins": 4,
-      "losses": 3,
-      "points": 11
+      "losses": 4,
+      "points": 12
     },
     {
-      "pos": 4,
+      "pos": 5,
+      "team": "מכבי רמת גן",
+      "played": 8,
+      "wins": 4,
+      "losses": 4,
+      "points": 12
+    },
+    {
+      "pos": 6,
       "team": "גליל עליון",
       "played": 7,
       "wins": 4,
@@ -35,39 +51,15 @@
       "points": 11
     },
     {
-      "pos": 5,
-      "team": "מכבי רמת גן",
-      "played": 7,
-      "wins": 4,
-      "losses": 3,
-      "points": 11
-    },
-    {
-      "pos": 6,
-      "team": "הפועל ת\"א",
-      "played": 6,
-      "wins": 5,
-      "losses": 1,
-      "points": 11
-    },
-    {
       "pos": 7,
-      "team": "בני הרצליה",
-      "played": 7,
+      "team": "הפועל חולון",
+      "played": 8,
       "wins": 3,
-      "losses": 4,
-      "points": 10
+      "losses": 5,
+      "points": 11
     },
     {
       "pos": 8,
-      "team": "מכבי אשדוד",
-      "played": 7,
-      "wins": 3,
-      "losses": 4,
-      "points": 10
-    },
-    {
-      "pos": 9,
       "team": "הפועל אילת",
       "played": 7,
       "wins": 3,
@@ -75,19 +67,27 @@
       "points": 10
     },
     {
+      "pos": 9,
+      "team": "בני הרצליה",
+      "played": 7,
+      "wins": 3,
+      "losses": 4,
+      "points": 10
+    },
+    {
       "pos": 10,
+      "team": "מכבי אשדוד",
+      "played": 7,
+      "wins": 3,
+      "losses": 4,
+      "points": 10
+    },
+    {
+      "pos": 11,
       "team": "מכבי ת\"א",
       "played": 6,
       "wins": 3,
       "losses": 3,
-      "points": 9
-    },
-    {
-      "pos": 11,
-      "team": "הפועל חולון",
-      "played": 7,
-      "wins": 2,
-      "losses": 5,
       "points": 9
     },
     {
