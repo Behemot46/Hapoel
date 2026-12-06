@@ -5,10 +5,10 @@
     {
       "pos": 1,
       "team": "הפועל י-ם",
-      "played": 7,
-      "wins": 7,
+      "played": 8,
+      "wins": 8,
       "losses": 0,
-      "points": 14
+      "points": 16
     },
     {
       "pos": 2,
@@ -60,15 +60,15 @@
     },
     {
       "pos": 8,
-      "team": "הפועל אילת",
-      "played": 7,
+      "team": "בני הרצליה",
+      "played": 8,
       "wins": 3,
-      "losses": 4,
-      "points": 10
+      "losses": 5,
+      "points": 11
     },
     {
       "pos": 9,
-      "team": "בני הרצליה",
+      "team": "הפועל אילת",
       "played": 7,
       "wins": 3,
       "losses": 4,

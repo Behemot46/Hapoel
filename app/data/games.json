@@ -390,9 +390,9 @@
       "home": "בני הרצליה",
       "away": "הפועל ירושלים",
       "venue": "היובל, הרצליה",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 71,
+      "awayScore": 90,
       "broadcast": {
         "channel": "5PLUS"
       }
