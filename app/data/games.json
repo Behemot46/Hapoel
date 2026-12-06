@@ -566,13 +566,16 @@
       "competition": "ליגת Winner סל, מחזור 14",
       "home": "מכבי אשדוד",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "הקריה, אשדוד",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270124-הפועלאילת",
@@ -580,13 +583,16 @@
       "competition": "ליגת Winner סל, מחזור 15",
       "home": "הפועל אילת",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "אולם בגין, אילת",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270207-נסציונה",
@@ -594,13 +600,16 @@
       "competition": "ליגת Winner סל, מחזור 16",
       "home": "הפועל ירושלים",
       "away": "נס ציונה",
-      "venue": null,
+      "venue": "פיס ארנה, ירושלים",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270221-הפועלהעמק",
@@ -608,13 +617,16 @@
       "competition": "ליגת Winner סל, מחזור 17",
       "home": "הפועל העמק",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "היכל חיים אוחיון, גן נר",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270307-הפועלתא",
@@ -622,13 +634,16 @@
       "competition": "ליגת Winner סל, מחזור 18",
       "home": "הפועל ירושלים",
       "away": "הפועל ת\"א",
-      "venue": null,
+      "venue": "פיס ארנה, ירושלים",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270314-מכבירמתגן",
@@ -636,13 +651,16 @@
       "competition": "ליגת Winner סל, מחזור 19",
       "home": "מכבי רמת גן",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "זיסמן, רמת גן",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270321-קרייתאתא",
@@ -650,13 +668,16 @@
       "competition": "ליגת Winner סל, מחזור 20",
       "home": "קריית אתא",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "רמז, קריית אתא",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270328-הפועלבש",
@@ -664,13 +685,16 @@
       "competition": "ליגת Winner סל, מחזור 21",
       "home": "הפועל ב\"ש",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "הקונכייה, באר שבע",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270404-בניהרצליה",
@@ -678,13 +702,16 @@
       "competition": "ליגת Winner סל, מחזור 22",
       "home": "הפועל ירושלים",
       "away": "בני הרצליה",
-      "venue": null,
+      "venue": "פיס ארנה, ירושלים",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270411-מכביתא",
@@ -692,13 +719,16 @@
       "competition": "ליגת Winner סל, מחזור 23",
       "home": "הפועל ירושלים",
       "away": "מכבי ת\"א",
-      "venue": null,
+      "venue": "פיס ארנה, ירושלים",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270418-גלילעליון",
@@ -706,13 +736,16 @@
       "competition": "ליגת Winner סל, מחזור 24",
       "home": "גליל עליון",
       "away": "הפועל ירושלים",
-      "venue": null,
+      "venue": "כפר בלום",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270425-ראשוןלציון",
@@ -720,13 +753,16 @@
       "competition": "ליגת Winner סל, מחזור 25",
       "home": "הפועל ירושלים",
       "away": "ראשון לציון",
-      "venue": null,
+      "venue": "פיס ארנה, ירושלים",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     },
     {
       "id": "20270502-הפועלחולון",
@@ -734,13 +770,16 @@
       "competition": "ליגת Winner סל, מחזור 26",
       "home": "הפועל ירושלים",
       "away": "הפועל חולון",
-      "venue": null,
+      "venue": "פיס ארנה, ירושלים",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
       "note": "המועד לא סופי, והשעה טרם נקבעה",
       "timeTbd": true,
-      "provisional": true
+      "provisional": true,
+      "broadcast": {
+        "pending": true
+      }
     }
   ],
   "league": {

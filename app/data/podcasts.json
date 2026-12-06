@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:20:54Z",
+  "updated": "2026-12-06T12:14:07Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -7,7 +7,7 @@
       "title": "כיפה אדומה",
       "about": "team",
       "url": "https://podcasts.apple.com/us/podcast/%D7%9B%D7%99%D7%A4%D7%94-%D7%90%D7%93%D7%95%D7%9E%D7%94/id1573775015?uo=4",
-      "latest": "2026-11-24T09:24:25Z"
+      "latest": "2026-12-06T08:34:02Z"
     },
     {
       "id": "6820447951",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1573775015",
+      "show": "כיפה אדומה",
+      "about": "team",
+      "title": "פרק 107: מכתבים למערכת",
+      "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/107-e3tlejk",
+      "published": "2026-12-06T08:34:02Z",
+      "duration": 4164
+    },
     {
       "showId": "1698308776",
       "show": "דאבל דריבל",
@@ -252,15 +261,6 @@
       "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/104-e3ricpg",
       "published": "2026-11-02T04:00:00Z",
       "duration": 2940
-    },
-    {
-      "showId": "1573775015",
-      "show": "כיפה אדומה",
-      "about": "team",
-      "title": "פרק 103: אין תלונות (בינתיים)",
-      "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/103-e3r4sbd",
-      "published": "2026-10-27T04:00:00Z",
-      "duration": 4477
     }
   ]
 }
