@@ -20,6 +20,14 @@
     },
     {
       "pos": 3,
+      "team": "גליל עליון",
+      "played": 8,
+      "wins": 5,
+      "losses": 3,
+      "points": 13
+    },
+    {
+      "pos": 4,
       "team": "ראשון לציון",
       "played": 7,
       "wins": 5,
@@ -27,7 +35,7 @@
       "points": 12
     },
     {
-      "pos": 4,
+      "pos": 5,
       "team": "נס ציונה",
       "played": 8,
       "wins": 4,
@@ -35,20 +43,12 @@
       "points": 12
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "מכבי רמת גן",
       "played": 8,
       "wins": 4,
       "losses": 4,
       "points": 12
-    },
-    {
-      "pos": 6,
-      "team": "גליל עליון",
-      "played": 7,
-      "wins": 4,
-      "losses": 3,
-      "points": 11
     },
     {
       "pos": 7,
@@ -109,10 +109,10 @@
     {
       "pos": 14,
       "team": "הפועל העמק",
-      "played": 7,
+      "played": 8,
       "wins": 1,
-      "losses": 6,
-      "points": 8
+      "losses": 7,
+      "points": 9
     }
   ]
 }
