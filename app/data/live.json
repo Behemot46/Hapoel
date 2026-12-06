@@ -1,5 +1,9 @@
 {
-  "state": "playing",
+  "state": "final",
+  "home": 90,
+  "away": 71,
+  "ourScore": 90,
+  "theirScore": 71,
   "game": {
     "gameId": "20261206-בניהרצליה",
     "competition": "ליגת Winner סל, מחזור 8",
@@ -8,5 +12,5 @@
     "date": "2026-12-06T20:15:00+02:00",
     "venue": "היובל, הרצליה"
   },
-  "updated": "2026-12-06T20:16:22+00:00"
+  "updated": "2026-12-06T20:26:26+00:00"
 }
