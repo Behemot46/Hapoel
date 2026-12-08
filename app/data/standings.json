@@ -13,13 +13,21 @@
     {
       "pos": 2,
       "team": "הפועל ת\"א",
-      "played": 7,
+      "played": 8,
       "wins": 6,
-      "losses": 1,
-      "points": 13
+      "losses": 2,
+      "points": 14
     },
     {
       "pos": 3,
+      "team": "ראשון לציון",
+      "played": 8,
+      "wins": 6,
+      "losses": 2,
+      "points": 14
+    },
+    {
+      "pos": 4,
       "team": "גליל עליון",
       "played": 8,
       "wins": 5,
@@ -27,23 +35,7 @@
       "points": 13
     },
     {
-      "pos": 4,
-      "team": "ראשון לציון",
-      "played": 7,
-      "wins": 5,
-      "losses": 2,
-      "points": 12
-    },
-    {
       "pos": 5,
-      "team": "נס ציונה",
-      "played": 8,
-      "wins": 4,
-      "losses": 4,
-      "points": 12
-    },
-    {
-      "pos": 6,
       "team": "מכבי רמת גן",
       "played": 8,
       "wins": 4,
@@ -51,15 +43,39 @@
       "points": 12
     },
     {
+      "pos": 6,
+      "team": "נס ציונה",
+      "played": 8,
+      "wins": 4,
+      "losses": 4,
+      "points": 12
+    },
+    {
       "pos": 7,
-      "team": "הפועל חולון",
+      "team": "הפועל אילת",
+      "played": 8,
+      "wins": 4,
+      "losses": 4,
+      "points": 12
+    },
+    {
+      "pos": 8,
+      "team": "מכבי ת\"א",
+      "played": 7,
+      "wins": 4,
+      "losses": 3,
+      "points": 11
+    },
+    {
+      "pos": 9,
+      "team": "מכבי אשדוד",
       "played": 8,
       "wins": 3,
       "losses": 5,
       "points": 11
     },
     {
-      "pos": 8,
+      "pos": 10,
       "team": "בני הרצליה",
       "played": 8,
       "wins": 3,
@@ -67,40 +83,24 @@
       "points": 11
     },
     {
-      "pos": 9,
-      "team": "הפועל אילת",
-      "played": 7,
-      "wins": 3,
-      "losses": 4,
-      "points": 10
-    },
-    {
-      "pos": 10,
-      "team": "מכבי אשדוד",
-      "played": 7,
-      "wins": 3,
-      "losses": 4,
-      "points": 10
-    },
-    {
       "pos": 11,
-      "team": "מכבי ת\"א",
-      "played": 6,
+      "team": "הפועל חולון",
+      "played": 8,
       "wins": 3,
-      "losses": 3,
-      "points": 9
+      "losses": 5,
+      "points": 11
     },
     {
       "pos": 12,
-      "team": "הפועל ב\"ש",
-      "played": 7,
+      "team": "קריית אתא",
+      "played": 8,
       "wins": 2,
-      "losses": 5,
-      "points": 9
+      "losses": 6,
+      "points": 10
     },
     {
       "pos": 13,
-      "team": "קריית אתא",
+      "team": "הפועל ב\"ש",
       "played": 7,
       "wins": 2,
       "losses": 5,
