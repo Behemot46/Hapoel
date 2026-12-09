@@ -405,11 +405,21 @@
       "home": "הפועל ירושלים",
       "away": "Cedevita Olimpija Ljubljana",
       "venue": "Hala Sportova Ranko Zeravica",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homePartials": null,
-      "awayPartials": null,
+      "status": "finished",
+      "homeScore": 85,
+      "awayScore": 59,
+      "homePartials": [
+        24,
+        25,
+        13,
+        23
+      ],
+      "awayPartials": [
+        20,
+        13,
+        18,
+        8
+      ],
       "broadcast": {
         "channel": "ספורט1"
       }

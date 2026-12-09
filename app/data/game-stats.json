@@ -1,6 +1,6 @@
 {
   "_comment": "טופסי משחק שנאספים אוטומטית מאתר הליגה. **הקובץ הזה נכתב על ידי scripts/game_stats.py ואין לערוך אותו ביד.** מה שנערך ביד יושב ב־boxscores.json, והאפליקציה מעדיפה אותו כשקיימים שניים לאותו משחק, כי שם כל מספר אומת מול הסכומים המודפסים בטופס הנייר. כל טופס כאן אימת את עצמו לפני שנכתב: סכום השחקנים ועוד השורה הקבוצתית יוצא בדיוק שורת הסה\"כ המודפסת, והנקודות של כל שחקן יוצאות מהקליעות שלו. טופס שלא עמד בזה נזרק ולא נכתב.",
-  "updated": "2026-12-06T20:26:14Z",
+  "updated": "2026-12-09T21:14:04Z",
   "games": {
     "20260908-מכביאשדוד": {
       "quarters": [
@@ -18490,6 +18490,901 @@
           "url": "https://basket.co.il/game-zone.asp?GameId=26697"
         }
       ],
+      "collected": true
+    },
+    "20261209-euro-CedevitaOlim": {
+      "quarters": [
+        [
+          24,
+          20
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          23,
+          8
+        ]
+      ],
+      "teams": [
+        {
+          "name": "Hapoel Midtown Jerusalem",
+          "coach": "Obradovic, Sasa",
+          "players": [
+            {
+              "name": "L.Brown",
+              "min": "21:51",
+              "no": 4,
+              "starter": true,
+              "pts": 6,
+              "ast": 2,
+              "stl": 2,
+              "to": 1,
+              "blk": 2,
+              "pf": 3,
+              "reb": 3,
+              "dreb": 3,
+              "oreb": 0,
+              "pir": 10,
+              "plusMinus": 18,
+              "p2": [
+                0,
+                1
+              ],
+              "p3": [
+                2,
+                2
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                2,
+                3
+              ],
+              "slug": "lorenzo-brown",
+              "he": "לורנזו בראון"
+            },
+            {
+              "name": "D.Cacok",
+              "min": "12:18",
+              "no": 0,
+              "starter": false,
+              "pts": 4,
+              "ast": 2,
+              "stl": 1,
+              "to": 1,
+              "blk": 0,
+              "pf": 4,
+              "reb": 3,
+              "dreb": 2,
+              "oreb": 1,
+              "pir": 2,
+              "plusMinus": -1,
+              "p2": [
+                2,
+                5
+              ],
+              "p3": [
+                0,
+                0
+              ],
+              "ft": [
+                0,
+                3
+              ],
+              "fg": [
+                2,
+                5
+              ],
+              "slug": "devontae-cacok",
+              "he": "דבונטה קייקוק"
+            },
+            {
+              "name": "J.Harper",
+              "min": "11:45",
+              "no": 1,
+              "starter": false,
+              "pts": 5,
+              "ast": 4,
+              "stl": 1,
+              "to": 3,
+              "blk": 0,
+              "pf": 1,
+              "reb": 1,
+              "dreb": 1,
+              "oreb": 0,
+              "pir": 7,
+              "plusMinus": 17,
+              "p2": [
+                0,
+                0
+              ],
+              "p3": [
+                0,
+                3
+              ],
+              "ft": [
+                5,
+                6
+              ],
+              "fg": [
+                0,
+                3
+              ],
+              "slug": "jared-harper",
+              "he": "ג'ארד הארפר"
+            },
+            {
+              "name": "N.Levi",
+              "min": "13:44",
+              "no": 15,
+              "starter": false,
+              "pts": 4,
+              "ast": 0,
+              "stl": 0,
+              "to": 1,
+              "blk": 0,
+              "pf": 2,
+              "reb": 2,
+              "dreb": 2,
+              "oreb": 0,
+              "pir": 0,
+              "plusMinus": -4,
+              "p2": [
+                2,
+                2
+              ],
+              "p3": [
+                0,
+                3
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                2,
+                5
+              ],
+              "slug": "nimrod-levi",
+              "he": "נמרוד לוי"
+            },
+            {
+              "name": "K.Lofton Jr",
+              "min": "28:45",
+              "no": 2,
+              "starter": true,
+              "pts": 24,
+              "ast": 7,
+              "stl": 2,
+              "to": 6,
+              "blk": 0,
+              "pf": 3,
+              "reb": 15,
+              "dreb": 13,
+              "oreb": 2,
+              "pir": 43,
+              "plusMinus": 32,
+              "p2": [
+                8,
+                11
+              ],
+              "p3": [
+                0,
+                0
+              ],
+              "ft": [
+                8,
+                9
+              ],
+              "fg": [
+                8,
+                11
+              ],
+              "slug": "kenny-lofton-jr",
+              "he": "קנת' לופטון ג'וניור"
+            },
+            {
+              "name": "D.Miletic",
+              "min": "17:58",
+              "no": 11,
+              "starter": true,
+              "pts": 13,
+              "ast": 0,
+              "stl": 0,
+              "to": 2,
+              "blk": 2,
+              "pf": 2,
+              "reb": 2,
+              "dreb": 2,
+              "oreb": 0,
+              "pir": 13,
+              "plusMinus": 16,
+              "p2": [
+                5,
+                6
+              ],
+              "p3": [
+                0,
+                0
+              ],
+              "ft": [
+                3,
+                4
+              ],
+              "fg": [
+                5,
+                6
+              ],
+              "slug": "dusan-miletic",
+              "he": "דושאן מילטיץ'"
+            },
+            {
+              "name": "M.Milton",
+              "min": "18:09",
+              "no": 9,
+              "starter": false,
+              "pts": 9,
+              "ast": 1,
+              "stl": 0,
+              "to": 1,
+              "blk": 0,
+              "pf": 4,
+              "reb": 2,
+              "dreb": 1,
+              "oreb": 1,
+              "pir": 3,
+              "plusMinus": 8,
+              "p2": [
+                0,
+                2
+              ],
+              "p3": [
+                3,
+                4
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                3,
+                6
+              ],
+              "slug": "shake-milton",
+              "he": "שייק מילטון"
+            },
+            {
+              "name": "D.Roddy",
+              "min": "23:46",
+              "no": 21,
+              "starter": true,
+              "pts": 4,
+              "ast": 3,
+              "stl": 1,
+              "to": 2,
+              "blk": 0,
+              "pf": 2,
+              "reb": 5,
+              "dreb": 3,
+              "oreb": 2,
+              "pir": 8,
+              "plusMinus": 26,
+              "p2": [
+                1,
+                4
+              ],
+              "p3": [
+                0,
+                2
+              ],
+              "ft": [
+                2,
+                2
+              ],
+              "fg": [
+                1,
+                6
+              ],
+              "slug": "david-roddy",
+              "he": "דייויד רודי"
+            },
+            {
+              "name": "J.Smith",
+              "min": "28:15",
+              "no": 3,
+              "starter": true,
+              "pts": 9,
+              "ast": 5,
+              "stl": 0,
+              "to": 2,
+              "blk": 0,
+              "pf": 3,
+              "reb": 3,
+              "dreb": 2,
+              "oreb": 1,
+              "pir": 15,
+              "plusMinus": 9,
+              "p2": [
+                1,
+                1
+              ],
+              "p3": [
+                2,
+                3
+              ],
+              "ft": [
+                1,
+                1
+              ],
+              "fg": [
+                3,
+                4
+              ],
+              "slug": "jaleen-smith",
+              "he": "ג'יילן סמית'"
+            },
+            {
+              "name": "Y.Zoosman",
+              "min": "23:29",
+              "no": 50,
+              "starter": false,
+              "pts": 7,
+              "ast": 1,
+              "stl": 1,
+              "to": 0,
+              "blk": 0,
+              "pf": 4,
+              "reb": 4,
+              "dreb": 2,
+              "oreb": 2,
+              "pir": 9,
+              "plusMinus": 9,
+              "p2": [
+                1,
+                1
+              ],
+              "p3": [
+                1,
+                2
+              ],
+              "ft": [
+                2,
+                2
+              ],
+              "fg": [
+                2,
+                3
+              ],
+              "slug": "yovel-zoosman",
+              "he": "יובל זוסמן"
+            }
+          ],
+          "teamRow": {
+            "name": "קבוצתי",
+            "min": "0:00",
+            "no": 0,
+            "starter": false,
+            "pts": 0,
+            "ast": 0,
+            "stl": 0,
+            "to": 1,
+            "blk": 0,
+            "pf": 0,
+            "reb": 3,
+            "dreb": 3,
+            "oreb": 0,
+            "pir": 2,
+            "plusMinus": 0,
+            "p2": [
+              0,
+              0
+            ],
+            "p3": [
+              0,
+              0
+            ],
+            "ft": [
+              0,
+              0
+            ],
+            "fg": [
+              0,
+              0
+            ]
+          },
+          "totals": {
+            "name": "סה\"כ",
+            "min": "",
+            "no": 0,
+            "starter": false,
+            "pts": 85,
+            "ast": 25,
+            "stl": 8,
+            "to": 20,
+            "blk": 4,
+            "pf": 28,
+            "reb": 43,
+            "dreb": 34,
+            "oreb": 9,
+            "pir": 112,
+            "plusMinus": 130,
+            "p2": [
+              20,
+              33
+            ],
+            "p3": [
+              8,
+              19
+            ],
+            "ft": [
+              21,
+              27
+            ],
+            "fg": [
+              28,
+              52
+            ]
+          },
+          "us": true,
+          "score": 85
+        },
+        {
+          "name": "Cedevita Olimpija Ljubljana",
+          "coach": "Mitrovic, Zvezdan",
+          "players": [
+            {
+              "name": "B.Briant",
+              "min": "6:52",
+              "no": 17,
+              "starter": false,
+              "pts": 1,
+              "ast": 0,
+              "stl": 0,
+              "to": 1,
+              "blk": 1,
+              "pf": 0,
+              "reb": 0,
+              "dreb": 0,
+              "oreb": 0,
+              "pir": 1,
+              "plusMinus": 2,
+              "p2": [
+                0,
+                0
+              ],
+              "p3": [
+                0,
+                0
+              ],
+              "ft": [
+                1,
+                2
+              ],
+              "fg": [
+                0,
+                0
+              ]
+            },
+            {
+              "name": "M.Cerkvenik",
+              "min": "23:34",
+              "no": 20,
+              "starter": false,
+              "pts": 2,
+              "ast": 1,
+              "stl": 0,
+              "to": 0,
+              "blk": 0,
+              "pf": 2,
+              "reb": 5,
+              "dreb": 3,
+              "oreb": 2,
+              "pir": 2,
+              "plusMinus": -15,
+              "p2": [
+                1,
+                3
+              ],
+              "p3": [
+                0,
+                2
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "A.Cowan",
+              "min": "28:21",
+              "no": 1,
+              "starter": false,
+              "pts": 20,
+              "ast": 3,
+              "stl": 1,
+              "to": 3,
+              "blk": 0,
+              "pf": 4,
+              "reb": 1,
+              "dreb": 1,
+              "oreb": 0,
+              "pir": 18,
+              "plusMinus": -23,
+              "p2": [
+                1,
+                3
+              ],
+              "p3": [
+                2,
+                5
+              ],
+              "ft": [
+                12,
+                18
+              ],
+              "fg": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "J.Gainey",
+              "min": "19:53",
+              "no": 4,
+              "starter": false,
+              "pts": 7,
+              "ast": 0,
+              "stl": 1,
+              "to": 1,
+              "blk": 0,
+              "pf": 4,
+              "reb": 1,
+              "dreb": 1,
+              "oreb": 0,
+              "pir": -1,
+              "plusMinus": -11,
+              "p2": [
+                0,
+                4
+              ],
+              "p3": [
+                2,
+                4
+              ],
+              "ft": [
+                1,
+                2
+              ],
+              "fg": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "C.Houindo",
+              "min": "16:40",
+              "no": 8,
+              "starter": false,
+              "pts": 10,
+              "ast": 0,
+              "stl": 0,
+              "to": 1,
+              "blk": 1,
+              "pf": 5,
+              "reb": 2,
+              "dreb": 1,
+              "oreb": 1,
+              "pir": 7,
+              "plusMinus": -9,
+              "p2": [
+                2,
+                3
+              ],
+              "p3": [
+                1,
+                2
+              ],
+              "ft": [
+                3,
+                6
+              ],
+              "fg": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "M.Hurt",
+              "min": "27:12",
+              "no": 21,
+              "starter": true,
+              "pts": 5,
+              "ast": 2,
+              "stl": 1,
+              "to": 2,
+              "blk": 0,
+              "pf": 0,
+              "reb": 4,
+              "dreb": 2,
+              "oreb": 2,
+              "pir": 0,
+              "plusMinus": -30,
+              "p2": [
+                2,
+                7
+              ],
+              "p3": [
+                0,
+                3
+              ],
+              "ft": [
+                1,
+                2
+              ],
+              "fg": [
+                2,
+                10
+              ]
+            },
+            {
+              "name": "J.Johnson",
+              "min": "16:47",
+              "no": 34,
+              "starter": true,
+              "pts": 2,
+              "ast": 0,
+              "stl": 1,
+              "to": 2,
+              "blk": 0,
+              "pf": 5,
+              "reb": 3,
+              "dreb": 2,
+              "oreb": 1,
+              "pir": -1,
+              "plusMinus": -4,
+              "p2": [
+                1,
+                1
+              ],
+              "p3": [
+                0,
+                0
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                1,
+                1
+              ]
+            },
+            {
+              "name": "U.Kroflic",
+              "min": "1:25",
+              "no": 23,
+              "starter": true,
+              "pts": 2,
+              "ast": 0,
+              "stl": 1,
+              "to": 0,
+              "blk": 0,
+              "pf": 0,
+              "reb": 0,
+              "dreb": 0,
+              "oreb": 0,
+              "pir": 1,
+              "plusMinus": 2,
+              "p2": [
+                1,
+                2
+              ],
+              "p3": [
+                0,
+                0
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "R.Lomazs",
+              "min": "31:06",
+              "no": 6,
+              "starter": true,
+              "pts": 7,
+              "ast": 3,
+              "stl": 2,
+              "to": 2,
+              "blk": 0,
+              "pf": 3,
+              "reb": 1,
+              "dreb": 1,
+              "oreb": 0,
+              "pir": 7,
+              "plusMinus": -26,
+              "p2": [
+                2,
+                4
+              ],
+              "p3": [
+                1,
+                4
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "R.Radovic",
+              "min": "18:02",
+              "no": 3,
+              "starter": true,
+              "pts": 3,
+              "ast": 0,
+              "stl": 2,
+              "to": 2,
+              "blk": 0,
+              "pf": 4,
+              "reb": 1,
+              "dreb": 1,
+              "oreb": 0,
+              "pir": -2,
+              "plusMinus": -12,
+              "p2": [
+                1,
+                1
+              ],
+              "p3": [
+                0,
+                3
+              ],
+              "ft": [
+                1,
+                1
+              ],
+              "fg": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "D.Skara",
+              "min": "10:08",
+              "no": 24,
+              "starter": false,
+              "pts": 0,
+              "ast": 2,
+              "stl": 0,
+              "to": 0,
+              "blk": 0,
+              "pf": 0,
+              "reb": 3,
+              "dreb": 3,
+              "oreb": 0,
+              "pir": 3,
+              "plusMinus": -4,
+              "p2": [
+                0,
+                1
+              ],
+              "p3": [
+                0,
+                1
+              ],
+              "ft": [
+                0,
+                0
+              ],
+              "fg": [
+                0,
+                2
+              ]
+            }
+          ],
+          "teamRow": {
+            "name": "קבוצתי",
+            "min": "0:00",
+            "no": 0,
+            "starter": false,
+            "pts": 0,
+            "ast": 0,
+            "stl": 0,
+            "to": 1,
+            "blk": 0,
+            "pf": 0,
+            "reb": 3,
+            "dreb": 1,
+            "oreb": 2,
+            "pir": 2,
+            "plusMinus": 0,
+            "p2": [
+              0,
+              0
+            ],
+            "p3": [
+              0,
+              0
+            ],
+            "ft": [
+              0,
+              0
+            ],
+            "fg": [
+              0,
+              0
+            ]
+          },
+          "totals": {
+            "name": "סה\"כ",
+            "min": "",
+            "no": 0,
+            "starter": false,
+            "pts": 59,
+            "ast": 11,
+            "stl": 9,
+            "to": 15,
+            "blk": 2,
+            "pf": 27,
+            "reb": 24,
+            "dreb": 16,
+            "oreb": 8,
+            "pir": 37,
+            "plusMinus": -130,
+            "p2": [
+              11,
+              29
+            ],
+            "p3": [
+              6,
+              24
+            ],
+            "ft": [
+              19,
+              31
+            ],
+            "fg": [
+              17,
+              53
+            ]
+          },
+          "us": false,
+          "score": 59
+        }
+      ],
+      "teamStats": [],
+      "euroCode": 132,
+      "euroSeason": "U2026",
+      "date": "2026-12-09T19:00:00Z",
+      "competition": "יורוקאפ",
+      "venue": "Hala Sportova Ranko Zeravica",
+      "source": {
+        "name": "הפיד הרשמי של היורוקאפ",
+        "note": "טופס המשחק, מזהה 132 בעונת U2026"
+      },
+      "links": [],
       "collected": true
     }
   }
