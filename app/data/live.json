@@ -1,4 +1,12 @@
 {
-  "state": "idle",
-  "updated": "2026-12-06T21:16:44+00:00"
+  "state": "starting",
+  "game": {
+    "gameId": "20261209-euro-CedevitaOlim",
+    "competition": "יורוקאפ",
+    "home": "הפועל ירושלים",
+    "away": "Cedevita Olimpija Ljubljana",
+    "date": "2026-12-09T19:00:00Z",
+    "venue": "Hala Sportova Ranko Zeravica"
+  },
+  "updated": "2026-12-09T17:53:00+00:00"
 }
