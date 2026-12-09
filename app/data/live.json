@@ -1,5 +1,24 @@
 {
-  "state": "playing",
+  "state": "final",
+  "home": 85,
+  "away": 59,
+  "ourScore": 85,
+  "theirScore": 59,
+  "quarter": 4,
+  "partials": {
+    "us": [
+      24,
+      25,
+      13,
+      23
+    ],
+    "them": [
+      20,
+      13,
+      18,
+      8
+    ]
+  },
   "game": {
     "gameId": "20261209-euro-CedevitaOlim",
     "competition": "יורוקאפ",
@@ -8,5 +27,5 @@
     "date": "2026-12-09T19:00:00Z",
     "venue": "Hala Sportova Ranko Zeravica"
   },
-  "updated": "2026-12-09T21:04:32+00:00"
+  "updated": "2026-12-09T21:09:38+00:00"
 }
