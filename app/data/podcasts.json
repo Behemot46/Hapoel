@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:15:20Z",
+  "updated": "2026-12-10T18:35:53Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -21,7 +21,7 @@
       "title": "ספיק נ׳ רול",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A1%D7%A4%D7%99%D7%A7-%D7%A0-%D7%A8%D7%95%D7%9C-%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99/id1623083958?uo=4",
-      "latest": "2026-12-02T11:26:26Z"
+      "latest": "2026-12-10T10:32:12Z"
     },
     {
       "id": "1675729649",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1623083958",
+      "show": "ספיק נ׳ רול",
+      "about": "league",
+      "title": "הכל בידיים של ירושלים",
+      "url": "https://omny.fm/shows/speaknrolisrael/c24e33ee-33a0-4d64-9bb1-b51c00abbab4",
+      "published": "2026-12-10T10:32:12Z",
+      "duration": 5252
+    },
     {
       "showId": "1698308776",
       "show": "דאבל דריבל",
@@ -243,15 +252,6 @@
       "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
       "published": "2026-11-15T00:16:00Z",
       "duration": 5794
-    },
-    {
-      "showId": "1623083958",
-      "show": "ספיק נ׳ רול",
-      "about": "league",
-      "title": "מסכמים דרבי מופרע",
-      "url": "https://omny.fm/shows/speaknrolisrael/659c3e2c-cb1f-4175-bfa4-b4ff00a3c956",
-      "published": "2026-11-11T10:02:14Z",
-      "duration": 5142
     },
     {
       "showId": "1573775015",
