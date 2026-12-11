@@ -1,7 +1,7 @@
 {
   "competition": "יורוקאפ",
   "season": "2026/27",
-  "round": 10,
+  "round": 9,
   "ourGroup": "Group A",
   "groups": [
     {
@@ -11,81 +11,81 @@
           "pos": 1,
           "team": "Hapoel Midtown Jerusalem",
           "code": "JER",
-          "played": 7,
-          "wins": 7,
+          "played": 9,
+          "wins": 9,
           "losses": 0,
-          "for": 619,
-          "against": 518
+          "for": 795,
+          "against": 657
         },
         {
           "pos": 2,
           "team": "Aris Thessaloniki",
           "code": "ARI",
-          "played": 7,
-          "wins": 6,
-          "losses": 1,
-          "for": 634,
-          "against": 539
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "for": 803,
+          "against": 725
         },
         {
           "pos": 3,
           "team": "Le Mans Sarthe Basket",
           "code": "LEM",
-          "played": 7,
+          "played": 9,
           "wins": 4,
-          "losses": 3,
-          "for": 565,
-          "against": 547
+          "losses": 5,
+          "for": 732,
+          "against": 738
         },
         {
           "pos": 4,
           "team": "Baglietto Derthona Tortona",
           "code": "TRT",
-          "played": 7,
-          "wins": 3,
-          "losses": 4,
-          "for": 558,
-          "against": 575
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "for": 745,
+          "against": 752
         },
         {
           "pos": 5,
           "team": "Riga Zelli",
           "code": "RIG",
-          "played": 7,
-          "wins": 3,
-          "losses": 4,
-          "for": 550,
-          "against": 597
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "for": 727,
+          "against": 782
         },
         {
           "pos": 6,
           "team": "Cedevita Olimpija Ljubljana",
           "code": "LJU",
-          "played": 7,
-          "wins": 2,
-          "losses": 5,
-          "for": 516,
-          "against": 547
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "for": 651,
+          "against": 694
         },
         {
           "pos": 7,
           "team": "Rostock Seawolves",
           "code": "RTK",
-          "played": 7,
-          "wins": 2,
-          "losses": 5,
-          "for": 549,
-          "against": 605
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "for": 722,
+          "against": 777
         },
         {
           "pos": 8,
           "team": "Recoletas Salud San Pablo Burgos",
           "code": "BGS",
-          "played": 7,
-          "wins": 1,
-          "losses": 6,
-          "for": 538,
-          "against": 601
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "for": 700,
+          "against": 750
         }
       ]
     },
@@ -96,81 +96,81 @@
           "pos": 1,
           "team": "La Laguna Tenerife",
           "code": "TNF",
-          "played": 7,
-          "wins": 6,
+          "played": 9,
+          "wins": 8,
           "losses": 1,
-          "for": 640,
-          "against": 553
+          "for": 821,
+          "against": 710
         },
         {
           "pos": 2,
-          "team": "London Lions",
-          "code": "LLI",
-          "played": 7,
-          "wins": 4,
-          "losses": 3,
-          "for": 560,
-          "against": 517
+          "team": "Umana Reyer Venice",
+          "code": "VNC",
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "for": 811,
+          "against": 735
         },
         {
           "pos": 3,
           "team": "Maxima Roma",
           "code": "MRO",
-          "played": 7,
-          "wins": 4,
-          "losses": 3,
-          "for": 609,
-          "against": 585
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "for": 785,
+          "against": 747
         },
         {
           "pos": 4,
-          "team": "Umana Reyer Venice",
-          "code": "VNC",
-          "played": 7,
-          "wins": 3,
+          "team": "London Lions",
+          "code": "LLI",
+          "played": 9,
+          "wins": 5,
           "losses": 4,
-          "for": 604,
-          "against": 564
+          "for": 697,
+          "against": 662
         },
         {
           "pos": 5,
-          "team": "Turk Telekom Ankara",
-          "code": "TTK",
-          "played": 7,
-          "wins": 3,
-          "losses": 4,
-          "for": 564,
-          "against": 566
+          "team": "Skyliners Frankfurt",
+          "code": "FRA",
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "for": 795,
+          "against": 855
         },
         {
           "pos": 6,
-          "team": "Siauliai Basketball",
-          "code": "SIA",
-          "played": 7,
+          "team": "Turk Telekom Ankara",
+          "code": "TTK",
+          "played": 9,
           "wins": 3,
-          "losses": 4,
-          "for": 560,
-          "against": 605
+          "losses": 6,
+          "for": 727,
+          "against": 754
         },
         {
           "pos": 7,
-          "team": "Skyliners Frankfurt",
-          "code": "FRA",
-          "played": 7,
+          "team": "Siauliai Basketball",
+          "code": "SIA",
+          "played": 9,
           "wins": 3,
-          "losses": 4,
-          "for": 606,
-          "against": 663
+          "losses": 6,
+          "for": 700,
+          "against": 765
         },
         {
           "pos": 8,
           "team": "U-BT Cluj-Napoca",
           "code": "CLU",
-          "played": 7,
-          "wins": 2,
-          "losses": 5,
-          "for": 570,
-          "against": 660
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "for": 731,
+          "against": 839
         }
       ]
     },
@@ -181,81 +181,81 @@
           "pos": 1,
           "team": "Napoli Basketball",
           "code": "NAP",
-          "played": 7,
-          "wins": 7,
-          "losses": 0,
-          "for": 652,
-          "against": 580
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "for": 834,
+          "against": 756
         },
         {
           "pos": 2,
           "team": "Tofas Bursa",
           "code": "BUR",
-          "played": 7,
-          "wins": 6,
-          "losses": 1,
-          "for": 634,
-          "against": 568
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "for": 800,
+          "against": 730
         },
         {
           "pos": 3,
           "team": "Buducnost VOLI Podgorica",
           "code": "BUD",
-          "played": 7,
-          "wins": 4,
-          "losses": 3,
-          "for": 619,
-          "against": 591
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "for": 798,
+          "against": 782
         },
         {
           "pos": 4,
           "team": "NINERS Chemnitz",
           "code": "NIN",
-          "played": 7,
-          "wins": 4,
-          "losses": 3,
-          "for": 615,
-          "against": 598
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "for": 782,
+          "against": 770
         },
         {
           "pos": 5,
           "team": "Cosea JL Bourg-en-Bresse",
           "code": "BOU",
-          "played": 7,
-          "wins": 2,
+          "played": 9,
+          "wins": 4,
           "losses": 5,
-          "for": 568,
-          "against": 593
+          "for": 736,
+          "against": 744
         },
         {
           "pos": 6,
-          "team": "Neptunas Klaipeda",
-          "code": "KLA",
-          "played": 7,
-          "wins": 2,
+          "team": "Dolomiti Energia Trento",
+          "code": "TRN",
+          "played": 9,
+          "wins": 4,
           "losses": 5,
-          "for": 593,
-          "against": 632
+          "for": 760,
+          "against": 783
         },
         {
           "pos": 7,
-          "team": "Dolomiti Energia Trento",
-          "code": "TRN",
-          "played": 7,
+          "team": "Neptunas Klaipeda",
+          "code": "KLA",
+          "played": 9,
           "wins": 2,
-          "losses": 5,
-          "for": 575,
-          "against": 623
+          "losses": 7,
+          "for": 754,
+          "against": 810
         },
         {
           "pos": 8,
           "team": "Slask Wroclaw",
           "code": "WRO",
-          "played": 7,
+          "played": 9,
           "wins": 1,
-          "losses": 6,
-          "for": 558,
-          "against": 629
+          "losses": 8,
+          "for": 723,
+          "against": 812
         }
       ]
     },
@@ -266,81 +266,81 @@
           "pos": 1,
           "team": "Bahcesehir College Istanbul",
           "code": "BAH",
-          "played": 7,
-          "wins": 6,
+          "played": 9,
+          "wins": 8,
           "losses": 1,
-          "for": 647,
-          "against": 537
+          "for": 847,
+          "against": 675
         },
         {
           "pos": 2,
           "team": "PAOK Thessaloniki",
           "code": "PAO",
-          "played": 7,
-          "wins": 5,
+          "played": 9,
+          "wins": 7,
           "losses": 2,
-          "for": 614,
-          "against": 574
+          "for": 794,
+          "against": 725
         },
         {
           "pos": 3,
           "team": "Kids&Us Manresa",
           "code": "MAN",
-          "played": 7,
+          "played": 9,
           "wins": 5,
-          "losses": 2,
-          "for": 617,
-          "against": 583
+          "losses": 4,
+          "for": 770,
+          "against": 762
         },
         {
           "pos": 4,
           "team": "ratiopharm ulm",
           "code": "ULM",
-          "played": 7,
-          "wins": 3,
-          "losses": 4,
-          "for": 613,
-          "against": 612
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "for": 782,
+          "against": 771
         },
         {
           "pos": 5,
-          "team": "Roma Basketball",
-          "code": "BCR",
-          "played": 7,
-          "wins": 3,
-          "losses": 4,
-          "for": 601,
-          "against": 631
+          "team": "Lietkabelis Panevezys",
+          "code": "LKB",
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "for": 695,
+          "against": 749
         },
         {
           "pos": 6,
-          "team": "Lietkabelis Panevezys",
-          "code": "LKB",
-          "played": 7,
+          "team": "BOSNA BH Telecom Sarajevo",
+          "code": "BOS",
+          "played": 9,
           "wins": 3,
-          "losses": 4,
-          "for": 516,
-          "against": 572
+          "losses": 6,
+          "for": 721,
+          "against": 749
         },
         {
           "pos": 7,
-          "team": "BOSNA BH Telecom Sarajevo",
-          "code": "BOS",
-          "played": 7,
-          "wins": 2,
-          "losses": 5,
-          "for": 559,
-          "against": 573
+          "team": "Roma Basketball",
+          "code": "BCR",
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "for": 757,
+          "against": 818
         },
         {
           "pos": 8,
           "team": "Balkan Botevgrad",
           "code": "BLK",
-          "played": 7,
-          "wins": 1,
-          "losses": 6,
-          "for": 470,
-          "against": 555
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "for": 624,
+          "against": 741
         }
       ]
     }
