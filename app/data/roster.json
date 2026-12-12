@@ -169,6 +169,16 @@
       "photo": "img/players/nimrod-levi.jpg"
     },
     {
+      "name": "ליאור הרשקו",
+      "nameHe": "ליאור הרשקו",
+      "number": 18,
+      "birthDate": "2008-07-24",
+      "born": 2008,
+      "clubId": "29247",
+      "source": "club",
+      "slug": "p-29247"
+    },
+    {
       "name": "David Roddy",
       "number": 21,
       "position": "פורוורד",
