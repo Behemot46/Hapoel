@@ -431,9 +431,9 @@
       "home": "נס ציונה",
       "away": "הפועל ירושלים",
       "venue": "לב המושבה, נס ציונה",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 62,
+      "awayScore": 71,
       "broadcast": {
         "channel": "5STARS"
       }
