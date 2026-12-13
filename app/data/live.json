@@ -1,5 +1,9 @@
 {
-  "state": "playing",
+  "state": "final",
+  "home": 71,
+  "away": 62,
+  "ourScore": 71,
+  "theirScore": 62,
   "game": {
     "gameId": "20261213-נסציונה",
     "competition": "ליגת Winner סל, מחזור 9",
@@ -8,5 +12,5 @@
     "date": "2026-12-13T18:30:00+02:00",
     "venue": "לב המושבה, נס ציונה"
   },
-  "updated": "2026-12-13T18:18:41+00:00"
+  "updated": "2026-12-13T18:28:45+00:00"
 }
