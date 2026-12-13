@@ -28,7 +28,7 @@
     },
     {
       "pos": 4,
-      "team": "גליל עליון",
+      "team": "מכבי ת\"א",
       "played": 8,
       "wins": 5,
       "losses": 3,
@@ -36,6 +36,14 @@
     },
     {
       "pos": 5,
+      "team": "גליל עליון",
+      "played": 8,
+      "wins": 5,
+      "losses": 3,
+      "points": 13
+    },
+    {
+      "pos": 6,
       "team": "נס ציונה",
       "played": 9,
       "wins": 4,
@@ -43,7 +51,15 @@
       "points": 13
     },
     {
-      "pos": 6,
+      "pos": 7,
+      "team": "מכבי רמת גן",
+      "played": 9,
+      "wins": 4,
+      "losses": 5,
+      "points": 13
+    },
+    {
+      "pos": 8,
       "team": "הפועל אילת",
       "played": 8,
       "wins": 4,
@@ -51,28 +67,12 @@
       "points": 12
     },
     {
-      "pos": 7,
-      "team": "מכבי רמת גן",
-      "played": 8,
-      "wins": 4,
-      "losses": 4,
-      "points": 12
-    },
-    {
-      "pos": 8,
+      "pos": 9,
       "team": "בני הרצליה",
       "played": 9,
       "wins": 3,
       "losses": 6,
       "points": 12
-    },
-    {
-      "pos": 9,
-      "team": "מכבי ת\"א",
-      "played": 7,
-      "wins": 4,
-      "losses": 3,
-      "points": 11
     },
     {
       "pos": 10,
