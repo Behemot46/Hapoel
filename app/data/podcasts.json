@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:35:15Z",
+  "updated": "2026-12-13T18:03:03Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -35,7 +35,7 @@
       "title": "דאבל דריבל",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%93%D7%90%D7%91%D7%9C-%D7%93%D7%A8%D7%99%D7%91%D7%9C/id1698308776?uo=4",
-      "latest": "2026-12-08T13:21:52Z"
+      "latest": "2026-12-13T14:31:26Z"
     },
     {
       "id": "1648115499",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1698308776",
+      "show": "דאבל דריבל",
+      "about": "league",
+      "title": "משחק של דמעות | הפועל מאבדת כיוון, מכבי שוקעת והארפר חוזר לירושלים של לופטון",
+      "url": "https://podcasters.spotify.com/pod/show/walla-sport/episodes/ep-e3u5do1",
+      "published": "2026-12-13T14:31:26Z",
+      "duration": 3440
+    },
     {
       "showId": "1623083958",
       "show": "ספיק נ׳ רול",
@@ -234,15 +243,6 @@
       "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/10-e3sek13",
       "published": "2026-11-15T21:40:33Z",
       "duration": 4250
-    },
-    {
-      "showId": "1698308776",
-      "show": "דאבל דריבל",
-      "about": "league",
-      "title": "מי מספר אחת? | ירושלים משתלטת על הפסגה, מכבי מחפשת יציבות, הפועל מאבדת גובה ודני אבדיה פורח",
-      "url": "https://podcasters.spotify.com/pod/show/walla-sport/episodes/ep-e3se8av",
-      "published": "2026-11-15T16:40:49Z",
-      "duration": 4555
     },
     {
       "showId": "1675729649",
