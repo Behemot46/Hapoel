@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:23:49+00:00",
+  "lastUpdated": "2026-12-13T18:44:16+00:00",
   "sample": false,
   "sources": {
     "standings": {
@@ -20,7 +20,7 @@
     },
     "news": {
       "ok": true,
-      "detail": "הקצב הוא פעם ביומיים, והמדור נכתב לפני 0 שעות"
+      "detail": "הקצב הוא פעם ביומיים, והמדור נכתב לפני 1 שעות"
     },
     "podcasts": {
       "ok": true,
@@ -32,7 +32,7 @@
     },
     "gameStats": {
       "ok": true,
-      "detail": "1 טפסים חדשים, 22 בסך הכול"
+      "detail": "22 טפסים, אין חדש"
     },
     "playerSeason": {
       "ok": true,
