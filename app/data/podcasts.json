@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:42:30Z",
+  "updated": "2026-12-15T23:28:34Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -28,7 +28,7 @@
       "title": "שוט",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "latest": "2026-12-07T16:06:00Z"
+      "latest": "2026-12-14T22:21:00Z"
     },
     {
       "id": "1698308776",
@@ -42,10 +42,28 @@
       "title": "אנחנו במפה",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%91%D7%9E%D7%A4%D7%94-%D7%94%D7%9B%D7%9C-%D7%A2%D7%9C-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%95%D7%AA-%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94/id1648115499?uo=4",
-      "latest": "2026-12-08T12:17:03Z"
+      "latest": "2026-12-14T19:50:34Z"
     }
   ],
   "items": [
+    {
+      "showId": "1675729649",
+      "show": "שוט",
+      "about": "league",
+      "title": "הכדורסל חוזר לישראל! הפועל ת\"א מחליפה מאמן, מכבי ת\"א אדישה והפועל י\"ם לא מפסיקה לנצח | שוט, פרק 210",
+      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
+      "published": "2026-12-14T22:21:00Z",
+      "duration": 4935
+    },
+    {
+      "showId": "1648115499",
+      "show": "אנחנו במפה",
+      "about": "league",
+      "title": "מגיעים מהחופשה",
+      "url": "https://rss.com/podcasts/we-are-on-the-map/3419099",
+      "published": "2026-12-14T19:50:34Z",
+      "duration": 5039
+    },
     {
       "showId": "1573775015",
       "show": "כיפה אדומה",
@@ -227,15 +245,6 @@
       "duration": 5749
     },
     {
-      "showId": "1648115499",
-      "show": "אנחנו במפה",
-      "about": "league",
-      "title": "בתקופה מטריפה",
-      "url": "https://rss.com/podcasts/we-are-on-the-map/3325617",
-      "published": "2026-11-16T18:39:03Z",
-      "duration": 6216
-    },
-    {
       "showId": "1573775015",
       "show": "כיפה אדומה",
       "about": "team",
@@ -252,15 +261,6 @@
       "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/10-e3sek13",
       "published": "2026-11-15T21:40:33Z",
       "duration": 4250
-    },
-    {
-      "showId": "1675729649",
-      "show": "שוט",
-      "about": "league",
-      "title": "הקבוצה הטובה בישראל: הפועל י-ם מנצחת בקלאסיקו, עתיד העונה של מכבי והפועל ת\"א | שוט, פרק 206",
-      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "published": "2026-11-15T00:16:00Z",
-      "duration": 5794
     }
   ]
 }

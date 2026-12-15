@@ -28,6 +28,14 @@
     },
     {
       "pos": 4,
+      "team": "גליל עליון",
+      "played": 9,
+      "wins": 5,
+      "losses": 4,
+      "points": 14
+    },
+    {
+      "pos": 5,
       "team": "מכבי ת\"א",
       "played": 8,
       "wins": 5,
@@ -35,16 +43,8 @@
       "points": 13
     },
     {
-      "pos": 5,
-      "team": "גליל עליון",
-      "played": 8,
-      "wins": 5,
-      "losses": 3,
-      "points": 13
-    },
-    {
       "pos": 6,
-      "team": "נס ציונה",
+      "team": "מכבי אשדוד",
       "played": 9,
       "wins": 4,
       "losses": 5,
@@ -61,13 +61,29 @@
     {
       "pos": 8,
       "team": "הפועל אילת",
-      "played": 8,
+      "played": 9,
       "wins": 4,
-      "losses": 4,
-      "points": 12
+      "losses": 5,
+      "points": 13
     },
     {
       "pos": 9,
+      "team": "הפועל חולון",
+      "played": 9,
+      "wins": 4,
+      "losses": 5,
+      "points": 13
+    },
+    {
+      "pos": 10,
+      "team": "נס ציונה",
+      "played": 9,
+      "wins": 4,
+      "losses": 5,
+      "points": 13
+    },
+    {
+      "pos": 11,
       "team": "בני הרצליה",
       "played": 9,
       "wins": 3,
@@ -75,24 +91,8 @@
       "points": 12
     },
     {
-      "pos": 10,
-      "team": "הפועל חולון",
-      "played": 8,
-      "wins": 3,
-      "losses": 5,
-      "points": 11
-    },
-    {
-      "pos": 11,
-      "team": "מכבי אשדוד",
-      "played": 8,
-      "wins": 3,
-      "losses": 5,
-      "points": 11
-    },
-    {
       "pos": 12,
-      "team": "הפועל העמק",
+      "team": "קריית אתא",
       "played": 9,
       "wins": 2,
       "losses": 7,
@@ -100,19 +100,19 @@
     },
     {
       "pos": 13,
-      "team": "קריית אתא",
-      "played": 8,
+      "team": "הפועל העמק",
+      "played": 9,
       "wins": 2,
-      "losses": 6,
-      "points": 10
+      "losses": 7,
+      "points": 11
     },
     {
       "pos": 14,
       "team": "הפועל ב\"ש",
-      "played": 7,
-      "wins": 2,
+      "played": 8,
+      "wins": 3,
       "losses": 5,
-      "points": 9
+      "points": 11
     }
   ]
 }
