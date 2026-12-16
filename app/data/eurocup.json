@@ -96,11 +96,11 @@
           "pos": 1,
           "team": "La Laguna Tenerife",
           "code": "TNF",
-          "played": 9,
-          "wins": 8,
+          "played": 10,
+          "wins": 9,
           "losses": 1,
-          "for": 821,
-          "against": 710
+          "for": 906,
+          "against": 790
         },
         {
           "pos": 2,
@@ -126,11 +126,11 @@
           "pos": 4,
           "team": "Maxima Roma",
           "code": "MRO",
-          "played": 9,
+          "played": 10,
           "wins": 5,
-          "losses": 4,
-          "for": 785,
-          "against": 747
+          "losses": 5,
+          "for": 865,
+          "against": 832
         },
         {
           "pos": 5,
