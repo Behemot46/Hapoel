@@ -11,11 +11,11 @@
           "pos": 1,
           "team": "Hapoel Midtown Jerusalem",
           "code": "JER",
-          "played": 9,
-          "wins": 9,
+          "played": 10,
+          "wins": 10,
           "losses": 0,
-          "for": 795,
-          "against": 657
+          "for": 891,
+          "against": 736
         },
         {
           "pos": 2,
@@ -81,11 +81,11 @@
           "pos": 8,
           "team": "Recoletas Salud San Pablo Burgos",
           "code": "BGS",
-          "played": 9,
+          "played": 10,
           "wins": 2,
-          "losses": 7,
-          "for": 700,
-          "against": 750
+          "losses": 8,
+          "for": 779,
+          "against": 846
         }
       ]
     },
