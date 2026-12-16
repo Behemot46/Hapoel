@@ -1,31 +1,4 @@
 {
-  "state": "final",
-  "home": 96,
-  "away": 79,
-  "ourScore": 96,
-  "theirScore": 79,
-  "quarter": 4,
-  "partials": {
-    "us": [
-      20,
-      28,
-      26,
-      22
-    ],
-    "them": [
-      19,
-      17,
-      16,
-      27
-    ]
-  },
-  "game": {
-    "gameId": "20261216-euro-RecoletasSal",
-    "competition": "יורוקאפ",
-    "home": "הפועל ירושלים",
-    "away": "Recoletas Salud San Pablo Burgos",
-    "date": "2026-12-16T19:00:00Z",
-    "venue": "Hala Sportova Ranko Zeravica"
-  },
-  "updated": "2026-12-16T21:55:56+00:00"
+  "state": "idle",
+  "updated": "2026-12-16T22:00:59+00:00"
 }
