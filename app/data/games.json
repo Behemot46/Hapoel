@@ -446,11 +446,21 @@
       "home": "הפועל ירושלים",
       "away": "Recoletas Salud San Pablo Burgos",
       "venue": "Hala Sportova Ranko Zeravica",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homePartials": null,
-      "awayPartials": null,
+      "status": "finished",
+      "homeScore": 96,
+      "awayScore": 79,
+      "homePartials": [
+        20,
+        28,
+        26,
+        22
+      ],
+      "awayPartials": [
+        19,
+        17,
+        16,
+        27
+      ],
       "broadcast": {
         "channel": "ספורט1"
       }

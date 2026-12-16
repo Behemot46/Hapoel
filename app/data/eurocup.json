@@ -211,11 +211,11 @@
           "pos": 4,
           "team": "NINERS Chemnitz",
           "code": "NIN",
-          "played": 9,
+          "played": 10,
           "wins": 5,
-          "losses": 4,
-          "for": 782,
-          "against": 770
+          "losses": 5,
+          "for": 870,
+          "against": 858
         },
         {
           "pos": 5,
@@ -231,11 +231,11 @@
           "pos": 6,
           "team": "Dolomiti Energia Trento",
           "code": "TRN",
-          "played": 9,
-          "wins": 4,
+          "played": 10,
+          "wins": 5,
           "losses": 5,
-          "for": 760,
-          "against": 783
+          "for": 848,
+          "against": 871
         },
         {
           "pos": 7,
