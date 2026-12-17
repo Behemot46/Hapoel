@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:22:25Z",
+  "updated": "2026-12-17T12:28:58Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -21,7 +21,7 @@
       "title": "ספיק נ׳ רול",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A1%D7%A4%D7%99%D7%A7-%D7%A0-%D7%A8%D7%95%D7%9C-%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99/id1623083958?uo=4",
-      "latest": "2026-12-10T10:32:12Z"
+      "latest": "2026-12-17T10:42:12Z"
     },
     {
       "id": "1675729649",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1623083958",
+      "show": "ספיק נ׳ רול",
+      "about": "league",
+      "title": "סערה שלא נגמרת",
+      "url": "https://omny.fm/shows/speaknrolisrael/0cf49324-a3b1-44f9-a712-b52300ae69a4",
+      "published": "2026-12-17T10:42:12Z",
+      "duration": 5286
+    },
     {
       "showId": "1675729649",
       "show": "שוט",
@@ -234,15 +243,6 @@
       "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
       "published": "2026-11-22T18:06:00Z",
       "duration": 5012
-    },
-    {
-      "showId": "1623083958",
-      "show": "ספיק נ׳ רול",
-      "about": "league",
-      "title": "יממה גדושה של כדורסל",
-      "url": "https://omny.fm/shows/speaknrolisrael/8a6895d8-bb78-4d2a-b5ca-b50600b8c852",
-      "published": "2026-11-18T11:18:56Z",
-      "duration": 5749
     },
     {
       "showId": "1573775015",
