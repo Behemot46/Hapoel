@@ -522,8 +522,8 @@
       "awayPartials": null
     },
     {
-      "id": "20270103-ראשוןלציון",
-      "date": "2027-01-03T12:00:00+02:00",
+      "id": "20270102-ראשוןלציון",
+      "date": "2027-01-02T19:15:00+02:00",
       "competition": "ליגת Winner סל, מחזור 12",
       "home": "ראשון לציון",
       "away": "הפועל ירושלים",
@@ -531,9 +531,6 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "note": "המועד לא סופי, והשעה טרם נקבעה",
-      "timeTbd": true,
-      "provisional": true,
       "broadcast": {
         "pending": true
       }
@@ -554,7 +551,7 @@
     },
     {
       "id": "20270110-גלילעליון",
-      "date": "2027-01-10T12:00:00+02:00",
+      "date": "2027-01-10T18:30:00+02:00",
       "competition": "ליגת Winner סל, מחזור 13",
       "home": "הפועל ירושלים",
       "away": "גליל עליון",
@@ -562,9 +559,6 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "note": "המועד לא סופי, והשעה טרם נקבעה",
-      "timeTbd": true,
-      "provisional": true,
       "broadcast": {
         "pending": true
       }

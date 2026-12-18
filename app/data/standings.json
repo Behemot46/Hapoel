@@ -28,6 +28,14 @@
     },
     {
       "pos": 4,
+      "team": "מכבי אשדוד",
+      "played": 10,
+      "wins": 5,
+      "losses": 5,
+      "points": 15
+    },
+    {
+      "pos": 5,
       "team": "גליל עליון",
       "played": 9,
       "wins": 5,
@@ -35,20 +43,12 @@
       "points": 14
     },
     {
-      "pos": 5,
-      "team": "מכבי ת\"א",
-      "played": 8,
-      "wins": 5,
-      "losses": 3,
-      "points": 13
-    },
-    {
       "pos": 6,
-      "team": "מכבי אשדוד",
-      "played": 9,
+      "team": "הפועל חולון",
+      "played": 10,
       "wins": 4,
-      "losses": 5,
-      "points": 13
+      "losses": 6,
+      "points": 14
     },
     {
       "pos": 7,
@@ -60,7 +60,7 @@
     },
     {
       "pos": 8,
-      "team": "הפועל אילת",
+      "team": "נס ציונה",
       "played": 9,
       "wins": 4,
       "losses": 5,
@@ -68,15 +68,15 @@
     },
     {
       "pos": 9,
-      "team": "הפועל חולון",
-      "played": 9,
-      "wins": 4,
-      "losses": 5,
+      "team": "מכבי ת\"א",
+      "played": 8,
+      "wins": 5,
+      "losses": 3,
       "points": 13
     },
     {
       "pos": 10,
-      "team": "נס ציונה",
+      "team": "הפועל אילת",
       "played": 9,
       "wins": 4,
       "losses": 5,
