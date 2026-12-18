@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:28:58Z",
+  "updated": "2026-12-18T09:52:19Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -14,7 +14,7 @@
       "title": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
       "about": "team",
       "url": "https://podcasts.apple.com/il/podcast/%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99-%D7%94%D7%A1%D7%9C%D7%99%D7%9D-%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%90%D7%95%D7%94%D7%93%D7%99-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C/id6820447951?uo=4",
-      "latest": "2026-12-07T05:33:16Z"
+      "latest": "2026-12-17T14:15:08Z"
     },
     {
       "id": "1623083958",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "6820447951",
+      "show": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
+      "about": "team",
+      "title": "הארפר חזר ועדיין לא מצליחים להפסיד | מאחורי הסלים פרק 14",
+      "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/14-e3uf46k",
+      "published": "2026-12-17T14:15:08Z",
+      "duration": 3942
+    },
     {
       "showId": "1623083958",
       "show": "ספיק נ׳ רול",
@@ -252,15 +261,6 @@
       "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/105-e3sf563",
       "published": "2026-11-16T04:59:39Z",
       "duration": 4291
-    },
-    {
-      "showId": "6820447951",
-      "show": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
-      "about": "team",
-      "title": "ראיון פרישה עם ג'יימס פלדין (וניצחון על מכבי) | מאחורי הסלים, פרק 10",
-      "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/10-e3sek13",
-      "published": "2026-11-15T21:40:33Z",
-      "duration": 4250
     }
   ]
 }
