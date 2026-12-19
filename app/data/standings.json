@@ -12,19 +12,19 @@
     },
     {
       "pos": 2,
-      "team": "ראשון לציון",
-      "played": 9,
+      "team": "הפועל ת\"א",
+      "played": 10,
       "wins": 7,
-      "losses": 2,
-      "points": 16
+      "losses": 3,
+      "points": 17
     },
     {
       "pos": 3,
-      "team": "הפועל ת\"א",
-      "played": 9,
-      "wins": 6,
+      "team": "ראשון לציון",
+      "played": 10,
+      "wins": 7,
       "losses": 3,
-      "points": 15
+      "points": 17
     },
     {
       "pos": 4,
@@ -60,18 +60,18 @@
     },
     {
       "pos": 8,
-      "team": "נס ציונה",
-      "played": 9,
-      "wins": 4,
-      "losses": 5,
-      "points": 13
-    },
-    {
-      "pos": 9,
       "team": "מכבי ת\"א",
       "played": 8,
       "wins": 5,
       "losses": 3,
+      "points": 13
+    },
+    {
+      "pos": 9,
+      "team": "נס ציונה",
+      "played": 9,
+      "wins": 4,
+      "losses": 5,
       "points": 13
     },
     {
