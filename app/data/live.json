@@ -1,5 +1,9 @@
 {
-  "state": "playing",
+  "state": "final",
+  "home": 82,
+  "away": 75,
+  "ourScore": 82,
+  "theirScore": 75,
   "game": {
     "gameId": "20261220-מכבירמתגן",
     "competition": "ליגת Winner סל, מחזור 10",
@@ -8,5 +12,5 @@
     "date": "2026-12-20T20:55:00+02:00",
     "venue": "פיס ארנה, ירושלים"
   },
-  "updated": "2026-12-20T20:57:39+00:00"
+  "updated": "2026-12-20T21:12:45+00:00"
 }
