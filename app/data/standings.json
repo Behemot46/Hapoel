@@ -76,18 +76,18 @@
     },
     {
       "pos": 10,
-      "team": "הפועל אילת",
-      "played": 9,
-      "wins": 4,
-      "losses": 5,
-      "points": 13
-    },
-    {
-      "pos": 11,
       "team": "הפועל העמק",
       "played": 10,
       "wins": 3,
       "losses": 7,
+      "points": 13
+    },
+    {
+      "pos": 11,
+      "team": "הפועל אילת",
+      "played": 9,
+      "wins": 4,
+      "losses": 5,
       "points": 13
     },
     {
