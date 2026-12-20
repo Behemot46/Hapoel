@@ -472,9 +472,9 @@
       "home": "הפועל ירושלים",
       "away": "מכבי רמת גן",
       "venue": "פיס ארנה, ירושלים",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 82,
+      "awayScore": 75,
       "broadcast": {
         "channel": "5SPORT"
       }

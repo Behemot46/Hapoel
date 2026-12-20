@@ -5,10 +5,10 @@
     {
       "pos": 1,
       "team": "הפועל י-ם",
-      "played": 9,
-      "wins": 9,
+      "played": 10,
+      "wins": 10,
       "losses": 0,
-      "points": 18
+      "points": 20
     },
     {
       "pos": 2,
@@ -60,6 +60,14 @@
     },
     {
       "pos": 8,
+      "team": "מכבי רמת גן",
+      "played": 10,
+      "wins": 4,
+      "losses": 6,
+      "points": 14
+    },
+    {
+      "pos": 9,
       "team": "נס ציונה",
       "played": 9,
       "wins": 4,
@@ -67,16 +75,8 @@
       "points": 13
     },
     {
-      "pos": 9,
-      "team": "הפועל אילת",
-      "played": 9,
-      "wins": 4,
-      "losses": 5,
-      "points": 13
-    },
-    {
       "pos": 10,
-      "team": "מכבי רמת גן",
+      "team": "הפועל אילת",
       "played": 9,
       "wins": 4,
       "losses": 5,

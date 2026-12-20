@@ -1,7 +1,7 @@
 {
   "_comment": "ממוצעי העונה ויומן המשחקים לכל שחקן, מחושבים מטפסי המשחק שנאספו. **הקובץ נכתב על ידי scripts/player_stats.py ואין לערוך אותו ביד.** רק משחקים רשמיים נספרים: משחקי הכנה נשארים בעמוד המשחק שלהם ולא נכנסים לממוצע, כי הם לא חלק מהעונה. אחוז קליעה נכתב רק כשבאמת זרקו.",
-  "updated": "2026-12-20T20:47:19Z",
-  "games": 23,
+  "updated": "2026-12-20T21:07:53Z",
+  "games": 24,
   "gameIds": [
     "20260908-מכביאשדוד",
     "20260918-הפועלבש",
@@ -25,43 +25,58 @@
     "20261206-בניהרצליה",
     "20261209-euro-CedevitaOlim",
     "20261213-נסציונה",
-    "20261216-euro-RecoletasSal"
+    "20261216-euro-RecoletasSal",
+    "20261220-מכבירמתגן"
   ],
   "players": [
     {
       "slug": "kenny-lofton-jr",
       "name": "קנת' לופטון ג'וניור",
-      "games": 22,
-      "seconds": 32591,
+      "games": 23,
+      "seconds": 34391,
       "totals": {
-        "pts": 347,
-        "reb": 158,
+        "pts": 362,
+        "reb": 164,
         "oreb": 56,
-        "dreb": 102,
-        "ast": 68,
-        "to": 65,
+        "dreb": 108,
+        "ast": 70,
+        "to": 68,
         "stl": 17,
-        "blk": 10,
-        "pf": 65,
-        "pir": 445,
+        "blk": 11,
+        "pf": 67,
+        "pir": 465,
         "fg": [
-          120,
-          227
+          124,
+          237
         ],
         "p2": [
-          113,
-          192
+          117,
+          202
         ],
         "p3": [
           7,
           35
         ],
         "ft": [
-          100,
-          144
+          107,
+          151
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "30",
+          "pts": 15,
+          "reb": 6,
+          "ast": 2,
+          "pir": 20
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -372,39 +387,39 @@
         }
       ],
       "avg": {
-        "pts": 15.8,
-        "reb": 7.2,
-        "oreb": 2.5,
-        "dreb": 4.6,
-        "ast": 3.1,
+        "pts": 15.7,
+        "reb": 7.1,
+        "oreb": 2.4,
+        "dreb": 4.7,
+        "ast": 3.0,
         "to": 3.0,
-        "stl": 0.8,
+        "stl": 0.7,
         "blk": 0.5,
-        "pf": 3.0,
+        "pf": 2.9,
         "pir": 20.2,
-        "min": "24:41",
-        "fgPct": 53,
+        "min": "24:55",
+        "fgPct": 52,
         "fg": [
-          120,
-          227
+          124,
+          237
         ],
-        "p2Pct": 59,
+        "p2Pct": 58,
         "p2": [
-          113,
-          192
+          117,
+          202
         ],
         "p3Pct": 20,
         "p3": [
           7,
           35
         ],
-        "ftPct": 69,
+        "ftPct": 71,
         "ft": [
-          100,
-          144
+          107,
+          151
         ],
-        "efg": 54.4,
-        "ts": 59.8
+        "efg": 53.8,
+        "ts": 59.6
       }
     },
     {
@@ -789,30 +804,30 @@
     {
       "slug": "jaleen-smith",
       "name": "ג'יילן סמית'",
-      "games": 22,
-      "seconds": 34969,
+      "games": 23,
+      "seconds": 36769,
       "totals": {
-        "pts": 241,
-        "reb": 63,
+        "pts": 252,
+        "reb": 64,
         "oreb": 8,
-        "dreb": 55,
-        "ast": 89,
+        "dreb": 56,
+        "ast": 90,
         "to": 37,
-        "stl": 33,
+        "stl": 35,
         "blk": 0,
-        "pf": 62,
-        "pir": 273,
+        "pf": 64,
+        "pir": 282,
         "fg": [
-          81,
-          175
+          85,
+          185
         ],
         "p2": [
-          43,
-          83
+          44,
+          86
         ],
         "p3": [
-          38,
-          92
+          41,
+          99
         ],
         "ft": [
           41,
@@ -820,6 +835,20 @@
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "30",
+          "pts": 11,
+          "reb": 1,
+          "ast": 1,
+          "pir": 9
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -1131,74 +1160,215 @@
       ],
       "avg": {
         "pts": 11.0,
-        "reb": 2.9,
-        "oreb": 0.4,
-        "dreb": 2.5,
-        "ast": 4.0,
-        "to": 1.7,
+        "reb": 2.8,
+        "oreb": 0.3,
+        "dreb": 2.4,
+        "ast": 3.9,
+        "to": 1.6,
         "stl": 1.5,
         "blk": 0.0,
         "pf": 2.8,
-        "pir": 12.4,
-        "min": "26:30",
+        "pir": 12.3,
+        "min": "26:39",
         "fgPct": 46,
         "fg": [
-          81,
-          175
+          85,
+          185
         ],
-        "p2Pct": 52,
+        "p2Pct": 51,
         "p2": [
-          43,
-          83
+          44,
+          86
         ],
         "p3Pct": 41,
         "p3": [
-          38,
-          92
+          41,
+          99
         ],
         "ftPct": 91,
         "ft": [
           41,
           45
         ],
-        "efg": 57.1,
-        "ts": 61.9
+        "efg": 57.0,
+        "ts": 61.5
+      }
+    },
+    {
+      "slug": "jared-harper",
+      "name": "ג'ארד הארפר",
+      "games": 4,
+      "seconds": 4630,
+      "totals": {
+        "pts": 42,
+        "reb": 4,
+        "oreb": 0,
+        "dreb": 4,
+        "ast": 16,
+        "to": 11,
+        "stl": 3,
+        "blk": 0,
+        "pf": 6,
+        "pir": 49,
+        "fg": [
+          11,
+          29
+        ],
+        "p2": [
+          6,
+          11
+        ],
+        "p3": [
+          5,
+          18
+        ],
+        "ft": [
+          15,
+          17
+        ]
+      },
+      "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "30",
+          "pts": 18,
+          "reb": 2,
+          "ast": 6,
+          "pir": 22
+        },
+        {
+          "gameId": "20261216-euro-RecoletasSal",
+          "date": "2026-12-16T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Recoletas Salud San Pablo Burgos",
+          "us": 96,
+          "them": 79,
+          "win": true,
+          "min": "19:25",
+          "pts": 12,
+          "reb": 0,
+          "ast": 3,
+          "pir": 18
+        },
+        {
+          "gameId": "20261213-נסציונה",
+          "date": "2026-12-13T18:30:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 9",
+          "opponent": "עירוני חי מוטורס נס ציונה",
+          "us": 71,
+          "them": 62,
+          "win": true,
+          "min": "16",
+          "pts": 7,
+          "reb": 1,
+          "ast": 3,
+          "pir": 2
+        },
+        {
+          "gameId": "20261209-euro-CedevitaOlim",
+          "date": "2026-12-09T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Cedevita Olimpija Ljubljana",
+          "us": 85,
+          "them": 59,
+          "win": true,
+          "min": "11:45",
+          "pts": 5,
+          "reb": 1,
+          "ast": 4,
+          "pir": 7
+        }
+      ],
+      "avg": {
+        "pts": 10.5,
+        "reb": 1.0,
+        "oreb": 0.0,
+        "dreb": 1.0,
+        "ast": 4.0,
+        "to": 2.8,
+        "stl": 0.8,
+        "blk": 0.0,
+        "pf": 1.5,
+        "pir": 12.2,
+        "min": "19:18",
+        "fgPct": 38,
+        "fg": [
+          11,
+          29
+        ],
+        "p2Pct": 55,
+        "p2": [
+          6,
+          11
+        ],
+        "p3Pct": 28,
+        "p3": [
+          5,
+          18
+        ],
+        "ftPct": 88,
+        "ft": [
+          15,
+          17
+        ],
+        "efg": 46.6,
+        "ts": 57.6
       }
     },
     {
       "slug": "david-roddy",
       "name": "דייויד רודי",
-      "games": 19,
-      "seconds": 28503,
+      "games": 20,
+      "seconds": 29763,
       "totals": {
-        "pts": 194,
-        "reb": 78,
+        "pts": 201,
+        "reb": 79,
         "oreb": 34,
-        "dreb": 44,
-        "ast": 39,
-        "to": 25,
+        "dreb": 45,
+        "ast": 42,
+        "to": 26,
         "stl": 15,
-        "blk": 5,
-        "pf": 37,
-        "pir": 206,
+        "blk": 6,
+        "pf": 41,
+        "pir": 212,
         "fg": [
-          71,
-          161
+          72,
+          166
         ],
         "p2": [
           42,
           84
         ],
         "p3": [
-          29,
-          77
+          30,
+          82
         ],
         "ft": [
-          23,
-          26
+          27,
+          30
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "21",
+          "pts": 7,
+          "reb": 1,
+          "ast": 3,
+          "pir": 6
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -1467,39 +1637,39 @@
         }
       ],
       "avg": {
-        "pts": 10.2,
-        "reb": 4.1,
-        "oreb": 1.8,
-        "dreb": 2.3,
+        "pts": 10.1,
+        "reb": 4.0,
+        "oreb": 1.7,
+        "dreb": 2.2,
         "ast": 2.1,
         "to": 1.3,
         "stl": 0.8,
         "blk": 0.3,
-        "pf": 1.9,
-        "pir": 10.8,
-        "min": "25:00",
-        "fgPct": 44,
+        "pf": 2.0,
+        "pir": 10.6,
+        "min": "24:48",
+        "fgPct": 43,
         "fg": [
-          71,
-          161
+          72,
+          166
         ],
         "p2Pct": 50,
         "p2": [
           42,
           84
         ],
-        "p3Pct": 38,
+        "p3Pct": 37,
         "p3": [
-          29,
-          77
+          30,
+          82
         ],
-        "ftPct": 88,
+        "ftPct": 90,
         "ft": [
-          23,
-          26
+          27,
+          30
         ],
-        "efg": 53.1,
-        "ts": 56.3
+        "efg": 52.4,
+        "ts": 56.1
       }
     },
     {
@@ -1800,19 +1970,19 @@
     {
       "slug": "dusan-miletic",
       "name": "דושאן מילטיץ'",
-      "games": 17,
-      "seconds": 15808,
+      "games": 18,
+      "seconds": 16408,
       "totals": {
-        "pts": 141,
-        "reb": 91,
+        "pts": 144,
+        "reb": 93,
         "oreb": 28,
-        "dreb": 63,
+        "dreb": 65,
         "ast": 9,
         "to": 16,
         "stl": 5,
-        "blk": 18,
-        "pf": 30,
-        "pir": 206,
+        "blk": 20,
+        "pf": 31,
+        "pir": 214,
         "fg": [
           56,
           89
@@ -1826,11 +1996,25 @@
           12
         ],
         "ft": [
-          26,
-          40
+          29,
+          44
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "10",
+          "pts": 3,
+          "reb": 2,
+          "ast": 0,
+          "pir": 8
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -2071,17 +2255,17 @@
         }
       ],
       "avg": {
-        "pts": 8.3,
-        "reb": 5.4,
+        "pts": 8.0,
+        "reb": 5.2,
         "oreb": 1.6,
-        "dreb": 3.7,
+        "dreb": 3.6,
         "ast": 0.5,
         "to": 0.9,
         "stl": 0.3,
         "blk": 1.1,
-        "pf": 1.8,
-        "pir": 12.1,
-        "min": "15:30",
+        "pf": 1.7,
+        "pir": 11.9,
+        "min": "15:12",
         "fgPct": 63,
         "fg": [
           56,
@@ -2097,162 +2281,63 @@
           3,
           12
         ],
-        "ftPct": 65,
+        "ftPct": 66,
         "ft": [
-          26,
-          40
+          29,
+          44
         ],
         "efg": 64.6,
-        "ts": 66.1
-      }
-    },
-    {
-      "slug": "jared-harper",
-      "name": "ג'ארד הארפר",
-      "games": 3,
-      "seconds": 2830,
-      "totals": {
-        "pts": 24,
-        "reb": 2,
-        "oreb": 0,
-        "dreb": 2,
-        "ast": 10,
-        "to": 8,
-        "stl": 1,
-        "blk": 0,
-        "pf": 4,
-        "pir": 27,
-        "fg": [
-          6,
-          14
-        ],
-        "p2": [
-          4,
-          6
-        ],
-        "p3": [
-          2,
-          8
-        ],
-        "ft": [
-          10,
-          12
-        ]
-      },
-      "log": [
-        {
-          "gameId": "20261216-euro-RecoletasSal",
-          "date": "2026-12-16T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Recoletas Salud San Pablo Burgos",
-          "us": 96,
-          "them": 79,
-          "win": true,
-          "min": "19:25",
-          "pts": 12,
-          "reb": 0,
-          "ast": 3,
-          "pir": 18
-        },
-        {
-          "gameId": "20261213-נסציונה",
-          "date": "2026-12-13T18:30:00+02:00",
-          "competition": "ליגת Winner סל, מחזור 9",
-          "opponent": "עירוני חי מוטורס נס ציונה",
-          "us": 71,
-          "them": 62,
-          "win": true,
-          "min": "16",
-          "pts": 7,
-          "reb": 1,
-          "ast": 3,
-          "pir": 2
-        },
-        {
-          "gameId": "20261209-euro-CedevitaOlim",
-          "date": "2026-12-09T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Cedevita Olimpija Ljubljana",
-          "us": 85,
-          "them": 59,
-          "win": true,
-          "min": "11:45",
-          "pts": 5,
-          "reb": 1,
-          "ast": 4,
-          "pir": 7
-        }
-      ],
-      "avg": {
-        "pts": 8.0,
-        "reb": 0.7,
-        "oreb": 0.0,
-        "dreb": 0.7,
-        "ast": 3.3,
-        "to": 2.7,
-        "stl": 0.3,
-        "blk": 0.0,
-        "pf": 1.3,
-        "pir": 9.0,
-        "min": "15:43",
-        "fgPct": 43,
-        "fg": [
-          6,
-          14
-        ],
-        "p2Pct": 67,
-        "p2": [
-          4,
-          6
-        ],
-        "p3Pct": 25,
-        "p3": [
-          2,
-          8
-        ],
-        "ftPct": 83,
-        "ft": [
-          10,
-          12
-        ],
-        "efg": 50.0,
-        "ts": 62.2
+        "ts": 66.4
       }
     },
     {
       "slug": "yovel-zoosman",
       "name": "יובל זוסמן",
-      "games": 22,
-      "seconds": 31021,
+      "games": 23,
+      "seconds": 33061,
       "totals": {
-        "pts": 159,
-        "reb": 73,
-        "oreb": 19,
-        "dreb": 54,
+        "pts": 175,
+        "reb": 78,
+        "oreb": 21,
+        "dreb": 57,
         "ast": 30,
-        "to": 26,
-        "stl": 32,
-        "blk": 12,
-        "pf": 40,
-        "pir": 223,
+        "to": 27,
+        "stl": 34,
+        "blk": 13,
+        "pf": 42,
+        "pir": 244,
         "fg": [
-          46,
-          101
+          51,
+          108
         ],
         "p2": [
-          25,
-          47
+          28,
+          51
         ],
         "p3": [
-          21,
-          54
+          23,
+          57
         ],
         "ft": [
-          46,
-          57
+          50,
+          61
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "34",
+          "pts": 16,
+          "reb": 5,
+          "ast": 0,
+          "pir": 21
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -2563,68 +2648,321 @@
         }
       ],
       "avg": {
-        "pts": 7.2,
-        "reb": 3.3,
+        "pts": 7.6,
+        "reb": 3.4,
         "oreb": 0.9,
         "dreb": 2.5,
-        "ast": 1.4,
+        "ast": 1.3,
         "to": 1.2,
         "stl": 1.5,
-        "blk": 0.5,
+        "blk": 0.6,
         "pf": 1.8,
-        "pir": 10.1,
-        "min": "23:30",
-        "fgPct": 46,
+        "pir": 10.6,
+        "min": "23:57",
+        "fgPct": 47,
         "fg": [
-          46,
-          101
+          51,
+          108
         ],
-        "p2Pct": 53,
+        "p2Pct": 55,
         "p2": [
-          25,
-          47
+          28,
+          51
         ],
-        "p3Pct": 39,
+        "p3Pct": 40,
         "p3": [
-          21,
-          54
-        ],
-        "ftPct": 81,
-        "ft": [
-          46,
+          23,
           57
         ],
-        "efg": 55.9,
-        "ts": 63.1
+        "ftPct": 82,
+        "ft": [
+          50,
+          61
+        ],
+        "efg": 57.9,
+        "ts": 64.9
+      }
+    },
+    {
+      "slug": "lorenzo-brown",
+      "name": "לורנזו בראון",
+      "games": 13,
+      "seconds": 14990,
+      "totals": {
+        "pts": 86,
+        "reb": 30,
+        "oreb": 6,
+        "dreb": 24,
+        "ast": 49,
+        "to": 26,
+        "stl": 16,
+        "blk": 3,
+        "pf": 18,
+        "pir": 102,
+        "fg": [
+          32,
+          82
+        ],
+        "p2": [
+          18,
+          53
+        ],
+        "p3": [
+          14,
+          29
+        ],
+        "ft": [
+          8,
+          8
+        ]
+      },
+      "log": [
+        {
+          "gameId": "20261216-euro-RecoletasSal",
+          "date": "2026-12-16T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Recoletas Salud San Pablo Burgos",
+          "us": 96,
+          "them": 79,
+          "win": true,
+          "min": "15:21",
+          "pts": 5,
+          "reb": 1,
+          "ast": 4,
+          "pir": 8
+        },
+        {
+          "gameId": "20261209-euro-CedevitaOlim",
+          "date": "2026-12-09T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Cedevita Olimpija Ljubljana",
+          "us": 85,
+          "them": 59,
+          "win": true,
+          "min": "21:51",
+          "pts": 6,
+          "reb": 3,
+          "ast": 2,
+          "pir": 10
+        },
+        {
+          "gameId": "20261206-בניהרצליה",
+          "date": "2026-12-06T20:15:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 8",
+          "opponent": "בני Penlink הרצליה",
+          "us": 90,
+          "them": 71,
+          "win": true,
+          "min": "21",
+          "pts": 14,
+          "reb": 3,
+          "ast": 1,
+          "pir": 12
+        },
+        {
+          "gameId": "20261117-euro-RostockSeawo",
+          "date": "2026-11-17T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Rostock Seawolves",
+          "us": 91,
+          "them": 80,
+          "win": true,
+          "min": "14:44",
+          "pts": 5,
+          "reb": 2,
+          "ast": 5,
+          "pir": 7
+        },
+        {
+          "gameId": "20261114-מכביתא",
+          "date": "2026-11-14T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 6",
+          "opponent": "מכבי Rapyd תל אביב",
+          "us": 82,
+          "them": 77,
+          "win": true,
+          "min": "29",
+          "pts": 8,
+          "reb": 5,
+          "ast": 7,
+          "pir": 17
+        },
+        {
+          "gameId": "20261111-euro-BagliettoDer",
+          "date": "2026-11-11T18:30:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Baglietto Derthona Tortona",
+          "us": 91,
+          "them": 77,
+          "win": true,
+          "min": "21:37",
+          "pts": 10,
+          "reb": 2,
+          "ast": 4,
+          "pir": 9
+        },
+        {
+          "gameId": "20261104-euro-ArisThessalo",
+          "date": "2026-11-04T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Aris Thessaloniki",
+          "us": 84,
+          "them": 73,
+          "win": true,
+          "min": "18:32",
+          "pts": 11,
+          "reb": 3,
+          "ast": 3,
+          "pir": 11
+        },
+        {
+          "gameId": "20261028-euro-LeMansSarthe",
+          "date": "2026-10-28T19:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Le Mans Sarthe Basket",
+          "us": 90,
+          "them": 83,
+          "win": true,
+          "min": "18:32",
+          "pts": 7,
+          "reb": 0,
+          "ast": 5,
+          "pir": 11
+        },
+        {
+          "gameId": "20261021-euro-RigaZelli",
+          "date": "2026-10-21T18:00:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Riga Zelli",
+          "us": 100,
+          "them": 64,
+          "win": true,
+          "min": "6:28",
+          "pts": 0,
+          "reb": 1,
+          "ast": 1,
+          "pir": -2
+        },
+        {
+          "gameId": "20261017-הפועלבש",
+          "date": "2026-10-17T20:15:00+03:00",
+          "competition": "ליגת Winner סל, מחזור 2",
+          "opponent": "הפועל אלטשולר שחם ב\"ש/דימונה",
+          "us": 88,
+          "them": 74,
+          "win": true,
+          "min": "26",
+          "pts": 11,
+          "reb": 4,
+          "ast": 3,
+          "pir": 12
+        },
+        {
+          "gameId": "20261014-euro-RecoletasSal",
+          "date": "2026-10-14T18:30:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Recoletas Salud San Pablo Burgos",
+          "us": 85,
+          "them": 84,
+          "win": true,
+          "min": "17:43",
+          "pts": 0,
+          "reb": 2,
+          "ast": 5,
+          "pir": -4
+        },
+        {
+          "gameId": "20261011-הפועלחולון",
+          "date": "2026-10-11T20:55:00+03:00",
+          "competition": "ליגת Winner סל, מחזור 1",
+          "opponent": "הפועל מעוז דניאל חולון",
+          "us": 92,
+          "them": 69,
+          "win": true,
+          "min": "24",
+          "pts": 5,
+          "reb": 2,
+          "ast": 5,
+          "pir": 11
+        },
+        {
+          "gameId": "20261006-euro-CedevitaOlim",
+          "date": "2026-10-06T16:30:00Z",
+          "competition": "יורוקאפ",
+          "opponent": "Cedevita Olimpija Ljubljana",
+          "us": 75,
+          "them": 64,
+          "win": true,
+          "min": "15:02",
+          "pts": 4,
+          "reb": 2,
+          "ast": 4,
+          "pir": 0
+        }
+      ],
+      "avg": {
+        "pts": 6.6,
+        "reb": 2.3,
+        "oreb": 0.5,
+        "dreb": 1.8,
+        "ast": 3.8,
+        "to": 2.0,
+        "stl": 1.2,
+        "blk": 0.2,
+        "pf": 1.4,
+        "pir": 7.8,
+        "min": "19:13",
+        "fgPct": 39,
+        "fg": [
+          32,
+          82
+        ],
+        "p2Pct": 34,
+        "p2": [
+          18,
+          53
+        ],
+        "p3Pct": 48,
+        "p3": [
+          14,
+          29
+        ],
+        "ftPct": 100,
+        "ft": [
+          8,
+          8
+        ],
+        "efg": 47.6,
+        "ts": 50.3
       }
     },
     {
       "slug": "nimrod-levi",
       "name": "נמרוד לוי",
-      "games": 22,
-      "seconds": 20264,
+      "games": 23,
+      "seconds": 21464,
       "totals": {
-        "pts": 145,
-        "reb": 67,
-        "oreb": 16,
-        "dreb": 51,
-        "ast": 10,
-        "to": 21,
+        "pts": 148,
+        "reb": 75,
+        "oreb": 20,
+        "dreb": 55,
+        "ast": 11,
+        "to": 22,
         "stl": 5,
         "blk": 1,
-        "pf": 52,
-        "pir": 108,
+        "pf": 54,
+        "pir": 113,
         "fg": [
-          55,
-          110
+          56,
+          115
         ],
         "p2": [
           30,
-          46
+          48
         ],
         "p3": [
-          25,
-          64
+          26,
+          67
         ],
         "ft": [
           10,
@@ -2632,6 +2970,20 @@
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "20",
+          "pts": 3,
+          "reb": 8,
+          "ast": 1,
+          "pir": 5
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -2942,292 +3294,39 @@
         }
       ],
       "avg": {
-        "pts": 6.6,
-        "reb": 3.0,
-        "oreb": 0.7,
-        "dreb": 2.3,
+        "pts": 6.4,
+        "reb": 3.3,
+        "oreb": 0.9,
+        "dreb": 2.4,
         "ast": 0.5,
         "to": 1.0,
         "stl": 0.2,
         "blk": 0.0,
-        "pf": 2.4,
+        "pf": 2.3,
         "pir": 4.9,
-        "min": "15:21",
-        "fgPct": 50,
+        "min": "15:33",
+        "fgPct": 49,
         "fg": [
-          55,
-          110
+          56,
+          115
         ],
-        "p2Pct": 65,
+        "p2Pct": 62,
         "p2": [
           30,
-          46
+          48
         ],
         "p3Pct": 39,
         "p3": [
-          25,
-          64
+          26,
+          67
         ],
         "ftPct": 83,
         "ft": [
           10,
           12
         ],
-        "efg": 61.4,
-        "ts": 62.9
-      }
-    },
-    {
-      "slug": "lorenzo-brown",
-      "name": "לורנזו בראון",
-      "games": 13,
-      "seconds": 14990,
-      "totals": {
-        "pts": 86,
-        "reb": 30,
-        "oreb": 6,
-        "dreb": 24,
-        "ast": 49,
-        "to": 26,
-        "stl": 16,
-        "blk": 3,
-        "pf": 18,
-        "pir": 102,
-        "fg": [
-          32,
-          82
-        ],
-        "p2": [
-          18,
-          53
-        ],
-        "p3": [
-          14,
-          29
-        ],
-        "ft": [
-          8,
-          8
-        ]
-      },
-      "log": [
-        {
-          "gameId": "20261216-euro-RecoletasSal",
-          "date": "2026-12-16T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Recoletas Salud San Pablo Burgos",
-          "us": 96,
-          "them": 79,
-          "win": true,
-          "min": "15:21",
-          "pts": 5,
-          "reb": 1,
-          "ast": 4,
-          "pir": 8
-        },
-        {
-          "gameId": "20261209-euro-CedevitaOlim",
-          "date": "2026-12-09T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Cedevita Olimpija Ljubljana",
-          "us": 85,
-          "them": 59,
-          "win": true,
-          "min": "21:51",
-          "pts": 6,
-          "reb": 3,
-          "ast": 2,
-          "pir": 10
-        },
-        {
-          "gameId": "20261206-בניהרצליה",
-          "date": "2026-12-06T20:15:00+02:00",
-          "competition": "ליגת Winner סל, מחזור 8",
-          "opponent": "בני Penlink הרצליה",
-          "us": 90,
-          "them": 71,
-          "win": true,
-          "min": "21",
-          "pts": 14,
-          "reb": 3,
-          "ast": 1,
-          "pir": 12
-        },
-        {
-          "gameId": "20261117-euro-RostockSeawo",
-          "date": "2026-11-17T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Rostock Seawolves",
-          "us": 91,
-          "them": 80,
-          "win": true,
-          "min": "14:44",
-          "pts": 5,
-          "reb": 2,
-          "ast": 5,
-          "pir": 7
-        },
-        {
-          "gameId": "20261114-מכביתא",
-          "date": "2026-11-14T20:55:00+02:00",
-          "competition": "ליגת Winner סל, מחזור 6",
-          "opponent": "מכבי Rapyd תל אביב",
-          "us": 82,
-          "them": 77,
-          "win": true,
-          "min": "29",
-          "pts": 8,
-          "reb": 5,
-          "ast": 7,
-          "pir": 17
-        },
-        {
-          "gameId": "20261111-euro-BagliettoDer",
-          "date": "2026-11-11T18:30:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Baglietto Derthona Tortona",
-          "us": 91,
-          "them": 77,
-          "win": true,
-          "min": "21:37",
-          "pts": 10,
-          "reb": 2,
-          "ast": 4,
-          "pir": 9
-        },
-        {
-          "gameId": "20261104-euro-ArisThessalo",
-          "date": "2026-11-04T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Aris Thessaloniki",
-          "us": 84,
-          "them": 73,
-          "win": true,
-          "min": "18:32",
-          "pts": 11,
-          "reb": 3,
-          "ast": 3,
-          "pir": 11
-        },
-        {
-          "gameId": "20261028-euro-LeMansSarthe",
-          "date": "2026-10-28T19:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Le Mans Sarthe Basket",
-          "us": 90,
-          "them": 83,
-          "win": true,
-          "min": "18:32",
-          "pts": 7,
-          "reb": 0,
-          "ast": 5,
-          "pir": 11
-        },
-        {
-          "gameId": "20261021-euro-RigaZelli",
-          "date": "2026-10-21T18:00:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Riga Zelli",
-          "us": 100,
-          "them": 64,
-          "win": true,
-          "min": "6:28",
-          "pts": 0,
-          "reb": 1,
-          "ast": 1,
-          "pir": -2
-        },
-        {
-          "gameId": "20261017-הפועלבש",
-          "date": "2026-10-17T20:15:00+03:00",
-          "competition": "ליגת Winner סל, מחזור 2",
-          "opponent": "הפועל אלטשולר שחם ב\"ש/דימונה",
-          "us": 88,
-          "them": 74,
-          "win": true,
-          "min": "26",
-          "pts": 11,
-          "reb": 4,
-          "ast": 3,
-          "pir": 12
-        },
-        {
-          "gameId": "20261014-euro-RecoletasSal",
-          "date": "2026-10-14T18:30:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Recoletas Salud San Pablo Burgos",
-          "us": 85,
-          "them": 84,
-          "win": true,
-          "min": "17:43",
-          "pts": 0,
-          "reb": 2,
-          "ast": 5,
-          "pir": -4
-        },
-        {
-          "gameId": "20261011-הפועלחולון",
-          "date": "2026-10-11T20:55:00+03:00",
-          "competition": "ליגת Winner סל, מחזור 1",
-          "opponent": "הפועל מעוז דניאל חולון",
-          "us": 92,
-          "them": 69,
-          "win": true,
-          "min": "24",
-          "pts": 5,
-          "reb": 2,
-          "ast": 5,
-          "pir": 11
-        },
-        {
-          "gameId": "20261006-euro-CedevitaOlim",
-          "date": "2026-10-06T16:30:00Z",
-          "competition": "יורוקאפ",
-          "opponent": "Cedevita Olimpija Ljubljana",
-          "us": 75,
-          "them": 64,
-          "win": true,
-          "min": "15:02",
-          "pts": 4,
-          "reb": 2,
-          "ast": 4,
-          "pir": 0
-        }
-      ],
-      "avg": {
-        "pts": 6.6,
-        "reb": 2.3,
-        "oreb": 0.5,
-        "dreb": 1.8,
-        "ast": 3.8,
-        "to": 2.0,
-        "stl": 1.2,
-        "blk": 0.2,
-        "pf": 1.4,
-        "pir": 7.8,
-        "min": "19:13",
-        "fgPct": 39,
-        "fg": [
-          32,
-          82
-        ],
-        "p2Pct": 34,
-        "p2": [
-          18,
-          53
-        ],
-        "p3Pct": 48,
-        "p3": [
-          14,
-          29
-        ],
-        "ftPct": 100,
-        "ft": [
-          8,
-          8
-        ],
-        "efg": 47.6,
-        "ts": 50.3
+        "efg": 60.0,
+        "ts": 61.5
       }
     },
     {
@@ -3837,37 +3936,51 @@
     {
       "slug": "roi-huber",
       "name": "רועי הובר",
-      "games": 13,
-      "seconds": 9477,
+      "games": 14,
+      "seconds": 10437,
       "totals": {
-        "pts": 49,
-        "reb": 17,
+        "pts": 54,
+        "reb": 18,
         "oreb": 5,
-        "dreb": 12,
-        "ast": 30,
+        "dreb": 13,
+        "ast": 34,
         "to": 8,
-        "stl": 4,
+        "stl": 6,
         "blk": 0,
-        "pf": 20,
-        "pir": 52,
+        "pf": 22,
+        "pir": 60,
         "fg": [
-          17,
-          44
+          18,
+          48
         ],
         "p2": [
           9,
           20
         ],
         "p3": [
-          8,
-          24
+          9,
+          28
         ],
         "ft": [
-          7,
-          12
+          9,
+          14
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "16",
+          "pts": 5,
+          "reb": 1,
+          "ast": 4,
+          "pir": 8
+        },
         {
           "gameId": "20261213-נסציונה",
           "date": "2026-12-13T18:30:00+02:00",
@@ -4052,64 +4165,64 @@
         }
       ],
       "avg": {
-        "pts": 3.8,
+        "pts": 3.9,
         "reb": 1.3,
         "oreb": 0.4,
         "dreb": 0.9,
-        "ast": 2.3,
+        "ast": 2.4,
         "to": 0.6,
-        "stl": 0.3,
+        "stl": 0.4,
         "blk": 0.0,
-        "pf": 1.5,
-        "pir": 4.0,
-        "min": "12:09",
-        "fgPct": 39,
+        "pf": 1.6,
+        "pir": 4.3,
+        "min": "12:26",
+        "fgPct": 38,
         "fg": [
-          17,
-          44
+          18,
+          48
         ],
         "p2Pct": 45,
         "p2": [
           9,
           20
         ],
-        "p3Pct": 33,
+        "p3Pct": 32,
         "p3": [
-          8,
-          24
+          9,
+          28
         ],
-        "ftPct": 58,
+        "ftPct": 64,
         "ft": [
-          7,
-          12
+          9,
+          14
         ],
-        "efg": 47.7,
-        "ts": 49.7
+        "efg": 46.9,
+        "ts": 49.9
       }
     },
     {
       "slug": "gabriel-chachashvili",
       "name": "גבריאל צאצאשוילי",
-      "games": 12,
-      "seconds": 8596,
+      "games": 13,
+      "seconds": 9136,
       "totals": {
-        "pts": 41,
-        "reb": 35,
-        "oreb": 15,
+        "pts": 45,
+        "reb": 37,
+        "oreb": 17,
         "dreb": 20,
         "ast": 8,
         "to": 12,
         "stl": 2,
         "blk": 2,
-        "pf": 19,
-        "pir": 43,
+        "pf": 20,
+        "pir": 45,
         "fg": [
-          12,
-          31
+          14,
+          36
         ],
         "p2": [
-          12,
-          28
+          14,
+          33
         ],
         "p3": [
           0,
@@ -4121,6 +4234,20 @@
         ]
       },
       "log": [
+        {
+          "gameId": "20261220-מכבירמתגן",
+          "date": "2026-12-20T20:55:00+02:00",
+          "competition": "ליגת Winner סל, מחזור 10",
+          "opponent": "מכבי קבוצת כנען רמת גן",
+          "us": 82,
+          "them": 75,
+          "win": true,
+          "min": "9",
+          "pts": 4,
+          "reb": 2,
+          "ast": 0,
+          "pir": 2
+        },
         {
           "gameId": "20261216-euro-RecoletasSal",
           "date": "2026-12-16T19:00:00Z",
@@ -4291,26 +4418,26 @@
         }
       ],
       "avg": {
-        "pts": 3.4,
-        "reb": 2.9,
-        "oreb": 1.2,
-        "dreb": 1.7,
-        "ast": 0.7,
-        "to": 1.0,
+        "pts": 3.5,
+        "reb": 2.8,
+        "oreb": 1.3,
+        "dreb": 1.5,
+        "ast": 0.6,
+        "to": 0.9,
         "stl": 0.2,
         "blk": 0.2,
-        "pf": 1.6,
-        "pir": 3.6,
-        "min": "11:56",
+        "pf": 1.5,
+        "pir": 3.5,
+        "min": "11:43",
         "fgPct": 39,
         "fg": [
-          12,
-          31
+          14,
+          36
         ],
-        "p2Pct": 43,
+        "p2Pct": 42,
         "p2": [
-          12,
-          28
+          14,
+          33
         ],
         "p3Pct": 0,
         "p3": [
@@ -4322,8 +4449,8 @@
           17,
           19
         ],
-        "efg": 38.7,
-        "ts": 52.1
+        "efg": 38.9,
+        "ts": 50.7
       }
     },
     {
