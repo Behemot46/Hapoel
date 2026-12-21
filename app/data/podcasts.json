@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:54:57Z",
+  "updated": "2026-12-21T21:59:56Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -28,7 +28,7 @@
       "title": "שוט",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "latest": "2026-12-14T22:21:00Z"
+      "latest": "2026-12-21T16:50:00Z"
     },
     {
       "id": "1698308776",
@@ -46,6 +46,15 @@
     }
   ],
   "items": [
+    {
+      "showId": "1675729649",
+      "show": "שוט",
+      "about": "league",
+      "title": "רעידת אדמה צהובה בדרך? הפועל ת\"א מתחילה מחדש וירושלים מחפשת יריבה | שוט , פרק 211",
+      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
+      "published": "2026-12-21T16:50:00Z",
+      "duration": 4946
+    },
     {
       "showId": "1648115499",
       "show": "אנחנו במפה",
@@ -243,15 +252,6 @@
       "url": "https://podcasters.spotify.com/pod/show/noam-sharon9/episodes/11-e3sr7k5",
       "published": "2026-11-23T02:30:00Z",
       "duration": 4071
-    },
-    {
-      "showId": "1675729649",
-      "show": "שוט",
-      "about": "league",
-      "title": "הגיע הזמן לדבר על קטש? ירושלים מושלמת, האדישות בהפועל ת\"א | שוט, פרק 207",
-      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "published": "2026-11-22T18:06:00Z",
-      "duration": 5012
     },
     {
       "showId": "1573775015",
