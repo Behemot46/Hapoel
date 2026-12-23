@@ -276,21 +276,21 @@
           "pos": 2,
           "team": "PAOK Thessaloniki",
           "code": "PAO",
-          "played": 10,
-          "wins": 8,
+          "played": 11,
+          "wins": 9,
           "losses": 2,
-          "for": 882,
-          "against": 803
+          "for": 963,
+          "against": 880
         },
         {
           "pos": 3,
           "team": "ratiopharm ulm",
           "code": "ULM",
-          "played": 10,
+          "played": 11,
           "wins": 5,
-          "losses": 5,
-          "for": 873,
-          "against": 855
+          "losses": 6,
+          "for": 950,
+          "against": 936
         },
         {
           "pos": 4,
