@@ -181,21 +181,21 @@
           "pos": 1,
           "team": "Napoli Basketball",
           "code": "NAP",
-          "played": 10,
+          "played": 11,
           "wins": 9,
-          "losses": 1,
-          "for": 911,
-          "against": 831
+          "losses": 2,
+          "for": 998,
+          "against": 923
         },
         {
           "pos": 2,
           "team": "Tofas Bursa",
           "code": "BUR",
-          "played": 10,
-          "wins": 7,
+          "played": 11,
+          "wins": 8,
           "losses": 3,
-          "for": 890,
-          "against": 833
+          "for": 982,
+          "against": 920
         },
         {
           "pos": 3,
