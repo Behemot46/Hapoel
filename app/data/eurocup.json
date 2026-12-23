@@ -31,24 +31,14 @@
           "pos": 3,
           "team": "Le Mans Sarthe Basket",
           "code": "LEM",
-          "played": 10,
-          "wins": 4,
+          "played": 11,
+          "wins": 5,
           "losses": 6,
-          "for": 829,
-          "against": 837
+          "for": 912,
+          "against": 897
         },
         {
           "pos": 4,
-          "team": "Cedevita Olimpija Ljubljana",
-          "code": "LJU",
-          "played": 10,
-          "wins": 4,
-          "losses": 6,
-          "for": 727,
-          "against": 742
-        },
-        {
-          "pos": 5,
           "team": "Baglietto Derthona Tortona",
           "code": "TRT",
           "played": 11,
@@ -56,6 +46,16 @@
           "losses": 7,
           "for": 910,
           "against": 937
+        },
+        {
+          "pos": 5,
+          "team": "Cedevita Olimpija Ljubljana",
+          "code": "LJU",
+          "played": 11,
+          "wins": 4,
+          "losses": 7,
+          "for": 787,
+          "against": 825
         },
         {
           "pos": 6,
@@ -106,11 +106,11 @@
           "pos": 2,
           "team": "Umana Reyer Venice",
           "code": "VNC",
-          "played": 10,
-          "wins": 6,
+          "played": 11,
+          "wins": 7,
           "losses": 4,
-          "for": 911,
-          "against": 832
+          "for": 997,
+          "against": 911
         },
         {
           "pos": 3,
@@ -126,11 +126,11 @@
           "pos": 4,
           "team": "Maxima Roma",
           "code": "MRO",
-          "played": 10,
+          "played": 11,
           "wins": 5,
-          "losses": 5,
-          "for": 865,
-          "against": 832
+          "losses": 6,
+          "for": 944,
+          "against": 918
         },
         {
           "pos": 5,
