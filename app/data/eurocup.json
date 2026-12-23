@@ -296,14 +296,24 @@
           "pos": 4,
           "team": "Kids&Us Manresa",
           "code": "MAN",
-          "played": 10,
+          "played": 11,
           "wins": 5,
-          "losses": 5,
-          "for": 835,
-          "against": 839
+          "losses": 6,
+          "for": 903,
+          "against": 924
         },
         {
           "pos": 5,
+          "team": "Roma Basketball",
+          "code": "BCR",
+          "played": 11,
+          "wins": 5,
+          "losses": 6,
+          "for": 921,
+          "against": 943
+        },
+        {
+          "pos": 6,
           "team": "Lietkabelis Panevezys",
           "code": "LKB",
           "played": 11,
@@ -311,16 +321,6 @@
           "losses": 6,
           "for": 865,
           "against": 927
-        },
-        {
-          "pos": 6,
-          "team": "Roma Basketball",
-          "code": "BCR",
-          "played": 10,
-          "wins": 4,
-          "losses": 6,
-          "for": 836,
-          "against": 875
         },
         {
           "pos": 7,
