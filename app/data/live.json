@@ -1,4 +1,12 @@
 {
-  "state": "idle",
-  "updated": "2026-12-20T21:58:00+00:00"
+  "state": "starting",
+  "game": {
+    "gameId": "20261223-euro-RigaZelli",
+    "competition": "יורוקאפ",
+    "home": "Riga Zelli",
+    "away": "הפועל ירושלים",
+    "date": "2026-12-23T17:00:00Z",
+    "venue": "Xiaomi Arena"
+  },
+  "updated": "2026-12-23T15:51:04+00:00"
 }
