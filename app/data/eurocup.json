@@ -154,23 +154,23 @@
         },
         {
           "pos": 7,
-          "team": "Turk Telekom Ankara",
-          "code": "TTK",
-          "played": 10,
-          "wins": 3,
+          "team": "Siauliai Basketball",
+          "code": "SIA",
+          "played": 11,
+          "wins": 4,
           "losses": 7,
-          "for": 824,
-          "against": 854
+          "for": 885,
+          "against": 959
         },
         {
           "pos": 8,
-          "team": "Siauliai Basketball",
-          "code": "SIA",
-          "played": 10,
+          "team": "Turk Telekom Ankara",
+          "code": "TTK",
+          "played": 11,
           "wins": 3,
-          "losses": 7,
-          "for": 798,
-          "against": 875
+          "losses": 8,
+          "for": 908,
+          "against": 941
         }
       ]
     },
