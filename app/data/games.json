@@ -487,11 +487,21 @@
       "home": "Riga Zelli",
       "away": "הפועל ירושלים",
       "venue": "Xiaomi Arena",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homePartials": null,
-      "awayPartials": null,
+      "status": "finished",
+      "homeScore": 58,
+      "awayScore": 75,
+      "homePartials": [
+        16,
+        20,
+        11,
+        11
+      ],
+      "awayPartials": [
+        18,
+        18,
+        21,
+        18
+      ],
       "broadcast": {
         "channel": "ספורט1"
       }

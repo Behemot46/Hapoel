@@ -11,11 +11,11 @@
           "pos": 1,
           "team": "Hapoel Midtown Jerusalem",
           "code": "JER",
-          "played": 10,
-          "wins": 10,
+          "played": 11,
+          "wins": 11,
           "losses": 0,
-          "for": 891,
-          "against": 736
+          "for": 966,
+          "against": 794
         },
         {
           "pos": 2,
@@ -49,16 +49,6 @@
         },
         {
           "pos": 5,
-          "team": "Riga Zelli",
-          "code": "RIG",
-          "played": 10,
-          "wins": 4,
-          "losses": 6,
-          "for": 775,
-          "against": 858
-        },
-        {
-          "pos": 6,
           "team": "Baglietto Derthona Tortona",
           "code": "TRT",
           "played": 11,
@@ -68,7 +58,7 @@
           "against": 937
         },
         {
-          "pos": 7,
+          "pos": 6,
           "team": "Rostock Seawolves",
           "code": "RTK",
           "played": 11,
@@ -76,6 +66,16 @@
           "losses": 7,
           "for": 914,
           "against": 969
+        },
+        {
+          "pos": 7,
+          "team": "Riga Zelli",
+          "code": "RIG",
+          "played": 11,
+          "wins": 4,
+          "losses": 7,
+          "for": 833,
+          "against": 933
         },
         {
           "pos": 8,
