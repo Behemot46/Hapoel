@@ -1,31 +1,4 @@
 {
-  "state": "final",
-  "home": 75,
-  "away": 58,
-  "ourScore": 75,
-  "theirScore": 58,
-  "quarter": 4,
-  "partials": {
-    "us": [
-      18,
-      18,
-      21,
-      18
-    ],
-    "them": [
-      16,
-      20,
-      11,
-      11
-    ]
-  },
-  "game": {
-    "gameId": "20261223-euro-RigaZelli",
-    "competition": "יורוקאפ",
-    "home": "Riga Zelli",
-    "away": "הפועל ירושלים",
-    "date": "2026-12-23T17:00:00Z",
-    "venue": "Xiaomi Arena"
-  },
-  "updated": "2026-12-23T19:52:56+00:00"
+  "state": "idle",
+  "updated": "2026-12-23T20:03:01+00:00"
 }
