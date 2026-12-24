@@ -96,11 +96,11 @@
           "pos": 1,
           "team": "La Laguna Tenerife",
           "code": "TNF",
-          "played": 10,
-          "wins": 9,
+          "played": 11,
+          "wins": 10,
           "losses": 1,
-          "for": 906,
-          "against": 790
+          "for": 995,
+          "against": 866
         },
         {
           "pos": 2,
@@ -116,11 +116,11 @@
           "pos": 3,
           "team": "London Lions",
           "code": "LLI",
-          "played": 10,
-          "wins": 6,
+          "played": 11,
+          "wins": 7,
           "losses": 4,
-          "for": 786,
-          "against": 750
+          "for": 867,
+          "against": 829
         },
         {
           "pos": 4,
@@ -136,24 +136,14 @@
           "pos": 5,
           "team": "Skyliners Frankfurt",
           "code": "FRA",
-          "played": 10,
+          "played": 11,
           "wins": 4,
-          "losses": 6,
-          "for": 883,
-          "against": 944
+          "losses": 7,
+          "for": 959,
+          "against": 1033
         },
         {
           "pos": 6,
-          "team": "U-BT Cluj-Napoca",
-          "code": "CLU",
-          "played": 10,
-          "wins": 4,
-          "losses": 6,
-          "for": 841,
-          "against": 937
-        },
-        {
-          "pos": 7,
           "team": "Siauliai Basketball",
           "code": "SIA",
           "played": 11,
@@ -161,6 +151,16 @@
           "losses": 7,
           "for": 885,
           "against": 959
+        },
+        {
+          "pos": 7,
+          "team": "U-BT Cluj-Napoca",
+          "code": "CLU",
+          "played": 11,
+          "wins": 4,
+          "losses": 7,
+          "for": 920,
+          "against": 1018
         },
         {
           "pos": 8,
