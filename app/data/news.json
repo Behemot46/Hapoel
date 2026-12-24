@@ -1,24 +1,157 @@
 {
-  "updated": "2026-12-22T10:30:52Z",
+  "updated": "2026-12-24T11:22:51Z",
   "note": "כותרות מאתרי הספורט, נאספות דרך חדשות Google. לחיצה על כותרת פותחת את הכתבה באתר שפרסם אותה.",
   "sources": [
-    "ספורט 1",
     "ספורט 5",
+    "ynet",
+    "ספורט 1",
+    "וואלה ספורט",
+    "ערוץ 7",
+    "C14",
     "ישראל היום",
     "הארץ",
-    "ערוץ 7",
-    "וואלה ספורט",
-    "ynet",
-    "ONE",
-    "C14"
+    "ONE"
   ],
   "items": [
     {
-      "title": "בשורות להפועל ירושלים: השחקנים שיצאו עם הקבוצה ללטביה",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGpXWTFJV3YxekN3Q0ZwQjRETnc0SEdFVmt3ZXFrMG9fbTU4ZzFxRXlCLTQ1SmhWbXRlQ1JQWXNSNGdhNElsUUtOMm00aE55UTZUVXI5VjlHa0hQWm93YjB4WmVNZzBVZkx3Qi1MUDBnQks1YXVOZ0U4NXU3NzhQcGxaVXltTkVQVGlkbW9iazdsUQ?oc=5",
+      "title": "עשרות אלפי שקלים: הקנס שספגה הפועל ירושלים",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tbGdxZ1lUY0Y1U0pEdVpLRXlwUGxDaVdtYkZJSGRRU0FQS3YtYWx5WHBlWVc4T0xDaXkycW4wczFydm90Y2Fmb1RFeFBUa0gtTlJwbkdRLUVTR09lME1qZmFmWVR6cm9Vang0MnQ4Z3pyM0VB?oc=5",
+      "source": "ספורט 5",
+      "sourceUrl": "https://www.sport5.co.il",
+      "published": "2026-12-24T07:48:19Z"
+    },
+    {
+      "title": "\"שחקנו אותם עד הסוף\": ההגנה של הפועל ירושלים שוב עשתה את ההבדל",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XaGRMd2h0WF94TVlrS0FGVFlOaUtpWlBncGNuMGVKZG1rbk9VaVgzTExveGxJZEd4VlpuUHhHNEFqcG1iYU1sWXJTVzY0UHJmZ05PZ00ta1hoNGhuM3pSbVFxLXI4Uk40TElORmxRSjZYU1k?oc=5",
+      "source": "ynet",
+      "sourceUrl": "https://www.ynet.co.il",
+      "published": "2026-12-24T05:26:41Z"
+    },
+    {
+      "title": "בהפועל ירושלים מרוצים מרודי: \"נכנס לנעליו של קני בגדול\" | צפו בתקציר",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NT2ZBMmk1QnMtQjNDMzV5RDREVE1JNFV2SS1KX1loOS13V3diVC01X08xVnZBZ0ExdGNOY285T1hDSEE3Uk1oc2VfRFNLeXNmZ0gtUDBjdzhEZ09OXzFReDFQZ1JEOXIxMFhQeUpPal8?oc=5",
       "source": "ספורט 1",
       "sourceUrl": "https://sport1.maariv.co.il",
-      "published": "2026-12-21T12:13:12Z"
+      "published": "2026-12-24T05:18:24Z"
+    },
+    {
+      "title": "בהפועל ירושלים מחמיאים לרודי: \"נכנס לנעליים של לופטון\"",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RazFTWXRnZF9QRW5OZUJ6Y1ZHOC01YzZOa0tWal9Cb2hzWkhsQXV1bTNYaWlGZGphbVdmaHg3clU0WUJnWDRmbEYyVTV5b21T?oc=5",
+      "source": "וואלה ספורט",
+      "sourceUrl": "https://sports.walla.co.il",
+      "published": "2026-12-24T04:10:00Z"
+    },
+    {
+      "title": "באירופה מתלהבים: \"הפועל ירושלים דורסת את כל מי שבדרכה\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYOTlZQzJMcVcybndsNkNQUC0ydUpySzlmTnp3LWxxWXppc2FsSlJtMlhpVUhXblVHd1Bkeng0TEFUQVJSRmZ1SWZOYmxHYTVDdUotakJIWXdvT2lLdEsxNG9fcHdoeTBFcERRM2VhWHA?oc=5",
+      "source": "ספורט 1",
+      "sourceUrl": "https://sport1.maariv.co.il",
+      "published": "2026-12-24T04:08:00Z"
+    },
+    {
+      "title": "הפועל ירושלים לא עוצרת",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81bDRfSGVKbXBaT0swaTBDdE9RSW1Jd01nb1d2djg0dU1pY1Iza3J5TGd0SlRETkVXWmF6eFFTT0VRMV9tdklLXw?oc=5",
+      "source": "ערוץ 7",
+      "sourceUrl": "https://www.inn.co.il",
+      "published": "2026-12-23T20:48:15Z"
+    },
+    {
+      "title": "צפו: הפועל ירושלים הלוהטת השיגה ניצחון 21 ברציפות, הפעם 58:75 על ריגה",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5laUxpOWhrZ21uZldJcGJwUVk0bElHaWI4d0ZVZUFjU0xGUHY0MEthQnpqdDV6akFhOU1ZeVhEdDBZUkxDY2k4cE5tWXhlQzBFdnYyb1V1TGRoV1FMUng0djc0SjJtZUJ0cVhn?oc=5",
+      "source": "ספורט 1",
+      "sourceUrl": "https://sport1.maariv.co.il",
+      "published": "2026-12-23T19:18:52Z"
+    },
+    {
+      "title": "ניצחון 21 ברציפות: הפועל ירושלים חגגה גם מול ריגה זלי | צפו",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BdXY3Umc1VnBFOWx3SEVaam1pbEVwdEdVTW4yNDVvNVVHMkVWUW1PNDd1bUF0Uk1WZ2tIWi00UWotbXZGdDZ3Rmp6Wkh6Zml0?oc=5",
+      "source": "וואלה ספורט",
+      "sourceUrl": "https://sports.walla.co.il",
+      "published": "2026-12-23T19:18:00Z"
+    },
+    {
+      "title": "\"הוא בלי ספק איש המפתח\": המחמאות לכוכב הפועל ירושלים",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbTl3MGs3ZTNZQ0JLNkpDaDkxdzdvanNLRWk3Y3Rwa1dTU0E3ZDJRY3Q3dmhtTW1UMnhROV9FR0lEMW5WdFM0QWhhTEY4MTNrOVFnZWd5NmVkeGVuMmhEVTg4NkZiUG5aTGtjb1BQaDl3czNSWUpUSElETVJfM0dxXzlaVkc3dWtxSnhLQjNwUFAtbnVUQXpmX0xEa3RUdDBfMWt3bVdmb3c5S0x5SU9TbkpYZy1QeTlvWTMyZkpXR2V1VmttYlQ4NmhlVEp3QThmZ2NISGwtdWxHNnBPdnRMNkVtM1FmbE9kTldqZG15MlQ2bEs1WHpaQ1VkcEpicGFzOEdHbg?oc=5",
+      "source": "ספורט 1",
+      "sourceUrl": "https://sport1.maariv.co.il",
+      "published": "2026-12-23T19:12:34Z"
+    },
+    {
+      "title": "גמר היורוקאפ בארץ? ההזדמנות של הפועל י-ם",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZHo0Sl9EUTNJUXNMQ2ZHU2RnN2dZYlR3c1dLS0w1NzkzaHBmUjhPMUFYbHZzdDlmMjAtdnpkai1CT2lSalNnSndKMlRvbjVRRGQxcXpFYXFId3d1ZWtDTlNzemVSUmoxcmhfVEUwVENuOWs?oc=5",
+      "source": "ספורט 5",
+      "sourceUrl": "https://www.sport5.co.il",
+      "published": "2026-12-23T18:54:00Z"
+    },
+    {
+      "title": "מושלמת באירופה: הפועל ירושלים ניצחה 58:75 את ריגה",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpWEExYlFSZ0k1SW5SaFBPb0hPWDlpek92Zkl5dmJQaUp5WU9NdnhPbWNVRVBzRk9xTG5BaUxNMlZtem1pM2ZKXzVlWnBOdw?oc=5",
+      "source": "C14",
+      "sourceUrl": "https://www.c14.co.il",
+      "published": "2026-12-23T18:53:11Z"
+    },
+    {
+      "title": "אין גבוהים? אין בעיה: הפועל ירושלים עלתה ל-0:11 ביורוקאפ",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KZ1VrX2RyTmh0d0ZkZTBfVjEtTzRvVXRBNHZQQW9MRWViXzJXTlhlZ0IzV3l1UzFnNXJJczc2YmZucUk4bHB0VGx0eEd6dkF6TFp5aWtXb0NHYWFCWUg4Mko4N2RLcmxyZDhyWUVLWnBOSllXOFRGajhuTQ?oc=5",
+      "source": "ישראל היום",
+      "sourceUrl": "https://www.israelhayom.co.il",
+      "published": "2026-12-23T18:52:51Z"
+    },
+    {
+      "title": "הופעה נדירה: קריסטפס פורזינגיס הגיע למשחק של הפועל ירושלים",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14NkZPZ0Rfc1FyWFlVTmZMTjZsVFRuZTQzTTR5Uy1ITzMwUk1USGUyNlV3TFpVS1NyaEozT0ZxNFkzMF8yTjJndjJYX2NVclIydHpKZ1hYM2hqVzd1MzZmSzduMzZ5NVpmZWczRFNxWDhZMDg?oc=5",
+      "source": "ספורט 5",
+      "sourceUrl": "https://www.sport5.co.il",
+      "published": "2026-12-23T17:39:40Z"
+    },
+    {
+      "title": "בלתי ניתנת לעצירה: הפועל ירושלים גברה על ריגה",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd0lOX1dHczcxN25ZM2NWczRDb1FaRUx2WTkxNUlBOUpTWFpwWVVqWTRzU2ZfUGNHM2UwTEhyVVlFc1gzZXhORWNEYzlLejBqYlhJX05KbXdpQQ?oc=5",
+      "source": "ynet",
+      "sourceUrl": "https://www.ynet.co.il",
+      "published": "2026-12-23T17:00:39Z"
+    },
+    {
+      "title": "מכה להפועל ירושלים: הכוכב ייעדר מהמשחק מול ריגה",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVkp1TlRPTGJKRGdfYUNaWjFCeExQQVFRYWZETURNY3llUFBXVENLYkp2WTFGMDR0TEJjbzBTOUZfZU5UU0VkckxFeFAtVEUzTFJWWEhBUk1MX3lvcDdKYWpVZlRHN2hyUS16Ti1lX2g5WUtiT1RJUDFWbHNLQzdhYXZqX05CRzZ5bjFXYzZSV2IxOHRHbjBEcnRYMWxiT2thSXQ0OXQ0QllScVhDNVBORmJSN1djajd2dUFqd3hMUlJpQ1M1VDVfYmt2NEdKSHJ6Ql96M0h5amU4Z2RYUFBENkhlZkhER21ZclBNeGJrd19VOFQ1bjlkUURoczhtQXA5dkZtUg?oc=5",
+      "source": "ספורט 1",
+      "sourceUrl": "https://sport1.maariv.co.il",
+      "published": "2026-12-23T14:03:24Z"
+    },
+    {
+      "title": "קני לופטון ג'וניור ייעדר ממשחק הפועל ירושלים בריגה",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MZ0l6VzNsXy0wSUdqLVZSSzRoR2d1b3FReFRlR1JYZjRZenRjb0VWczJaX1FLVzRoNHFDNEt3TmhlV2Q0YWhFMHpqNHlPZ3hy?oc=5",
+      "source": "וואלה ספורט",
+      "sourceUrl": "https://sports.walla.co.il",
+      "published": "2026-12-23T13:04:00Z"
+    },
+    {
+      "title": "הפועל ירושלים מבינה את אתגר הארפר: \"עדיין מחפשים את הכימיה\"",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9udndsTkgxY2ZpQUs3M3daOEJYenE0RkxQSzlCcmR0VUZOSWlmOFRpY2QzV1M2TkozMUVzbHpvR2JLYzlDWjhYaWd4WS1qZFJO?oc=5",
+      "source": "וואלה ספורט",
+      "sourceUrl": "https://sports.walla.co.il",
+      "published": "2026-12-23T07:03:00Z"
+    },
+    {
+      "title": "בגיל 88: נפטר דוד קמינסקי אגדת הפועל תל אביב והפועל ירושלים",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56ODJQR1g3emlJQUw3NnMyVnRKa3pINUU4VUFia1luWVJyckxaWkc3cXZzcjY4U2hPMkU4TmhOMVdfSElZU0pveWhaYzBLZDlIaHM4Q3E0Qzg3cWtqOEJXTk5fMFVWeTliSGRNV3hadzBRRkUyOHdsZVFjcw?oc=5",
+      "source": "ישראל היום",
+      "sourceUrl": "https://www.israelhayom.co.il",
+      "published": "2026-12-22T19:07:34Z"
+    },
+    {
+      "title": "עם הרבה כבוד ליריבה: הפועל ירושלים תתארח בריגה",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13SjJLYVdjdGJvUlBSVWJlMmQxa0o1ckhvdXFsNEdMUjktQ1lWSWo4U1NHNmxETEg5ZmNVTkxSUm05ZDJTMWk0R1U4MlB6TFBX?oc=5",
+      "source": "וואלה ספורט",
+      "sourceUrl": "https://sports.walla.co.il",
+      "published": "2026-12-22T14:23:00Z"
+    },
+    {
+      "title": "אקס הפועל ירושלים שזכה ביורוליג: \"למי בכלל אכפת שפרשתי?\"",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NTEhIWTRWcUc0aDUtVGRSMEw0MXFPT0FIMG1RcHJUV05MekNmNjVzdFo2Nk1ySzc4cTlvbncyUlh4SEJYakNjSVF1Z0RVUzduOHlTOVVpZDVMX01IeFpUV2lveG1kQ0RLV3h0OXJ1RndJZ0FpZ3Q2R3pZbw?oc=5",
+      "source": "ישראל היום",
+      "sourceUrl": "https://www.israelhayom.co.il",
+      "published": "2026-12-22T11:01:04Z"
     },
     {
       "title": "יובל זוסמן גילה: הסוד מאחורי הרצף של הפועל ירושלים",
@@ -42,11 +175,11 @@
       "published": "2026-12-20T21:24:00Z"
     },
     {
-      "title": "הישג היסטורי להפועל ירושלים",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zN19YNGZUSHlrc2VuSGVILWQxVlF6bDF1dk1XdFNJeC1NY2FvdjBDZkNJUDVvTHdFMmp1bmZIeEtEMFNkRTVyVQ?oc=5",
-      "source": "ערוץ 7",
-      "sourceUrl": "https://www.inn.co.il",
-      "published": "2026-12-20T20:54:00Z"
+      "title": "שיא מועדון ענק: פתיחת העונה ההיסטורית של הפועל ירושלים",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fX3VXZkNhbUdsbFpLVnFpaVpIeDNIQjkzVFR2ODhiUWp2UTU4SlVNMDdsS3ZwQi1vRTZKRHdMYlpicXhGTTRSOVhkWXRnVTJZMHE1REtzNVFkcktmRkRnTnFUbm1KTjE4cFhVdkZqX0NzQQ?oc=5",
+      "source": "ספורט 5",
+      "sourceUrl": "https://www.sport5.co.il",
+      "published": "2026-12-20T20:53:27Z"
     },
     {
       "title": "ניצחון 20 ברציפות להפועל ירושלים, 75:82 על מכבי רמת גן",
@@ -84,147 +217,23 @@
       "published": "2026-12-20T08:59:11Z"
     },
     {
-      "title": "הפועל ירושלים בזעם: ״אנחנו דורשים תשובות״",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81TzE4c0JYQ3ZVZENrSHdfcGpqMXBSbnl3alVGQkRacHczNUxOTlI5YVNIVFdLdzBUMG83RG9CTWZDRVFjd2FvRlpzaDd0ZndLU1hn?oc=5",
-      "source": "ONE",
-      "sourceUrl": "https://www.one.co.il",
-      "published": "2026-12-18T16:00:00Z"
-    },
-    {
       "title": "הפועל י-ם נקנסה, גם מכבי אשדוד תפתח את הכיס",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16VVlScndtT09nb19mVjVsRHdvTW91TXJZNGEtazc4M0IzMHlNR3hLOGE5OGs2eUtRTVhaLS1oWTNqUmI2a2R3ZVFHWk1VT2JGX3Bz?oc=5",
       "source": "ONE",
       "sourceUrl": "https://www.one.co.il",
       "published": "2026-12-17T17:01:00Z"
-    },
-    {
-      "title": "הפועל ירושלים תשאיר את לורנזו בראון - ותשלם עבורו סכום גדול",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51MUtfRUZLUVlvcnRtX1N4cEZsSGhKS21QdHFMYi1nbFU4bmVEV2lhU0t3dHJQZGFmMmxHRk5meVQ2Qi1xektMRy1ieHJud0V3UDkzay1YeWxhSHh2Y1c0M2h5V3VrQWRIOFJiUkpucnE1Tmo4MW9SN0h0VQ?oc=5",
-      "source": "ישראל היום",
-      "sourceUrl": "https://www.israelhayom.co.il",
-      "published": "2026-12-17T05:25:35Z"
-    },
-    {
-      "title": "הפועל ירושלים מרוצה מההתקדמות של ג'ארד הארפר: \"יש פה תהליך\"",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBURXJvUkRxTTA2Z2RTNVEza2ZoVWZjemt1c2JrMDhVS0hTYk1mc3B4V0RxUFFGTXYtVEZqMVNBaFVHQWhuOU10SVAweVJwc0xGU0tCU0xNNG00cGxUZ1JkOENhbERUNW1mNUYteWRR?oc=5",
-      "source": "ספורט 1",
-      "sourceUrl": "https://sport1.maariv.co.il",
-      "published": "2026-12-17T05:13:24Z"
-    },
-    {
-      "title": "צפו בתקציר: הפועל ירושלים הביסה גם את בורגוס ועלתה ל-0:10 ביורוקאפ",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmQxMk84cGRxTWl3bkM3amhBUzkxdjJaeHllajgyUzBKdmYxdjlBVDRJYkRCZWNHSklPS3FCdVB1VXV5OTZhV2hJejRkeVJPbHBWNG1NVWFfeGIyXzR2dTlGdHdjSzE2OU9GWVB2OWZTS01xMFFPcnd1QTJySzluWXRqTHNRUHlIUmZiSm5qWQ?oc=5",
-      "source": "ספורט 1",
-      "sourceUrl": "https://sport1.maariv.co.il",
-      "published": "2026-12-16T21:16:11Z"
-    },
-    {
-      "title": "הפועל ירושלים הביסה את בורגוס 79:96 ושמרה על מאזן מושלם ביורוקאפ",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlJWV3FwTjBKZHNvSVZxVy03NlVXbDVtMUs0eFlVZU90VVBJcERtSWNrU09uV2RGUG9lUHZlUkRtZnRYbEpfM3JVekdXQVQzVEs1UXNQZ0d6SXppTnk5NGQxZzNrQlZXVThVTktzdDlJRnJmdG5yMWhWV0J5Q0hOb0xFUXBjLWdETzhMYXhiSVcxOU9nY0YwSlA4MW5FaUZ6VmIw?oc=5",
-      "source": "הארץ",
-      "sourceUrl": "https://www.haaretz.co.il",
-      "published": "2026-12-16T21:14:00Z"
-    },
-    {
-      "title": "ריקוד המכונה: הפועל ירושלים הלוהטת הביסה גם את בורגוס",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pRUdqUUdlQTRxRl9pZTlBUS1JandaZ0wtbXlXZmNLRU9Wd3RTVXZkSW5QVE1wSnJWdEVxMDdXYU0yZFdyaWJaa0kwTFRIVWlZ?oc=5",
-      "source": "וואלה ספורט",
-      "sourceUrl": "https://sports.walla.co.il",
-      "published": "2026-12-16T20:49:00Z"
-    },
-    {
-      "title": "עשר מעשר: הפועל י-ם ניצחה 79:96 את בורגוס",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51c2g3WFI1RGp6dkh1c1hqekJGVkw3d3o3bldxbWpqaTV4VnZCRTRqZDhyMjgzSE9ZcHd0cndwSWtENElSamxtaUZ0cWdzS2JIOHNoM3NlaWVIdw?oc=5",
-      "source": "ynet",
-      "sourceUrl": "https://www.ynet.co.il",
-      "published": "2026-12-16T19:00:13Z"
-    },
-    {
-      "title": "ילדים ייכנסו חינם: הפועל ירושלים רוצה לנצח לראשונה מספטמבר",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrU2VnNk96V0tKYUlHdDVteVlMWllHd2dONTFYVTA2eDVrUTY4TkNNdWEtbjV1aW1QMXRWSnhONTVmUFlRME5wblozeFQzRS10?oc=5",
-      "source": "וואלה ספורט",
-      "sourceUrl": "https://sports.walla.co.il",
-      "published": "2026-12-16T17:36:00Z"
-    },
-    {
-      "title": "הפועל ירושלים נשארה מושלמת: \"סשה משאיר אותנו מאוזנים\"",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGcnp6WWZ6UzRCNTlBV1VkSEZ3UkRKSGpkNXY5U1VFLXY4Zl96ZE5zbE5USG5SRWNrRC14VVNQMHBYaC1oZWxSRzZCMTBjVWc2?oc=5",
-      "source": "וואלה ספורט",
-      "sourceUrl": "https://sports.walla.co.il",
-      "published": "2026-12-14T05:34:00Z"
-    },
-    {
-      "title": "הארפר חזר, אבל בהפועל ירושלים מודים: \"צריך להכניס אותו לכימיה הקבוצתית\"",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lVEg4VjVnY1VTcU9LS1lwMzRaN1ZnSVdDVFNXc3NkVDRxT1FBUlpENjRKWTZxQTRSM3p5WDhpRlRmeHE3a04tNEJTSVA1a0o5dEU0cHFHTThkajVPZEtLdFh6Yl9CZEstV0FlT2lEbXhlNVlk?oc=5",
-      "source": "ynet",
-      "sourceUrl": "https://www.ynet.co.il",
-      "published": "2026-12-14T04:30:00Z"
-    },
-    {
-      "title": "הפועל ירושלים לא עוצרת: כל הניצחונות גדולים",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vd0JCejZfZmQ4UjB0ZWEzU2RqSTl2eDJGM2pITDh6TzMyMUZvbmNzczJiS1pCNlItYktoVFJpcW1ETkoyaXdVZXFFdVVfM3llOFBj?oc=5",
-      "source": "ONE",
-      "sourceUrl": "https://www.one.co.il",
-      "published": "2026-12-14T04:05:00Z"
-    },
-    {
-      "title": "הטובה בתולדותיה: פתיחת העונה המטורפת של הפועל ירושלים",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pbFJLcXc5dWE0VllFc2M1ZEpadmU0VWVHMXZWQ2xoNU1tbWduTG0xX1lJTXJoWXVSOUpvM3hpbXMwdWtTaDRHeDZCSXh3cWF4YVppVkpkSzBiZXZsN0pDb0h6dTE5MGRmdXpEcVdwZ2R5dw?oc=5",
-      "source": "ספורט 5",
-      "sourceUrl": "https://www.sport5.co.il",
-      "published": "2026-12-13T18:16:00Z"
-    },
-    {
-      "title": "אין חדש תחת השמש: הפועל י-ם נשארה מושלמת",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcHNieXMxM2Z0ZHdFb04tTmltdmE1X0Z5VlN1cG5jdUNWeDVRT2g4WTlnb3JYYlptdWJ5UVRjZnRfc0VRWk9jX25HNTBwbzhRblQtdS13TDZRdw?oc=5",
-      "source": "ynet",
-      "sourceUrl": "https://www.ynet.co.il",
-      "published": "2026-12-13T16:46:48Z"
-    },
-    {
-      "title": "חוזר גם בליגה: הארפר בסגל הפועל ירושלים",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlclkyRGUwYzFabHUwci04QWtHMTVENXA1NkRySWhtaWluWThHRklraFdOM0xteHA2OC1IVnRHXzBJT1VJOHF6RDFKU29WNDA0UW9lTFVDY2VsQ3FvaXM2NG5uTzgtUXhsR3FYRXBwR0NzZw?oc=5",
-      "source": "ספורט 5",
-      "sourceUrl": "https://www.sport5.co.il",
-      "published": "2026-12-13T08:42:53Z"
-    },
-    {
-      "title": "מאמן הפועל ירושלים לשעבר מועמד מוביל למשרה נחשקת ביורוליג",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PeVNNMnpleThkay16RkVlcE0zb0J1NHVnUVpnN2d3T0RPRkV1VWVBaHEwdVFiTXE1dkRIcEZpdXZNckdOVWZIQ1o5WXBUcXVGbk5KTmNJbHhzUFhWcmt4bmlheC04aWozdHNqRU5Ma21qTm1BWUpRZw?oc=5",
-      "source": "ישראל היום",
-      "sourceUrl": "https://www.israelhayom.co.il",
-      "published": "2026-12-12T13:38:03Z"
-    },
-    {
-      "title": "\"קני לופטון ג`וניור בלתי עציר, הפועל י-ם לא יכולה להפסיד\"",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oNTBXYndYQXhHU19NYzZmcnY2S2h5NHg4U2ltbzF3YXg0aElGbmxlYlhZWXFIS0lZYnZqVnRxV0p0MUtKLXMwRXUyZGNmX0Jxek93dERxZ3AwVnVMdWZRY0tnTWNLVXBtd1hrcWlGc0ZPR1U?oc=5",
-      "source": "ספורט 5",
-      "sourceUrl": "https://www.sport5.co.il",
-      "published": "2026-12-10T07:42:55Z"
-    },
-    {
-      "title": "הפועל ירושלים מתרגשת עבור הארפר ומתרשמת מלופטון: \"מוכיח בגרות ומנהיגות\"",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uNVZpUTJtMVNYVjFjUC0zcVltcjd4TERTM2pSUVBWclJFbUNiX0xZU1BNZW55MzRJTFRlajJaWE1TSzM0cTVaa1Fha1EtYTlu?oc=5",
-      "source": "וואלה ספורט",
-      "sourceUrl": "https://sports.walla.co.il",
-      "published": "2026-12-10T04:04:00Z"
-    },
-    {
-      "title": "צפו בתקציר: לפטון ג'וניור להט, הפועל ירושלים הביסה 59:85 את צדביטה ביורוקאפ",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWxrVTg4bjZBNjZIYTk5cU9mOVVraU01NDlpbU1NZEN4aVRLTEVIcktKUFpxMjZoRnJwbms0Mkp5WU5wdV9LY0RXbVB5anp2dy1YMTBuckFncFQzaTg4YW9fQTNCcmVQMWpUMkFlbjRuemt0UVNJS1BUNFhnSExNcXRodFZEalJfV0hpUkFNTQ?oc=5",
-      "source": "ספורט 1",
-      "sourceUrl": "https://sport1.maariv.co.il",
-      "published": "2026-12-09T21:22:52Z"
-    },
-    {
-      "title": "על גג אירופה: הפועל ירושלים ממשיכה ברצף החלומי",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kV3h6eklySC00U0RVU3VKWTlPOWFLTGVuMi1mT3lCWTY4T09hb3U3eEx2bmpwSlcxSXA4TzNzei04UEJ3UzFmZllGQXFRdw?oc=5",
-      "source": "C14",
-      "sourceUrl": "https://www.c14.co.il",
-      "published": "2026-12-09T21:10:44Z"
     }
   ],
   "seen": {
+    "בשורותלהפועלירושליםהשחקניםשיצאועםהקבוצהללטביה": "2026-12-21T12:13:12Z",
+    "יובלזוסמןגילההסודמאחוריהרצףשלהפועלירושלים": "2026-12-21T08:04:40Z",
+    "שובבתמונההפועלירושליםבשיחותלקבלתרישיוןביורוליג": "2026-12-21T05:36:37Z",
+    "הפועלירושליםניצחהאתרג7582ורשמהאתפתיחתהעונההטובהבתולדותיה": "2026-12-20T21:24:00Z",
+    "הישגהיסטורילהפועלירושלים": "2026-12-20T20:54:00Z",
+    "ניצחון20ברציפותלהפועלירושלים7582עלמכבירמתגן": "2026-12-20T19:55:00Z",
+    "ציוןעשרהפועלירושליםגברה7582עלמכבירג": "2026-12-20T19:34:23Z",
+    "הפועלירושליםצריכהלדאוגנשיאנאפוליסיפקהצהרהנחרצתלגביהיורוליג": "2026-12-20T12:58:20Z",
+    "המתחרהעלהכרטיסליורוליגהפועלירושליםהיאלאבעיה": "2026-12-20T10:39:00Z",
     "ניצחוןמשיאמועדוןההזדמנותבהפועלים": "2026-12-20T08:59:11Z",
     "הפועלירושליםבזעםאנחנודורשיםתשובות": "2026-12-18T16:00:00Z",
     "הפועליםנקנסהגםמכביאשדודתפתחאתהכיס": "2026-12-17T17:01:00Z",
@@ -389,11 +398,6 @@
     "תישארמושלמתהפועלירושליםתתארחאצלטורטונההאיטלקית": "2026-11-10T10:28:00Z",
     "באירופהמתלהביםמסשהאוברדוביץהפועלירושליםמצאהאתהאיששלה": "2026-11-10T09:42:14Z",
     "הפועלירושליםתהיהבקרוביותרמסוכנתממכביתלאביב": "2026-11-09T15:38:47Z",
-    "בנקירושליםימשיךלהעניקחסותלהפועלירושלים": "2026-11-09T14:20:25Z",
-    "זהלאהיהפשוטלצפייהאבלהפועלירושליםחגגהניצחון11ברציפות": "2026-11-08T20:33:00Z",
-    "הפועלירושליםנותרהבמאזןהמושלםעם5965עלהפועלהעמק": "2026-11-08T20:20:00Z",
-    "נותרהמושלמתהפועלירושליםגברהעלהעמק": "2026-11-08T18:18:40Z",
-    "בשורתענקלהפועלירושליםגארדהארפרקרובלחזרה": "2026-11-08T12:31:49Z",
-    "יונתןאלוןוהעמקיהיוהראשוניםלעצוראתהפועלירושלים": "2026-11-07T12:18:00Z"
+    "בנקירושליםימשיךלהעניקחסותלהפועלירושלים": "2026-11-09T14:20:25Z"
   }
 }
