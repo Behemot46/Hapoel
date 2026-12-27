@@ -5,10 +5,10 @@
     {
       "pos": 1,
       "team": "הפועל י-ם",
-      "played": 10,
-      "wins": 10,
+      "played": 11,
+      "wins": 11,
       "losses": 0,
-      "points": 20
+      "points": 22
     },
     {
       "pos": 2,
@@ -101,10 +101,10 @@
     {
       "pos": 13,
       "team": "קריית אתא",
-      "played": 10,
+      "played": 11,
       "wins": 3,
-      "losses": 7,
-      "points": 13
+      "losses": 8,
+      "points": 14
     },
     {
       "pos": 14,
