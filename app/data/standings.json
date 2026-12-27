@@ -28,18 +28,18 @@
     },
     {
       "pos": 4,
-      "team": "מכבי ת\"א",
-      "played": 10,
-      "wins": 6,
-      "losses": 4,
-      "points": 16
-    },
-    {
-      "pos": 5,
       "team": "נס ציונה",
       "played": 11,
       "wins": 5,
       "losses": 6,
+      "points": 16
+    },
+    {
+      "pos": 5,
+      "team": "מכבי ת\"א",
+      "played": 10,
+      "wins": 6,
+      "losses": 4,
       "points": 16
     },
     {
@@ -68,22 +68,6 @@
     },
     {
       "pos": 9,
-      "team": "הפועל חולון",
-      "played": 10,
-      "wins": 4,
-      "losses": 6,
-      "points": 14
-    },
-    {
-      "pos": 10,
-      "team": "בני הרצליה",
-      "played": 10,
-      "wins": 4,
-      "losses": 6,
-      "points": 14
-    },
-    {
-      "pos": 11,
       "team": "מכבי רמת גן",
       "played": 10,
       "wins": 4,
@@ -91,16 +75,32 @@
       "points": 14
     },
     {
-      "pos": 12,
-      "team": "הפועל העמק",
+      "pos": 10,
+      "team": "הפועל חולון",
+      "played": 10,
+      "wins": 4,
+      "losses": 6,
+      "points": 14
+    },
+    {
+      "pos": 11,
+      "team": "קריית אתא",
       "played": 11,
       "wins": 3,
       "losses": 8,
       "points": 14
     },
     {
+      "pos": 12,
+      "team": "בני הרצליה",
+      "played": 10,
+      "wins": 4,
+      "losses": 6,
+      "points": 14
+    },
+    {
       "pos": 13,
-      "team": "קריית אתא",
+      "team": "הפועל העמק",
       "played": 11,
       "wins": 3,
       "losses": 8,
