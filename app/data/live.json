@@ -1,5 +1,9 @@
 {
-  "state": "playing",
+  "state": "final",
+  "home": 92,
+  "away": 71,
+  "ourScore": 92,
+  "theirScore": 71,
   "game": {
     "gameId": "20261227-קרייתאתא",
     "competition": "ליגת Winner סל, מחזור 11",
@@ -8,5 +12,5 @@
     "date": "2026-12-27T20:15:00+02:00",
     "venue": "פיס ארנה, ירושלים"
   },
-  "updated": "2026-12-27T20:18:58+00:00"
+  "updated": "2026-12-27T20:24:02+00:00"
 }
