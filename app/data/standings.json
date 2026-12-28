@@ -21,18 +21,18 @@
     {
       "pos": 3,
       "team": "ראשון לציון",
-      "played": 10,
+      "played": 11,
       "wins": 7,
-      "losses": 3,
-      "points": 17
+      "losses": 4,
+      "points": 18
     },
     {
       "pos": 4,
-      "team": "נס ציונה",
+      "team": "מכבי אשדוד",
       "played": 11,
-      "wins": 5,
-      "losses": 6,
-      "points": 16
+      "wins": 6,
+      "losses": 5,
+      "points": 17
     },
     {
       "pos": 5,
@@ -52,7 +52,7 @@
     },
     {
       "pos": 7,
-      "team": "הפועל אילת",
+      "team": "נס ציונה",
       "played": 11,
       "wins": 5,
       "losses": 6,
@@ -60,42 +60,42 @@
     },
     {
       "pos": 8,
-      "team": "מכבי אשדוד",
-      "played": 10,
+      "team": "הפועל אילת",
+      "played": 11,
       "wins": 5,
-      "losses": 5,
-      "points": 15
+      "losses": 6,
+      "points": 16
     },
     {
       "pos": 9,
-      "team": "מכבי רמת גן",
-      "played": 10,
-      "wins": 4,
+      "team": "הפועל חולון",
+      "played": 11,
+      "wins": 5,
       "losses": 6,
-      "points": 14
+      "points": 16
     },
     {
       "pos": 10,
-      "team": "הפועל חולון",
-      "played": 10,
+      "team": "מכבי רמת גן",
+      "played": 11,
       "wins": 4,
-      "losses": 6,
-      "points": 14
+      "losses": 7,
+      "points": 15
     },
     {
       "pos": 11,
+      "team": "בני הרצליה",
+      "played": 11,
+      "wins": 4,
+      "losses": 7,
+      "points": 15
+    },
+    {
+      "pos": 12,
       "team": "קריית אתא",
       "played": 11,
       "wins": 3,
       "losses": 8,
-      "points": 14
-    },
-    {
-      "pos": 12,
-      "team": "בני הרצליה",
-      "played": 10,
-      "wins": 4,
-      "losses": 6,
       "points": 14
     },
     {
@@ -109,10 +109,10 @@
     {
       "pos": 14,
       "team": "הפועל ב\"ש",
-      "played": 9,
-      "wins": 3,
+      "played": 10,
+      "wins": 4,
       "losses": 6,
-      "points": 12
+      "points": 14
     }
   ]
 }
