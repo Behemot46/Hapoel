@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:56:07Z",
+  "updated": "2026-12-28T12:05:55Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -42,10 +42,19 @@
       "title": "אנחנו במפה",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%91%D7%9E%D7%A4%D7%94-%D7%94%D7%9B%D7%9C-%D7%A2%D7%9C-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%95%D7%AA-%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94/id1648115499?uo=4",
-      "latest": "2026-12-20T06:03:27Z"
+      "latest": "2026-12-28T04:30:03Z"
     }
   ],
   "items": [
+    {
+      "showId": "1648115499",
+      "show": "אנחנו במפה",
+      "about": "league",
+      "title": "מחצית עונתית",
+      "url": "https://rss.com/podcasts/we-are-on-the-map/3472406",
+      "published": "2026-12-28T04:30:03Z",
+      "duration": 4901
+    },
     {
       "showId": "6820447951",
       "show": "מאחורי הסלים - פודקאסט אוהדי הפועל ירושלים כדורסל",
@@ -207,15 +216,6 @@
       "url": "https://omny.fm/shows/speaknrolisrael/ab82a825-7ac7-4612-b248-b51400b7ec77",
       "published": "2026-12-02T11:26:26Z",
       "duration": 4359
-    },
-    {
-      "showId": "1648115499",
-      "show": "אנחנו במפה",
-      "about": "league",
-      "title": "שתיים עשרים ושבע",
-      "url": "https://rss.com/podcasts/we-are-on-the-map/3372555",
-      "published": "2026-12-01T09:57:40Z",
-      "duration": 3737
     },
     {
       "showId": "6820447951",
