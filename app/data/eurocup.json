@@ -1,7 +1,7 @@
 {
   "competition": "יורוקאפ",
   "season": "2026/27",
-  "round": 11,
+  "round": 12,
   "ourGroup": "Group A",
   "groups": [
     {
@@ -41,11 +41,11 @@
           "pos": 4,
           "team": "Baglietto Derthona Tortona",
           "code": "TRT",
-          "played": 11,
-          "wins": 4,
+          "played": 12,
+          "wins": 5,
           "losses": 7,
-          "for": 910,
-          "against": 937
+          "for": 996,
+          "against": 995
         },
         {
           "pos": 5,
@@ -59,16 +59,6 @@
         },
         {
           "pos": 6,
-          "team": "Rostock Seawolves",
-          "code": "RTK",
-          "played": 11,
-          "wins": 4,
-          "losses": 7,
-          "for": 914,
-          "against": 969
-        },
-        {
-          "pos": 7,
           "team": "Riga Zelli",
           "code": "RIG",
           "played": 11,
@@ -76,6 +66,16 @@
           "losses": 7,
           "for": 833,
           "against": 933
+        },
+        {
+          "pos": 7,
+          "team": "Rostock Seawolves",
+          "code": "RTK",
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "for": 972,
+          "against": 1055
         },
         {
           "pos": 8,
@@ -96,41 +96,41 @@
           "pos": 1,
           "team": "La Laguna Tenerife",
           "code": "TNF",
-          "played": 11,
+          "played": 12,
           "wins": 10,
-          "losses": 1,
-          "for": 995,
-          "against": 866
+          "losses": 2,
+          "for": 1074,
+          "against": 949
         },
         {
           "pos": 2,
           "team": "Umana Reyer Venice",
           "code": "VNC",
-          "played": 11,
-          "wins": 7,
+          "played": 12,
+          "wins": 8,
           "losses": 4,
-          "for": 997,
-          "against": 911
+          "for": 1080,
+          "against": 990
         },
         {
           "pos": 3,
           "team": "London Lions",
           "code": "LLI",
-          "played": 11,
+          "played": 12,
           "wins": 7,
-          "losses": 4,
-          "for": 867,
-          "against": 829
+          "losses": 5,
+          "for": 936,
+          "against": 921
         },
         {
           "pos": 4,
           "team": "Maxima Roma",
           "code": "MRO",
-          "played": 11,
-          "wins": 5,
+          "played": 12,
+          "wins": 6,
           "losses": 6,
-          "for": 944,
-          "against": 918
+          "for": 1068,
+          "against": 1005
         },
         {
           "pos": 5,
@@ -144,16 +144,6 @@
         },
         {
           "pos": 6,
-          "team": "Siauliai Basketball",
-          "code": "SIA",
-          "played": 11,
-          "wins": 4,
-          "losses": 7,
-          "for": 885,
-          "against": 959
-        },
-        {
-          "pos": 7,
           "team": "U-BT Cluj-Napoca",
           "code": "CLU",
           "played": 11,
@@ -163,14 +153,24 @@
           "against": 1018
         },
         {
+          "pos": 7,
+          "team": "Siauliai Basketball",
+          "code": "SIA",
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "for": 972,
+          "against": 1083
+        },
+        {
           "pos": 8,
           "team": "Turk Telekom Ankara",
           "code": "TTK",
-          "played": 11,
-          "wins": 3,
+          "played": 12,
+          "wins": 4,
           "losses": 8,
-          "for": 908,
-          "against": 941
+          "for": 1000,
+          "against": 1010
         }
       ]
     },
@@ -201,41 +201,41 @@
           "pos": 3,
           "team": "Buducnost VOLI Podgorica",
           "code": "BUD",
-          "played": 11,
-          "wins": 7,
+          "played": 12,
+          "wins": 8,
           "losses": 4,
-          "for": 997,
-          "against": 947
+          "for": 1096,
+          "against": 1027
         },
         {
           "pos": 4,
           "team": "NINERS Chemnitz",
           "code": "NIN",
-          "played": 11,
+          "played": 12,
           "wins": 6,
-          "losses": 5,
-          "for": 960,
-          "against": 939
+          "losses": 6,
+          "for": 1042,
+          "against": 1028
         },
         {
           "pos": 5,
           "team": "Dolomiti Energia Trento",
           "code": "TRN",
-          "played": 11,
+          "played": 12,
           "wins": 6,
-          "losses": 5,
-          "for": 948,
-          "against": 958
+          "losses": 6,
+          "for": 1028,
+          "against": 1057
         },
         {
           "pos": 6,
           "team": "Cosea JL Bourg-en-Bresse",
           "code": "BOU",
-          "played": 11,
-          "wins": 5,
+          "played": 12,
+          "wins": 6,
           "losses": 6,
-          "for": 914,
-          "against": 928
+          "for": 1003,
+          "against": 1010
         },
         {
           "pos": 7,
@@ -266,24 +266,34 @@
           "pos": 1,
           "team": "Bahcesehir College Istanbul",
           "code": "BAH",
-          "played": 11,
-          "wins": 9,
+          "played": 12,
+          "wins": 10,
           "losses": 2,
-          "for": 1017,
-          "against": 835
+          "for": 1100,
+          "against": 907
         },
         {
           "pos": 2,
           "team": "PAOK Thessaloniki",
           "code": "PAO",
-          "played": 11,
+          "played": 12,
           "wins": 9,
-          "losses": 2,
-          "for": 963,
-          "against": 880
+          "losses": 3,
+          "for": 1035,
+          "against": 963
         },
         {
           "pos": 3,
+          "team": "Kids&Us Manresa",
+          "code": "MAN",
+          "played": 12,
+          "wins": 6,
+          "losses": 6,
+          "for": 980,
+          "against": 993
+        },
+        {
+          "pos": 4,
           "team": "ratiopharm ulm",
           "code": "ULM",
           "played": 11,
@@ -291,16 +301,6 @@
           "losses": 6,
           "for": 950,
           "against": 936
-        },
-        {
-          "pos": 4,
-          "team": "Kids&Us Manresa",
-          "code": "MAN",
-          "played": 11,
-          "wins": 5,
-          "losses": 6,
-          "for": 903,
-          "against": 924
         },
         {
           "pos": 5,
@@ -336,11 +336,11 @@
           "pos": 8,
           "team": "Balkan Botevgrad",
           "code": "BLK",
-          "played": 11,
+          "played": 12,
           "wins": 2,
-          "losses": 9,
-          "for": 771,
-          "against": 912
+          "losses": 10,
+          "for": 840,
+          "against": 989
         }
       ]
     }
