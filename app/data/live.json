@@ -1,5 +1,24 @@
 {
-  "state": "playing",
+  "state": "final",
+  "home": 93,
+  "away": 83,
+  "ourScore": 93,
+  "theirScore": 83,
+  "quarter": 4,
+  "partials": {
+    "us": [
+      29,
+      31,
+      11,
+      22
+    ],
+    "them": [
+      14,
+      23,
+      22,
+      24
+    ]
+  },
   "game": {
     "gameId": "20261230-euro-LeMansSarthe",
     "competition": "יורוקאפ",
@@ -8,5 +27,5 @@
     "date": "2026-12-30T19:00:00Z",
     "venue": "Hala Sportova Ranko Zeravica"
   },
-  "updated": "2026-12-30T20:50:45+00:00"
+  "updated": "2026-12-30T21:05:54+00:00"
 }
