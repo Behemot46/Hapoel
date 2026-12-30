@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T10:57:48+00:00",
+  "lastUpdated": "2026-12-30T16:08:30+00:00",
   "sample": false,
   "sources": {
     "standings": {
@@ -20,7 +20,7 @@
     },
     "news": {
       "ok": true,
-      "detail": "עודכן בהצלחה"
+      "detail": "הקצב הוא פעם ביומיים, והמדור נכתב לפני 5 שעות"
     },
     "podcasts": {
       "ok": true,
