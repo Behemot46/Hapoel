@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:28:23Z",
+  "updated": "2026-12-30T10:57:24Z",
   "note": "פרקים אחרונים מפודקאסטים על הפועל ועל הכדורסל הישראלי. לחיצה על פרק פותחת אותו אצל מי שהקליט.",
   "shows": [
     {
@@ -7,7 +7,7 @@
       "title": "כיפה אדומה",
       "about": "team",
       "url": "https://podcasts.apple.com/us/podcast/%D7%9B%D7%99%D7%A4%D7%94-%D7%90%D7%93%D7%95%D7%9E%D7%94/id1573775015?uo=4",
-      "latest": "2026-12-14T08:35:14Z"
+      "latest": "2026-12-30T04:00:00Z"
     },
     {
       "id": "6820447951",
@@ -28,7 +28,7 @@
       "title": "שוט",
       "about": "league",
       "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "latest": "2026-12-21T16:50:00Z"
+      "latest": "2026-12-29T23:59:00Z"
     },
     {
       "id": "1698308776",
@@ -47,11 +47,29 @@
   ],
   "items": [
     {
+      "showId": "1573775015",
+      "show": "כיפה אדומה",
+      "about": "team",
+      "title": "פרק 109: ג'יילן סמית' על הקו",
+      "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/109-e3vb230",
+      "published": "2026-12-30T04:00:00Z",
+      "duration": 3413
+    },
+    {
+      "showId": "1675729649",
+      "show": "שוט",
+      "about": "league",
+      "title": "הדרבי נצבע באדום: מאני טיים של הפועל 🔴 הפועל ירושלים בצומת דרכים וטרייד גדול מעבר לים | שוט, פרק 212",
+      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
+      "published": "2026-12-29T23:59:00Z",
+      "duration": 5051
+    },
+    {
       "showId": "1623083958",
       "show": "ספיק נ׳ רול",
       "about": "league",
       "title": "ירושלים ועוד 13",
-      "url": "https://omny.fm/shows/speaknrolisrael/13",
+      "url": "https://omny.fm/shows/speaknrolisrael/361",
       "published": "2026-12-29T13:54:37Z",
       "duration": 5359
     },
@@ -227,15 +245,6 @@
       "duration": 3860
     },
     {
-      "showId": "1675729649",
-      "show": "שוט",
-      "about": "league",
-      "title": "קרב הבעלות במכבי ת\"א, פרנצ'ייז של הפועל ת\"א ועוד המון כדורסל- עם ריצ'רד דיץ ועופר ינאי | שוט, פרק 208",
-      "url": "https://podcasts.apple.com/us/podcast/%D7%A9%D7%95%D7%98/id1675729649?uo=4",
-      "published": "2026-11-30T04:00:00Z",
-      "duration": 7101
-    },
-    {
       "showId": "1698308776",
       "show": "דאבל דריבל",
       "about": "league",
@@ -252,15 +261,6 @@
       "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/106-e3su317",
       "published": "2026-11-24T09:24:25Z",
       "duration": 3998
-    },
-    {
-      "showId": "1573775015",
-      "show": "כיפה אדומה",
-      "about": "team",
-      "title": "פרק 105: גן חיות",
-      "url": "https://podcasters.spotify.com/pod/show/kipa-aduma/episodes/105-e3sf563",
-      "published": "2026-11-16T04:59:39Z",
-      "duration": 4291
     }
   ]
 }
