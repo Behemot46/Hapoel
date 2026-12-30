@@ -191,11 +191,11 @@
           "pos": 2,
           "team": "Tofas Bursa",
           "code": "BUR",
-          "played": 11,
-          "wins": 8,
+          "played": 12,
+          "wins": 9,
           "losses": 3,
-          "for": 982,
-          "against": 920
+          "for": 1087,
+          "against": 986
         },
         {
           "pos": 3,
@@ -251,11 +251,11 @@
           "pos": 8,
           "team": "Slask Wroclaw",
           "code": "WRO",
-          "played": 11,
+          "played": 12,
           "wins": 1,
-          "losses": 10,
-          "for": 879,
-          "against": 979
+          "losses": 11,
+          "for": 945,
+          "against": 1084
         }
       ]
     },
