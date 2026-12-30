@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T21:31:33+00:00",
+  "lastUpdated": "2026-12-30T21:42:40+00:00",
   "sample": false,
   "sources": {
     "standings": {
@@ -32,7 +32,7 @@
     },
     "gameStats": {
       "ok": true,
-      "detail": "27 טפסים, אין חדש"
+      "detail": "1 טפסים חדשים, 27 בסך הכול"
     },
     "playerSeason": {
       "ok": true,
