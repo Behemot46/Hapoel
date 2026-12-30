@@ -1,4 +1,12 @@
 {
-  "state": "idle",
-  "updated": "2026-12-27T21:19:21+00:00"
+  "state": "starting",
+  "game": {
+    "gameId": "20261230-euro-LeMansSarthe",
+    "competition": "יורוקאפ",
+    "home": "הפועל ירושלים",
+    "away": "Le Mans Sarthe Basket",
+    "date": "2026-12-30T19:00:00Z",
+    "venue": "Hala Sportova Ranko Zeravica"
+  },
+  "updated": "2026-12-30T17:49:20+00:00"
 }
