@@ -21,11 +21,11 @@
           "pos": 2,
           "team": "Aris Thessaloniki",
           "code": "ARI",
-          "played": 11,
+          "played": 12,
           "wins": 9,
-          "losses": 2,
-          "for": 1002,
-          "against": 904
+          "losses": 3,
+          "for": 1080,
+          "against": 989
         },
         {
           "pos": 3,
@@ -51,21 +51,21 @@
           "pos": 5,
           "team": "Cedevita Olimpija Ljubljana",
           "code": "LJU",
-          "played": 11,
-          "wins": 4,
+          "played": 12,
+          "wins": 5,
           "losses": 7,
-          "for": 787,
-          "against": 825
+          "for": 872,
+          "against": 903
         },
         {
           "pos": 6,
           "team": "Riga Zelli",
           "code": "RIG",
-          "played": 11,
-          "wins": 4,
+          "played": 12,
+          "wins": 5,
           "losses": 7,
-          "for": 833,
-          "against": 933
+          "for": 914,
+          "against": 999
         },
         {
           "pos": 7,
@@ -81,11 +81,11 @@
           "pos": 8,
           "team": "Recoletas Salud San Pablo Burgos",
           "code": "BGS",
-          "played": 11,
+          "played": 12,
           "wins": 3,
-          "losses": 8,
-          "for": 860,
-          "against": 925
+          "losses": 9,
+          "for": 926,
+          "against": 1006
         }
       ]
     },
@@ -134,36 +134,16 @@
         },
         {
           "pos": 5,
-          "team": "Skyliners Frankfurt",
-          "code": "FRA",
-          "played": 11,
-          "wins": 4,
+          "team": "U-BT Cluj-Napoca",
+          "code": "CLU",
+          "played": 12,
+          "wins": 5,
           "losses": 7,
-          "for": 959,
-          "against": 1033
+          "for": 1016,
+          "against": 1108
         },
         {
           "pos": 6,
-          "team": "U-BT Cluj-Napoca",
-          "code": "CLU",
-          "played": 11,
-          "wins": 4,
-          "losses": 7,
-          "for": 920,
-          "against": 1018
-        },
-        {
-          "pos": 7,
-          "team": "Siauliai Basketball",
-          "code": "SIA",
-          "played": 12,
-          "wins": 4,
-          "losses": 8,
-          "for": 972,
-          "against": 1083
-        },
-        {
-          "pos": 8,
           "team": "Turk Telekom Ankara",
           "code": "TTK",
           "played": 12,
@@ -171,6 +151,26 @@
           "losses": 8,
           "for": 1000,
           "against": 1010
+        },
+        {
+          "pos": 7,
+          "team": "Skyliners Frankfurt",
+          "code": "FRA",
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "for": 1049,
+          "against": 1129
+        },
+        {
+          "pos": 8,
+          "team": "Siauliai Basketball",
+          "code": "SIA",
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "for": 972,
+          "against": 1083
         }
       ]
     },
@@ -284,6 +284,16 @@
         },
         {
           "pos": 3,
+          "team": "ratiopharm ulm",
+          "code": "ULM",
+          "played": 12,
+          "wins": 6,
+          "losses": 6,
+          "for": 1051,
+          "against": 1026
+        },
+        {
+          "pos": 4,
           "team": "Kids&Us Manresa",
           "code": "MAN",
           "played": 12,
@@ -293,44 +303,34 @@
           "against": 993
         },
         {
-          "pos": 4,
-          "team": "ratiopharm ulm",
-          "code": "ULM",
-          "played": 11,
-          "wins": 5,
-          "losses": 6,
-          "for": 950,
-          "against": 936
-        },
-        {
           "pos": 5,
           "team": "Roma Basketball",
           "code": "BCR",
-          "played": 11,
-          "wins": 5,
+          "played": 12,
+          "wins": 6,
           "losses": 6,
-          "for": 921,
-          "against": 943
+          "for": 1001,
+          "against": 1022
         },
         {
           "pos": 6,
           "team": "Lietkabelis Panevezys",
           "code": "LKB",
-          "played": 11,
+          "played": 12,
           "wins": 5,
-          "losses": 6,
-          "for": 865,
-          "against": 927
+          "losses": 7,
+          "for": 955,
+          "against": 1028
         },
         {
           "pos": 7,
           "team": "BOSNA BH Telecom Sarajevo",
           "code": "BOS",
-          "played": 11,
+          "played": 12,
           "wins": 4,
-          "losses": 7,
-          "for": 900,
-          "against": 933
+          "losses": 8,
+          "for": 979,
+          "against": 1013
         },
         {
           "pos": 8,
