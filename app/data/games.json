@@ -528,11 +528,21 @@
       "home": "הפועל ירושלים",
       "away": "Le Mans Sarthe Basket",
       "venue": "Hala Sportova Ranko Zeravica",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homePartials": null,
-      "awayPartials": null,
+      "status": "finished",
+      "homeScore": 93,
+      "awayScore": 83,
+      "homePartials": [
+        29,
+        31,
+        11,
+        22
+      ],
+      "awayPartials": [
+        14,
+        23,
+        22,
+        24
+      ],
       "broadcast": {
         "channel": "ספורט1"
       }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T20:50:28+00:00",
+  "lastUpdated": "2026-12-30T21:10:59+00:00",
   "sample": false,
   "sources": {
     "standings": {
@@ -32,15 +32,15 @@
     },
     "gameStats": {
       "ok": true,
-      "detail": "26 טפסים, אין חדש"
+      "detail": "1 טפסים חדשים, 27 בסך הכול"
     },
     "playerSeason": {
       "ok": true,
-      "detail": "15 שחקנים מתוך 26 משחקים"
+      "detail": "15 שחקנים מתוך 27 משחקים"
     },
     "advanced": {
       "ok": true,
-      "detail": "26 משחקים, הפרש +19.3 ל־100 החזקות"
+      "detail": "27 משחקים, הפרש +19.1 ל־100 החזקות"
     }
   }
 }

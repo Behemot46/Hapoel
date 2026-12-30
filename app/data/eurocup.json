@@ -11,11 +11,11 @@
           "pos": 1,
           "team": "Hapoel Midtown Jerusalem",
           "code": "JER",
-          "played": 11,
-          "wins": 11,
+          "played": 12,
+          "wins": 12,
           "losses": 0,
-          "for": 966,
-          "against": 794
+          "for": 1059,
+          "against": 877
         },
         {
           "pos": 2,
@@ -31,11 +31,11 @@
           "pos": 3,
           "team": "Le Mans Sarthe Basket",
           "code": "LEM",
-          "played": 11,
+          "played": 12,
           "wins": 5,
-          "losses": 6,
-          "for": 912,
-          "against": 897
+          "losses": 7,
+          "for": 995,
+          "against": 990
         },
         {
           "pos": 4,
@@ -181,11 +181,11 @@
           "pos": 1,
           "team": "Napoli Basketball",
           "code": "NAP",
-          "played": 11,
-          "wins": 9,
+          "played": 12,
+          "wins": 10,
           "losses": 2,
-          "for": 998,
-          "against": 923
+          "for": 1080,
+          "against": 996
         },
         {
           "pos": 2,
@@ -241,11 +241,11 @@
           "pos": 7,
           "team": "Neptunas Klaipeda",
           "code": "KLA",
-          "played": 11,
+          "played": 12,
           "wins": 2,
-          "losses": 9,
-          "for": 913,
-          "against": 997
+          "losses": 10,
+          "for": 986,
+          "against": 1079
         },
         {
           "pos": 8,
