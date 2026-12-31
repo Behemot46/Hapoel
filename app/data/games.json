@@ -605,7 +605,7 @@
     },
     {
       "id": "20270117-מכביאשדוד",
-      "date": "2027-01-17T12:00:00+02:00",
+      "date": "2027-01-17T18:30:00+02:00",
       "competition": "ליגת Winner סל, מחזור 14",
       "home": "מכבי אשדוד",
       "away": "הפועל ירושלים",
@@ -613,9 +613,6 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "note": "המועד לא סופי, והשעה טרם נקבעה",
-      "timeTbd": true,
-      "provisional": true,
       "broadcast": {
         "pending": true
       }
