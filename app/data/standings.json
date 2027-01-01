@@ -20,6 +20,14 @@
     },
     {
       "pos": 3,
+      "team": "נס ציונה",
+      "played": 12,
+      "wins": 6,
+      "losses": 6,
+      "points": 18
+    },
+    {
+      "pos": 4,
       "team": "ראשון לציון",
       "played": 11,
       "wins": 7,
@@ -27,7 +35,7 @@
       "points": 18
     },
     {
-      "pos": 4,
+      "pos": 5,
       "team": "מכבי אשדוד",
       "played": 11,
       "wins": 6,
@@ -35,15 +43,15 @@
       "points": 17
     },
     {
-      "pos": 5,
-      "team": "מכבי ת\"א",
-      "played": 10,
-      "wins": 6,
-      "losses": 4,
-      "points": 16
+      "pos": 6,
+      "team": "הפועל חולון",
+      "played": 12,
+      "wins": 5,
+      "losses": 7,
+      "points": 17
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "גליל עליון",
       "played": 11,
       "wins": 5,
@@ -51,24 +59,16 @@
       "points": 16
     },
     {
-      "pos": 7,
-      "team": "נס ציונה",
-      "played": 11,
-      "wins": 5,
-      "losses": 6,
-      "points": 16
-    },
-    {
       "pos": 8,
-      "team": "הפועל אילת",
-      "played": 11,
-      "wins": 5,
-      "losses": 6,
+      "team": "מכבי ת\"א",
+      "played": 10,
+      "wins": 6,
+      "losses": 4,
       "points": 16
     },
     {
       "pos": 9,
-      "team": "הפועל חולון",
+      "team": "הפועל אילת",
       "played": 11,
       "wins": 5,
       "losses": 6,
