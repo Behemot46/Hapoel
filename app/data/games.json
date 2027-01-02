@@ -548,20 +548,6 @@
       }
     },
     {
-      "id": "20270102-ראשוןלציון",
-      "date": "2027-01-02T19:15:00+02:00",
-      "competition": "ליגת Winner סל, מחזור 12",
-      "home": "ראשון לציון",
-      "away": "הפועל ירושלים",
-      "venue": "בית מכבי, ראשל\"צ",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "broadcast": {
-        "channel": "5MAX"
-      }
-    },
-    {
       "id": "20270105-euro-ArisThessalo",
       "date": "2027-01-05T18:00:00Z",
       "competition": "יורוקאפ",
@@ -803,6 +789,20 @@
       "broadcast": {
         "pending": true
       }
+    },
+    {
+      "id": "20270501-ראשוןלציון",
+      "date": "2027-05-01T12:00:00+03:00",
+      "competition": "ליגת Winner סל, מחזור 12",
+      "home": "ראשון לציון",
+      "away": "הפועל ירושלים",
+      "venue": null,
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "note": "המועד לא סופי, והשעה טרם נקבעה",
+      "timeTbd": true,
+      "provisional": true
     },
     {
       "id": "20270502-הפועלחולון",
