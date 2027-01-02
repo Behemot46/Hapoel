@@ -1,0 +1,118 @@
+{
+  "season": "2026/27",
+  "competition": "ליגת ווינר סל",
+  "rows": [
+    {
+      "pos": 1,
+      "team": "הפועל י-ם",
+      "played": 11,
+      "wins": 11,
+      "losses": 0,
+      "points": 22
+    },
+    {
+      "pos": 2,
+      "team": "הפועל ת\"א",
+      "played": 11,
+      "wins": 8,
+      "losses": 3,
+      "points": 19
+    },
+    {
+      "pos": 3,
+      "team": "נס ציונה",
+      "played": 12,
+      "wins": 6,
+      "losses": 6,
+      "points": 18
+    },
+    {
+      "pos": 4,
+      "team": "ראשון לציון",
+      "played": 11,
+      "wins": 7,
+      "losses": 4,
+      "points": 18
+    },
+    {
+      "pos": 5,
+      "team": "מכבי אשדוד",
+      "played": 11,
+      "wins": 6,
+      "losses": 5,
+      "points": 17
+    },
+    {
+      "pos": 6,
+      "team": "הפועל חולון",
+      "played": 12,
+      "wins": 5,
+      "losses": 7,
+      "points": 17
+    },
+    {
+      "pos": 7,
+      "team": "גליל עליון",
+      "played": 11,
+      "wins": 5,
+      "losses": 6,
+      "points": 16
+    },
+    {
+      "pos": 8,
+      "team": "מכבי ת\"א",
+      "played": 10,
+      "wins": 6,
+      "losses": 4,
+      "points": 16
+    },
+    {
+      "pos": 9,
+      "team": "הפועל אילת",
+      "played": 11,
+      "wins": 5,
+      "losses": 6,
+      "points": 16
+    },
+    {
+      "pos": 10,
+      "team": "מכבי רמת גן",
+      "played": 11,
+      "wins": 4,
+      "losses": 7,
+      "points": 15
+    },
+    {
+      "pos": 11,
+      "team": "בני הרצליה",
+      "played": 11,
+      "wins": 4,
+      "losses": 7,
+      "points": 15
+    },
+    {
+      "pos": 12,
+      "team": "קריית אתא",
+      "played": 11,
+      "wins": 3,
+      "losses": 8,
+      "points": 14
+    },
+    {
+      "pos": 13,
+      "team": "הפועל העמק",
+      "played": 11,
+      "wins": 3,
+      "losses": 8,
+      "points": 14
+    },
+    {
+      "pos": 14,
+      "team": "הפועל ב\"ש",
+      "played": 10,
+      "wins": 4,
+      "losses": 6,
+      "points": 14
+    }
+  ]
+}

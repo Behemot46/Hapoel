@@ -1,0 +1,176 @@
+{
+  "season": "2026/27",
+  "sample": false,
+  "players": [
+    {
+      "name": "Yonatan Keller",
+      "number": 30,
+      "position": "גארד",
+      "born": 2007,
+      "country": "ישראל",
+      "code": "015332",
+      "slug": "yonatan-keller"
+    },
+    {
+      "name": "Lorenzo Brown",
+      "number": 4,
+      "position": "גארד",
+      "height": 196,
+      "born": 1990,
+      "country": "ארה״ב",
+      "code": "009622",
+      "slug": "lorenzo-brown",
+      "photo": "img/players/lorenzo-brown.jpg"
+    },
+    {
+      "name": "Shachar Loberboum",
+      "number": 7,
+      "position": "גארד",
+      "born": 2008,
+      "country": "ישראל",
+      "code": "015211",
+      "slug": "shachar-loberboum",
+      "photo": "img/players/shachar-loberboum.jpg"
+    },
+    {
+      "name": "Gabriel Chachashvili",
+      "number": 33,
+      "position": "סנטר",
+      "height": 210,
+      "born": 1999,
+      "country": "ישראל",
+      "code": "013279",
+      "slug": "gabriel-chachashvili",
+      "photo": "img/players/gabriel-chachashvili.jpg"
+    },
+    {
+      "name": "Roi Huber",
+      "number": 13,
+      "position": "גארד",
+      "born": 1997,
+      "country": "ישראל",
+      "code": "013904",
+      "slug": "roi-huber",
+      "photo": "img/players/roi-huber.jpg"
+    },
+    {
+      "name": "Yotam Hanochi",
+      "number": 8,
+      "position": "סנטר",
+      "born": 2000,
+      "country": "ישראל",
+      "code": "015144",
+      "slug": "yotam-hanochi",
+      "photo": "img/players/yotam-hanochi.jpg"
+    },
+    {
+      "name": "Shake Milton",
+      "number": 9,
+      "position": "גארד",
+      "height": 196,
+      "born": 1996,
+      "country": "ארה״ב",
+      "code": "014007",
+      "slug": "shake-milton",
+      "photoCredit": "פרובולרס",
+      "photo": "img/players/shake-milton.jpg"
+    },
+    {
+      "name": "David Roddy",
+      "number": 21,
+      "position": "פורוורד",
+      "born": 2001,
+      "country": "ארה״ב",
+      "code": "014904",
+      "slug": "david-roddy",
+      "photoCredit": "פרובולרס",
+      "photo": "img/players/david-roddy.jpg"
+    },
+    {
+      "name": "Kenny Lofton Jr",
+      "number": 2,
+      "position": "פורוורד",
+      "born": 2002,
+      "country": "ארה״ב",
+      "code": "014903",
+      "slug": "kenny-lofton-jr",
+      "photo": "img/players/kenny-lofton-jr.jpg"
+    },
+    {
+      "name": "Yovel Zoosman",
+      "number": 50,
+      "position": "גארד",
+      "height": 200,
+      "born": 1998,
+      "country": "ישראל",
+      "code": "006625",
+      "slug": "yovel-zoosman",
+      "photo": "img/players/yovel-zoosman.jpg"
+    },
+    {
+      "name": "Ethan Burg",
+      "number": 35,
+      "position": "גארד",
+      "born": 2002,
+      "country": "ישראל",
+      "code": "014874",
+      "slug": "ethan-burg",
+      "photo": "img/players/ethan-burg.jpg"
+    },
+    {
+      "name": "Nimrod Levi",
+      "number": 15,
+      "position": "פורוורד",
+      "height": 208,
+      "born": 1995,
+      "country": "ישראל",
+      "code": "007768",
+      "slug": "nimrod-levi",
+      "photo": "img/players/nimrod-levi.jpg"
+    },
+    {
+      "name": "Dusan Miletic",
+      "number": 11,
+      "position": "סנטר",
+      "height": 214,
+      "born": 1998,
+      "country": "סרביה",
+      "code": "009896",
+      "slug": "dusan-miletic",
+      "photo": "img/players/dusan-miletic.jpg"
+    },
+    {
+      "name": "Jaleen Smith",
+      "number": 3,
+      "position": "גארד",
+      "height": 193,
+      "born": 1994,
+      "country": "ארה״ב",
+      "code": "011192",
+      "slug": "jaleen-smith",
+      "photo": "img/players/jaleen-smith.jpg"
+    },
+    {
+      "name": "Jared Harper",
+      "number": 1,
+      "position": "גארד",
+      "height": 178,
+      "born": 1997,
+      "country": "ארה״ב",
+      "code": "011970",
+      "slug": "jared-harper",
+      "photo": "img/players/jared-harper.jpg"
+    },
+    {
+      "name": "Devontae Cacok",
+      "number": 0,
+      "position": "סנטר",
+      "height": 201,
+      "born": 1996,
+      "country": "ארה״ב",
+      "code": "012714",
+      "slug": "devontae-cacok",
+      "photo": "img/players/devontae-cacok.jpg"
+    }
+  ]
+}
